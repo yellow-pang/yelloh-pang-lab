@@ -19,6 +19,10 @@ GitHub에서 발견하고, 궁금해서 찾아보고, 직접 공부하고 써보
 .
 ├── README.md
 ├── AGENTS.md
+├── CLAUDE.md
+├── .claude/
+│   └── settings.json
+├── orca.yaml
 ├── .gitignore
 ├── templates/
 │   ├── repository.md

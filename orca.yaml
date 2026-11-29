@@ -1,0 +1,7 @@
+# Orca가 새 worktree를 만들 때 쓰는 저장소 기본 설정
+# Markdown 문서 저장소라 설치 스크립트(scripts.setup)는 두지 않는다.
+defaultTabs:
+  # 첫 탭은 Orca가 에이전트(Claude Code)를 띄우는 자리라 command를 넣지 않는다.
+  - title: Claude
+  - title: Git
+    command: git status --short --branch && git log --oneline -5
