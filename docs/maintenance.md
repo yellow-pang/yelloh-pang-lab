@@ -60,27 +60,34 @@ AI는 사용자가 지정한 프로젝트와 공개할 문장만 반영한다. �
 
 ## 새 Star 반영하기
 
-1. GitHub CLI(`gh`)에서 로그인한 계정을 확인한다. `data/stars.json`의 `owner`와 같아야 한다.
-2. 아래 두 명령으로 변경을 먼저 살펴본다. `sync`만 실행하면 파일을 쓰지 않는다.
+“최신 스타 갱신”은 GitHub에서 Star를 추가하거나 해제하는 일이 아니라 공개 목록을 이 저장소에 반영하는 작업이다.
+차이만 확인해 달라는 요청이면 미리보기에서 멈춘다.
+
+1. `git status -sb`로 기존 변경을 확인하고, 작업 전 원본을 기준으로 ID와 개인 기록을 비교할 수 있게 한다. 다른 편집을 덮어쓸 수 있으면 먼저 확인한다.
+2. GitHub CLI(`gh`)의 로그인 계정이 `data/stars.json`의 `owner`와 같은지 확인하고 변경을 미리 본다. 인증 정보는 기록하지 않는다.
 
 ```sh
-gh auth status
+gh auth status --hostname github.com
+gh api --hostname github.com user --jq .login
 python3 scripts/catalog.py sync
 ```
 
-3. 반영하려면 `python3 scripts/catalog.py sync --apply`를 실행한다. **이 단계는 JSON만 바꾼다.** GitHub의 Star나 예약 작업을 변경하지 않는다.
-4. [원본](../data/stars.json)에서 `"category": "review"`로 새 항목을 찾는다. 공식 README와 예제를 읽고 `category`, `summary`, `tags`를 채운다. 새 이름이나 소개가 바뀐 프로젝트는 기존 설명이 여전히 맞는지도 확인한다.
+3. 누락이 있으면 [목록에서 빠진 항목](#목록에서-빠진-항목)을 먼저 확인한다. 문제가 없으면 `python3 scripts/catalog.py sync --apply`로 JSON에 반영한다. 미리보기와 별도로 다시 조회하므로 실제 반영 결과를 기준으로 이전 목록과 비교한다.
+4. [원본](../data/stars.json)의 신규 항목과 기존 `review` 항목은 공식 README와 예제를 읽고 [분류 기준](classification-rules.md)에 따라 `category`, `summary`, `tags`를 채운다. 이름이나 소개가 바뀐 프로젝트는 기존 설명이 여전히 맞는지 확인한다. 같은 ID의 개인 기록은 원본과 대조한다.
 5. 다음 명령으로 읽기용 문서를 만들고 검증한다.
 
 ```sh
 python3 scripts/catalog.py build
 python3 scripts/catalog.py check --strict
+python3 scripts/catalog.py check --live
 git diff --check
 git status --short
 ```
 
 일부 분류를 나중으로 미루면 `check`로 구조만 확인한다. `--strict`는 `review`가 하나라도 남으면 실패한다.
 `check --live`는 GitHub를 다시 조회해 현재 공개 항목, 순서와 수집 필드까지 비교한다. 글 내용의 정확성은 별도 검토가 필요하다.
+갱신 전후 공개 개수, 신규·변경·누락, 남은 분류 검토와 개인 기록 보존 여부를 보고한다.
+실시간 비교에 실패했다면 로컬 검증 결과와 구분하고 최신 상태라고 단정하지 않는다.
 
 ## 무엇을 편집하나?
 
