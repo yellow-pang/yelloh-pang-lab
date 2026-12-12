@@ -1,67 +1,42 @@
+<!-- catalog.py 생성 문서: data/stars.json에서 수정하세요. -->
+
 # Yelloh, Pang!
 
-GitHub에서 발견하고, 궁금해서 찾아보고, 직접 공부하고 써보는 개인 개발 기록 저장소입니다.
+GitHub에서 Star한 공개 프로젝트를 용도별로 모았습니다. 이름이 기억나지 않으면 전체 목록에서 `음성 합성`, `코드 리뷰`, `로그`처럼 하고 싶은 일을 검색하세요.
 
-## 저장소 목적
+**[전체 415개](stars/all.md)** · [최근 30개](stars/recent.md) · [분류 기준](docs/classification-rules.md) · [갱신 방법](docs/maintenance.md)
 
-관심 있는 오픈소스 Repository를 조사하고 분류해 기록합니다. 이후 기술을 더 공부하거나 직접 실행해본 내용도 이어서 쌓습니다. 작성한 글은 GitHub 학습 기록을 중심으로 Tistory와 개인 개발 블로그에서도 활용합니다.
+| 용도별로 찾기 | 개수 |
+| --- | ---: |
+| [AI 에이전트·개인 비서](stars/categories/agent.md) | 28 |
+| [AI 코딩·코드 리뷰](stars/categories/coding.md) | 28 |
+| [Skills·MCP·플러그인](stars/categories/skills.md) | 67 |
+| [지식 검색·RAG·에이전트 기억](stars/categories/memory.md) | 17 |
+| [AI 모델·로컬 추론](stars/categories/inference.md) | 19 |
+| [이미지·영상·음성 생성](stars/categories/generation.md) | 9 |
+| [브라우저·작업 자동화](stars/categories/automation.md) | 17 |
+| [프론트엔드·UI](stars/categories/frontend.md) | 11 |
+| [디자인·그래픽·3D](stars/categories/design.md) | 10 |
+| [백엔드·API](stars/categories/backend.md) | 19 |
+| [데이터베이스·검색 엔진](stars/categories/database.md) | 7 |
+| [인프라·배포](stars/categories/devops.md) | 18 |
+| [모니터링·로그](stars/categories/monitoring.md) | 3 |
+| [개발 도구·테스트](stars/categories/devtools.md) | 33 |
+| [보안·개인정보](stars/categories/security.md) | 16 |
+| [생산성·협업·문서](stars/categories/productivity.md) | 27 |
+| [미디어 편집·유틸리티](stars/categories/media.md) | 18 |
+| [데이터 분석·머신러닝](stars/categories/data.md) | 15 |
+| [운영체제·하드웨어·시스템](stars/categories/system.md) | 13 |
+| [학습·참고 자료](stars/categories/learning.md) | 40 |
 
-## 기록하는 내용
+## 최근 Star
 
-- GitHub에서 발견하거나 Star한 Repository 분석
-- 기술과 개념을 공부하며 이해한 내용
-- Repository 또는 기술을 직접 설치하고 실행한 경험
-- 글에서 사용하는 이미지와 정적 자료
+| 저장소 | 분류 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
+| --- | --- | --- | --- | --- |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | [데이터 분석·머신러닝](stars/categories/data.md) | 국가별 위험을 살필 때 지역별 뉴스와 분쟁, 주요 해상 운송로의 상황을 한 화면에 표시한다. | 국제 정세 · 실시간 대시보드 · 해상 운송 · 국가별 위험 · REST API · TypeScript | 2026-12-11 |
+| [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | [Skills·MCP·플러그인](stars/categories/skills.md) | 코딩 에이전트가 Salesforce 앱을 만들 때 참조할 작업 지침과 플러그인, 예제 앱을 제공한다. | 앱 개발 · Salesforce · Agent Skills · Agentforce Vibes · 예제 앱 · Python | 2026-12-11 |
+| [zed-industries/gpui](https://github.com/zed-industries/gpui) | [프론트엔드·UI](stars/categories/frontend.md) | Rust 앱의 화면 요소를 구성하고 GPU로 그릴 때 쓰는 사용자 인터페이스 프레임워크이다. | 화면 개발 · Rust · GPU 가속 · UI 렌더링 | 2026-12-11 |
+| [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | [AI 코딩·코드 리뷰](stars/categories/coding.md) | 터미널에서 대화하며 코딩을 맡기거나 다른 프로그램에서 SDK로 코딩 에이전트를 실행한다. | 코딩 자동화 · 터미널 · Python SDK · TypeScript SDK · ACP · TypeScript | 2026-12-11 |
+| [HypoPG/hypopg](https://github.com/HypoPG/hypopg) | [데이터베이스·검색 엔진](stars/categories/database.md) | PostgreSQL에 인덱스를 추가하기 전에 가상 인덱스로 쿼리 실행 계획이 어떻게 바뀌는지 확인한다. | 쿼리 최적화 · PostgreSQL · 가상 인덱스 · 실행 계획 · C | 2026-12-10 |
 
-## 폴더 구조
-
-```text
-.
-├── README.md
-├── AGENTS.md
-├── CLAUDE.md
-├── .claude/
-│   └── settings.json
-├── orca.yaml
-├── .gitignore
-├── templates/
-│   ├── repository.md
-│   ├── learning.md
-│   └── experiment.md
-├── repositories/
-│   ├── README.md
-│   ├── ai-agent/
-│   ├── browser-automation/
-│   ├── developer-tools/
-│   ├── frontend-design/
-│   ├── backend-infra/
-│   ├── ai-ml-data/
-│   └── system-design/
-├── learning/
-│   └── README.md
-├── experiments/
-│   └── README.md
-└── assets/
-    └── yelloh-pang/
-```
-
-`repositories/` 아래 문서는 Repository의 성격에 맞는 카테고리에 저장합니다. Repository 분석과 직접 사용한 경험은 각각 `repositories/`와 `experiments/`에 나누어 기록합니다.
-
-## 기록 방식
-
-새 글은 `templates/`의 템플릿을 복사해 작성합니다. Repository 분석 문서의 파일명은 Repository 이름을 기준으로 kebab-case를 사용하고 날짜는 파일명이 아닌 Front Matter의 `created`에 기록합니다.
-
-예: `chrome-devtools-mcp.md`, `browser-use.md`, `portless.md`
-
-## 기본 작업 흐름
-
-```text
-GitHub에서 Repository 발견
-→ 관심 있으면 Star
-→ Repository 조사
-→ Markdown 작성
-→ GitHub에 기록
-→ Tistory 게시
-→ 필요하면 직접 공부 또는 실행
-→ learning 또는 experiments에 후속 기록
-```
+날짜는 한국 시간 기준입니다. `보관됨`은 GitHub에서 보관 처리된 저장소입니다.
