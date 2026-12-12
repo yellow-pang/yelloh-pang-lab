@@ -1,0 +1,23 @@
+{
+  "agent": "AI 에이전트·개인 비서",
+  "coding": "AI 코딩·코드 리뷰",
+  "skills": "Skills·MCP·플러그인",
+  "memory": "지식 검색·RAG·에이전트 기억",
+  "inference": "AI 모델·로컬 추론",
+  "generation": "이미지·영상·음성 생성",
+  "automation": "브라우저·작업 자동화",
+  "frontend": "프론트엔드·UI",
+  "design": "디자인·그래픽·3D",
+  "backend": "백엔드·API",
+  "database": "데이터베이스·검색 엔진",
+  "devops": "인프라·배포",
+  "monitoring": "모니터링·로그",
+  "devtools": "개발 도구·테스트",
+  "security": "보안·개인정보",
+  "productivity": "생산성·협업·문서",
+  "media": "미디어 편집·유틸리티",
+  "data": "데이터 분석·머신러닝",
+  "system": "운영체제·하드웨어·시스템",
+  "learning": "학습·참고 자료",
+  "review": "분류 검토"
+}
