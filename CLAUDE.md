@@ -14,8 +14,8 @@ Claude Code가 이 저장소에서 작업할 때 읽는 안내 문서입니다.
 
 ## 저장소 성격
 
-- 공개 GitHub Star 카탈로그다. `AGENTS.md`와 `docs/maintenance.md`를 따른다.
-- `data/stars.json`에서 분류·요약·검색어를 관리한다. `README.md`와 `stars/`는 생성 결과다.
+- 관심이 가는 공개 프로젝트를 모은 개인 GitHub Star 카탈로그다. `AGENTS.md`와 `docs/maintenance.md`를 따른다.
+- `data/stars.json`에서 분류·요약·검색어를 관리한다. `note`는 사용자가 직접 쓴 공개 의견만 담고 자동 갱신 시 보존한다. `README.md`와 `stars/`는 생성 결과다.
 - Python 3.9 이상과 표준 라이브러리를 사용한다. GitHub와 비교하거나 동기화할 때만 인증된 `gh`가 필요하다.
 
 ## Orca worktree에서 작업할 때
@@ -29,7 +29,7 @@ Orca는 작업마다 별도의 git worktree(같은 저장소를 다른 폴더에
 
 ## Git 작업
 
-- commit, push, PR 생성은 사용자가 요청한 경우에만 한다.
+- 스테이징, 커밋, 푸시, PR 생성은 사용자가 승인한 경우에만 한다.
 - 커밋 메시지는 기존 기록과 같은 형식을 따른다.
   - 제목: `docs: ` 뒤에 한국어로 무엇을 왜 바꿨는지 쓴다. 예: `docs: 공개 GitHub Star 목록과 용도별 분류 갱신`
   - 본문: 필요하면 `- `로 시작하는 한국어 목록으로 변경 목적을 적는다.
