@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 STARS = ROOT / 'data/stars.json'
 CATEGORIES = ROOT / 'data/categories.json'
+PERSONAL_MARKS = {'tried': '직접 써 봄', 'recommended': '추천'}
 
 
 def fetch(owner):
@@ -38,10 +39,12 @@ def merge(previous, pages, allowed_missing=()):
             if key in seen:
                 raise ValueError('중복 ID: 수집 중 목록이 바뀌었는지 확인하세요.')
             seen.add(key)
-            fields = {k: old[key][k] for k in ('category', 'summary', 'tags', 'note')} if key in old else {
-                'category': 'review', 'summary': '공식 README에서 용도 확인 필요.',
-                'tags': [], 'note': '',
-            }
+            if key in old:
+                previous_row = old[key]
+                fields = {k: previous_row[k] for k in ('category', 'summary', 'tags', 'note')}
+                fields.update({k: previous_row[k] for k in PERSONAL_MARKS if k in previous_row})
+            else:
+                fields = dict(category='review', summary='공식 README에서 용도 확인 필요.', tags=[], note='')
             result.append(dict(id=key, name=repo['full_name'], starred_at=event['starred_at'],
                                language=repo['language'], archived=repo['archived'],
                                description=repo['description'], **fields))
@@ -50,8 +53,8 @@ def merge(previous, pages, allowed_missing=()):
     missing = old.keys() - seen
     if missing != set(allowed_missing):
         raise ValueError(f'목록에서 빠진 ID: {sorted(missing)}. 다시 조회한 뒤 --allow-missing으로 확인하세요.')
-    if any(old[key]['note'] for key in missing):
-        raise ValueError('빠진 항목에 직접 쓴 내 생각(note)이 있어 제외하지 않습니다.')
+    if any(old[key]['note'] or personal_marks(old[key]) for key in missing):
+        raise ValueError('빠진 항목에 내 생각이나 사용·추천 표시가 있어 제외하지 않습니다.')
     return result
 
 
@@ -72,11 +75,14 @@ def validate(rows, categories, strict=False):
               'category', 'summary', 'tags', 'note'}
     for row in rows:
         name, key, tags = row['name'], row['category'], row['tags']
-        if (set(row) != fields or type(row['id']) is not int or row['id'] <= 0
+        if (set(row).difference(PERSONAL_MARKS) != fields or type(row['id']) is not int or row['id'] <= 0
                 or not re.fullmatch(r'[\w.-]+/[\w.-]+', name, re.ASCII)
                 or not isinstance(row['archived'], bool) or not isinstance(row['note'], str)
                 or key not in categories or not re.search('[가-힣]', row['summary'])):
             raise ValueError(f'{name}: 필드, 요약 또는 분류 오류')
+        for mark in PERSONAL_MARKS:
+            if mark in row and not isinstance(row[mark], bool):
+                raise ValueError(f'{name}: {mark}에는 true 또는 false만 입력하세요.')
         if (not isinstance(tags, list) or any(not tag.strip() for tag in tags)
                 or len({tag.strip().casefold() for tag in tags}) != len(tags)
                 or (key != 'review' and not 3 <= len(tags) <= 7)):
@@ -94,6 +100,10 @@ def cell(value):
     return re.sub(r'([\\|\[\]`*])', r'\\\1', text)
 
 
+def personal_marks(row):
+    return ' · '.join(label for key, label in PERSONAL_MARKS.items() if row.get(key) is True)
+
+
 def table(rows, categories, prefix=None):
     header = ['저장소', '무엇을 할 수 있나?', '검색어', 'Star 날짜']
     if prefix is not None:
@@ -104,6 +114,8 @@ def table(rows, categories, prefix=None):
         link = f'[{name}](https://github.com/{name})'
         if row['archived']:
             link += ' (보관됨)'
+        if marks := personal_marks(row):
+            link += '<br>' + marks
         summary = cell(row['summary'])
         if row['note'].strip():
             summary += '<br>**내 생각:** ' + cell(row['note'])
@@ -205,12 +217,16 @@ def report(old, new):
     print(f'공개 Star {len(old)} → {len(new)}개')
 
 
-def find(rows, words, category=None, thoughts=False):
+def find(rows, words, category=None, thoughts=False, *, tried=False, recommended=False):
     matches = []
     for row in rows:
         if category and row['category'] != category:
             continue
         if thoughts and not row['note'].strip():
+            continue
+        if tried and row.get('tried') is not True:
+            continue
+        if recommended and row.get('recommended') is not True:
             continue
         text = ' '.join([row['name'], row['summary'], *row['tags'],
                          row['language'] or '', row['note']]).casefold()
@@ -232,6 +248,8 @@ def main():
     search = commands.add_parser('find', help='용도, 이름, 태그, 언어, 내 생각에서 검색')
     search.add_argument('--category', help='지정한 분류 키에서만 검색')
     search.add_argument('--thoughts', action='store_true', help='내 생각을 남긴 프로젝트만 검색')
+    search.add_argument('--tried', action='store_true', help='직접 써 봤다고 표시한 프로젝트만 검색')
+    search.add_argument('--recommended', action='store_true', help='추천 표시를 한 프로젝트만 검색')
     search.add_argument('words', nargs='*')
     args = parser.parse_args()
     original = STARS.read_text(encoding='utf-8')
@@ -240,13 +258,16 @@ def main():
     categories = json.loads(CATEGORIES.read_text(encoding='utf-8'))
     validate(rows, categories, getattr(args, 'strict', False))
     if args.action == 'find':
-        if not args.category and not args.words and not args.thoughts:
-            parser.error('검색어, --category, --thoughts 중 하나 이상을 입력하세요.')
+        if not any((args.category, args.words, args.thoughts, args.tried, args.recommended)):
+            parser.error('검색어 또는 --category, --thoughts, --tried, --recommended 중 하나를 입력하세요.')
         if args.category and args.category not in categories:
             parser.error('사용 가능한 분류: ' + ', '.join(categories))
-        matches = find(rows, args.words, args.category, args.thoughts)
+        matches = find(rows, args.words, args.category, args.thoughts,
+                       tried=args.tried, recommended=args.recommended)
         for row in matches:
-            print(f"https://github.com/{row['name']}  [{categories[row['category']]}]")
+            marks = personal_marks(row)
+            suffix = f'  {marks}' if marks else ''
+            print(f"https://github.com/{row['name']}  [{categories[row['category']]}]{suffix}")
             print('  ' + row['summary'])
             if row['note'].strip():
                 print('  내 생각: ' + ' '.join(row['note'].split()))

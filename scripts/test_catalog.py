@@ -15,6 +15,29 @@ def star(repo_id=7, name='sample/new', private=False):
 
 
 class CatalogTest(unittest.TestCase):
+    def test_personal_marks_are_optional_and_independent_of_notes(self):
+        rows = catalog.merge([], [[star()]])
+        cats = {'review': '분류 검토'}
+        for flags, label in [({}, ''), ({'tried': True}, '직접 써 봄'),
+                             ({'recommended': True}, '추천'),
+                             ({'tried': True, 'recommended': True}, '직접 써 봄 · 추천'),
+                             ({'tried': False, 'recommended': False}, '')]:
+            for note in ('', '기록'):
+                with self.subTest(flags=flags, note=note):
+                    row = dict(rows[0], note=note, **flags)
+                    catalog.validate([row], cats)
+                    pages = catalog.render([row], cats)
+                    self.assertEqual('stars/thoughts.md' in pages, bool(note))
+                    for text in pages.values():
+                        link = '[sample/new](https://github.com/sample/new)'
+                        self.assertIn(link + ('<br>' + label if label else '') + ' |', text)
+
+    def test_personal_marks_reject_non_boolean_values_and_unknown_keys(self):
+        row = catalog.merge([], [[star()]])[0]
+        for flags in ({'tried': 1}, {'recommended': 'false'}, {'tried': None}, {'recommend': True}):
+            with self.subTest(flags=flags), self.assertRaises(ValueError):
+                catalog.validate([dict(row, **flags)], {'review': '분류 검토'})
+
     def test_thoughts_only_show_authored_text_in_star_order(self):
         rows = catalog.merge([], [[star(), star(8, 'sample/empty'), star(9, 'sample/abc')]])
         cats = {'review': '분류 검토'}
@@ -60,6 +83,19 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(catalog.find(rows, ['logql']), rows[1:])
         self.assertEqual(catalog.find(rows, ['로그'], 'devtools'), [])
 
+    def test_find_personal_marks_combines_only_explicit_choices(self):
+        rows = catalog.merge([], [[star(), star(8, 'sample/other'), star(9, 'sample/both'),
+                                   star(10, 'sample/note')]])
+        rows[0].update(tried=True, recommended=False)
+        rows[1].update(recommended=True)
+        rows[2].update(tried=True, recommended=True, category='media', note='기록')
+        rows[3].update(note='직접 써 봄 · 추천')
+        self.assertEqual(catalog.find(rows, [], tried=True), [rows[0], rows[2]])
+        self.assertEqual(catalog.find(rows, [], recommended=True), rows[1:3])
+        self.assertEqual(catalog.find(rows, [], tried=True, recommended=True), [rows[2]])
+        self.assertEqual(catalog.find(rows, ['기록'], 'media', thoughts=True, tried=True), [rows[2]])
+        self.assertEqual(catalog.find(rows, [], 'review', thoughts=True, recommended=True), [])
+
     def test_find_thoughts_combines_with_words_and_category(self):
         rows = catalog.merge([], [[star(), star(8, 'sample/empty'), star(9, 'sample/other')]])
         rows[0].update(category='media', note='첫 줄\n두 번째 줄')
@@ -80,6 +116,23 @@ class CatalogTest(unittest.TestCase):
         for key in ('summary', 'category', 'tags', 'note'):
             self.assertEqual(rows[0][key], previous[key])
         self.assertEqual(catalog.merge(rows, pages), rows)
+
+    def test_sync_protects_personal_marks_by_id_without_inferring_new_ones(self):
+        old = catalog.merge([], [[star()]])
+        old[0].update(tried=True, recommended=False)
+        pages = [[star(7, 'other/renamed'), star(8, 'sample/new')]]
+        rows = catalog.merge(old, pages)
+        self.assertEqual(rows[0], dict(old[0], name='other/renamed'))
+        self.assertNotIn('tried', rows[1])
+        self.assertNotIn('recommended', rows[1])
+        self.assertEqual(catalog.merge(rows, pages), rows)
+
+    def test_missing_marked_project_cannot_be_removed_even_without_note(self):
+        for mark in ('tried', 'recommended'):
+            rows = catalog.merge([], [[star(), star(8, 'sample/other')]])
+            rows[1][mark] = True
+            with self.subTest(mark=mark), self.assertRaises(ValueError):
+                catalog.merge(rows, [[star()]], [8])
 
     def test_missing_ids_are_explicit_and_notes_never_lost(self):
         old = catalog.merge([], [[star(), star(8, 'sample/other')]])
