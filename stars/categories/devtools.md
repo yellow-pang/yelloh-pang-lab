@@ -2,7 +2,7 @@
 
 # 개발 도구·테스트
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 33개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -41,3 +41,5 @@
 | [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) | 여러 코딩 에이전트가 동시에 작업할 수 있도록 Git 브랜치별로 작업 폴더를 만들고 전환하는 명령줄 도구이다. | 병렬 개발 · Git worktree · 브랜치 관리 · 코딩 에이전트 · CLI · Rust | 2026-11-03 |
 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | 여러 운영체제에서 Swift 패키지를 iOS 앱으로 빌드하고 서명한 뒤 기기에 설치하는 명령행 도구이다. | 앱 빌드 · SwiftPM · iOS · 코드 서명 · 기기 설치 · Swift | 2026-10-14 |
 | [colinhacks/zod](https://github.com/colinhacks/zod) | 외부에서 받은 데이터가 미리 정의한 구조에 맞는지 검사하고 같은 규칙으로 타입스크립트 자료형을 추론한다. | 입력값 검증 · TypeScript · 스키마 · 타입 추론 · 런타임 검증 | 2026-08-31 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category devtools`

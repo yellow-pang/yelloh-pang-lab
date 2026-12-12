@@ -2,11 +2,19 @@
 
 # Yelloh, Pang!
 
-GitHub에서 Star한 공개 프로젝트를 용도별로 모았습니다. 이름이 기억나지 않으면 전체 목록에서 `음성 합성`, `코드 리뷰`, `로그`처럼 하고 싶은 일을 검색하세요.
+GitHub에서 제가 Star한 프로젝트를 모아 둔 곳입니다.
+이름을 잊어도 어디에 쓰는지만 기억하면 다시 찾을 수 있도록 용도별로 나눴습니다.
+특히 눈길이 간 프로젝트에는 어떤 점이 흥미로웠는지 짧게 적어 두려고 합니다.
 
-**[전체 415개](stars/all.md)** · [최근 30개](stars/recent.md) · [분류 기준](docs/classification-rules.md) · [갱신 방법](docs/maintenance.md)
+Star는 관심의 표시입니다. 직접 써 봤거나 추천한다는 뜻은 아닙니다.
 
-| 용도별로 찾기 | 개수 |
+[전체 Star 415개](stars/all.md) · [최근 Star 30개](stars/recent.md) · [용도별로 찾기](#용도별로-찾기)
+
+## 용도별로 찾기
+
+[전체 목록](stars/all.md)에서 `음성 합성`, `코드 리뷰`, `로그 수집`처럼 하고 싶은 일을 검색해 보세요.
+
+| 용도 | 프로젝트 수 |
 | --- | ---: |
 | [AI 에이전트·개인 비서](stars/categories/agent.md) | 28 |
 | [AI 코딩·코드 리뷰](stars/categories/coding.md) | 28 |
@@ -40,3 +48,5 @@ GitHub에서 Star한 공개 프로젝트를 용도별로 모았습니다. 이름
 | [HypoPG/hypopg](https://github.com/HypoPG/hypopg) | [데이터베이스·검색 엔진](stars/categories/database.md) | PostgreSQL에 인덱스를 추가하기 전에 가상 인덱스로 쿼리 실행 계획이 어떻게 바뀌는지 확인한다. | 쿼리 최적화 · PostgreSQL · 가상 인덱스 · 실행 계획 · C | 2026-12-10 |
 
 날짜는 한국 시간 기준입니다. `보관됨`은 GitHub에서 보관 처리된 저장소입니다.
+
+[분류 기준](docs/classification-rules.md) · [검색과 관리 방법](docs/maintenance.md)

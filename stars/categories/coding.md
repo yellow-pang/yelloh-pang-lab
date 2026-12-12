@@ -2,7 +2,7 @@
 
 # AI 코딩·코드 리뷰
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 28개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -36,3 +36,5 @@
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 컴퓨터에서 시작한 코딩 에이전트의 작업을 웹이나 휴대전화로 확인하고 다음 단계를 승인하는 도구이다. | 원격 코딩 · Claude Code · Codex · 모바일 세션 관리 · TypeScript | 2026-11-02 |
 | [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | 코딩 에이전트와 개발할 때 작업 공간을 분리하고 프로젝트 명세와 코드 변경 사항을 함께 검토하는 개발 환경이다. | AI 코딩 · IDE · pi · 명세 기반 개발 · 변경 검토 · TypeScript | 2026-10-26 |
 | [finiteloop/truss](https://github.com/finiteloop/truss) | AI 에이전트가 작성한 함수의 반환값과 메모리 접근이 명시한 조건을 따르는지 검증하는 실험용 프로그래밍 언어이다. | AI 코딩 · 정형 검증 · 계약 기반 설계 · 메모리 안전성 · Rust | 2026-12-03 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category coding`

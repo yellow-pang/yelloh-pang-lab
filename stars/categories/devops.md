@@ -2,7 +2,7 @@
 
 # 인프라·배포
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 18개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -26,3 +26,5 @@
 | [rustfs/rustfs](https://github.com/rustfs/rustfs) | 분산 저장소를 운영할 때 파일과 부가 정보를 객체 단위로 묶어 버킷에 저장하고 조회하는 서버이다. | 객체 저장소 · S3 호환 · Rust · 분산 스토리지 · 버킷 | 2026-09-19 |
 | [agent-substrate/substrate](https://github.com/agent-substrate/substrate) | Kubernetes에서 여러 에이전트를 격리해 실행하고 작업을 일시 중지하거나 재개할 때 실행 자원을 관리하는 환경이다. | 에이전트 운영 · Kubernetes · 샌드박스 · 런타임 · 작업 재개 · Go | 2026-09-23 |
 | [gruntwork-io/terragrunt](https://github.com/gruntwork-io/terragrunt) | 여러 환경에 인프라를 배포할 때 Terraform이나 OpenTofu 설정을 작업 단위로 나눠 실행한다. | 인프라 자동화 · Terraform · OpenTofu · IaC · 다중 환경 배포 · Go | 2026-12-04 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category devops`

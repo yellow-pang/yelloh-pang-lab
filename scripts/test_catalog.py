@@ -15,6 +15,43 @@ def star(repo_id=7, name='sample/new', private=False):
 
 
 class CatalogTest(unittest.TestCase):
+    def test_thoughts_only_show_authored_text_in_star_order(self):
+        rows = catalog.merge([], [[star(), star(8, 'sample/empty'), star(9, 'sample/abc')]])
+        cats = {'review': '분류 검토'}
+        rows[1]['note'] = ' \t\n '
+        pages = catalog.render(rows, cats)
+        self.assertNotIn('stars/thoughts.md', pages)
+        self.assertIn('추천', pages['README.md'])
+        for text in pages.values():
+            self.assertNotIn('thoughts.md', text)
+            self.assertNotIn('내 생각', text)
+            self.assertNotIn('메모:', text)
+
+        rows[0]['note'] = 'a | b\n<테스트>'
+        rows[2]['note'] = '두 번째 기록'
+        pages = catalog.render(rows, cats)
+        thoughts = pages['stars/thoughts.md']
+        self.assertNotIn('sample/empty', thoughts)
+        self.assertLess(thoughts.index('sample/new'), thoughts.index('sample/abc'))
+        self.assertIn('최근 Star 순', thoughts)
+        self.assertIn('(stars/thoughts.md)', pages['README.md'])
+        self.assertIn('(../thoughts.md)', pages['stars/categories/review.md'])
+        self.assertIn('(thoughts.md)', pages['stars/all.md'])
+        for text in pages.values():
+            self.assertEqual(text.count('<br>**내 생각:**'), 2)
+            self.assertIn(r'a \| b &lt;테스트&gt;', text)
+        self.assertEqual(rows[0]['note'], 'a | b\n<테스트>')
+
+    def test_category_shows_search_key_and_ignores_unrelated_star_counts(self):
+        cats = {'review': '분류 검토', 'media': '미디어'}
+        rows = catalog.merge([], [[star(), star(8, 'sample/other')]])
+        rows[0].update(category='media', tags=['영상', '음성', '음악'])
+        path = 'stars/categories/media.md'
+        page = catalog.render(rows, cats)[path]
+        self.assertIn('--category media', page)
+        self.assertIn('../../README.md#용도별로-찾기', page)
+        self.assertEqual(catalog.render(rows[:1], cats)[path], page)
+
     def test_find_does_not_match_unrelated_category_words(self):
         rows = catalog.merge([], [[star(), star(8, 'sample/logs')]])
         rows[0].update(category='monitoring', summary='서버 측정값을 수집한다.')
@@ -22,6 +59,17 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(catalog.find(rows, ['로그', '수집'], 'monitoring'), rows[1:])
         self.assertEqual(catalog.find(rows, ['logql']), rows[1:])
         self.assertEqual(catalog.find(rows, ['로그'], 'devtools'), [])
+
+    def test_find_thoughts_combines_with_words_and_category(self):
+        rows = catalog.merge([], [[star(), star(8, 'sample/empty'), star(9, 'sample/other')]])
+        rows[0].update(category='media', note='첫 줄\n두 번째 줄')
+        rows[1].update(category='media', note=' \t ')
+        rows[2]['note'] = '두 번째 줄'
+        self.assertEqual(catalog.find(rows, ['두', '번째']), rows[::2])
+        self.assertEqual(catalog.find(rows, [], thoughts=True), rows[::2])
+        self.assertEqual(catalog.find(rows, ['번째', 'go'], 'media', thoughts=True), rows[:1])
+        self.assertEqual(catalog.find(rows, ['첫'], 'review', thoughts=True), [])
+        self.assertEqual(catalog.find(rows, [], 'media'), rows[:2])
 
     def test_transfer_preserves_editorial_data_and_filters_private(self):
         previous = dict(id=7, name='sample/old', category='devtools',
@@ -63,6 +111,29 @@ class CatalogTest(unittest.TestCase):
         self.assertIn('stars/categories/devtools.md', views['README.md'])
         self.assertNotIn('stars/categories/review.md', views['README.md'])
         self.assertEqual(views, catalog.render(rows, categories))
+
+    def test_last_note_removal_retires_only_generated_thoughts(self):
+        rows = catalog.merge([], [[star()]])
+        cats = {'review': '분류 검토'}
+        empty = catalog.render(rows, cats)
+        rows[0]['note'] = '기록'
+        written = catalog.render(rows, cats)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / 'stars/thoughts.md'
+            catalog.publish(root, written)
+            self.assertIn('기록', path.read_text(encoding='utf-8'))
+            with self.assertRaisesRegex(ValueError, 'thoughts.md'):
+                catalog.publish(root, empty, check=True)
+            self.assertTrue(path.exists())
+            catalog.publish(root, empty)
+            self.assertFalse(path.exists())
+            path.write_text('직접 쓴 문서', encoding='utf-8')
+            catalog.publish(root, empty)
+            with self.assertRaisesRegex(ValueError, '직접 작성'):
+                catalog.publish(root, written)
+            self.assertEqual(path.read_text(encoding='utf-8'), '직접 쓴 문서')
+            catalog.publish(root, empty, check=True)
 
     def test_build_retires_only_obsolete_generated_pages(self):
         rows = catalog.merge([], [[star()]])

@@ -2,7 +2,7 @@
 
 # 백엔드·API
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 19개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -27,3 +27,5 @@
 | [supabase/supabase-kt](https://github.com/supabase/supabase-kt) | 여러 운영체제용 Kotlin 앱에서 Supabase의 사용자 인증과 데이터 조회, 파일 저장 기능을 호출한다. | 백엔드 연동 · Kotlin Multiplatform · Supabase · 사용자 인증 · 파일 저장 · Kotlin | 2026-12-03 |
 | [NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) | 언어 모델 API를 호출할 때 비용과 응답 시간, 작업 성공률을 고려해 요청을 보낼 모델을 선택한다. | 모델 선택 · LLM 라우팅 · API 호환 · 응답 지연 · 비용 최적화 · Rust | 2026-08-13 |
 | [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat) | Rust로 웹 앱을 만들 때 요청을 처리할 경로를 지정하고 서버에서 페이지를 생성하는 실험용 프레임워크이다. | 웹 앱 개발 · Rust · 서버 렌더링 · 라우팅 · 풀스택 | 2026-11-11 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category backend`

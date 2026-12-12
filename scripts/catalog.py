@@ -51,7 +51,7 @@ def merge(previous, pages, allowed_missing=()):
     if missing != set(allowed_missing):
         raise ValueError(f'목록에서 빠진 ID: {sorted(missing)}. 다시 조회한 뒤 --allow-missing으로 확인하세요.')
     if any(old[key]['note'] for key in missing):
-        raise ValueError('빠진 항목의 메모를 별도 보관하고 note를 비운 뒤 다시 실행하세요.')
+        raise ValueError('빠진 항목에 직접 쓴 내 생각(note)이 있어 제외하지 않습니다.')
     return result
 
 
@@ -105,8 +105,8 @@ def table(rows, categories, prefix=None):
         if row['archived']:
             link += ' (보관됨)'
         summary = cell(row['summary'])
-        if row['note']:
-            summary += '<br>메모: ' + cell(row['note'])
+        if row['note'].strip():
+            summary += '<br>**내 생각:** ' + cell(row['note'])
         tags = list(row['tags'])
         if row['language'] and row['language'].casefold() not in {t.casefold() for t in tags}:
             tags.append(row['language'])
@@ -120,7 +120,20 @@ def table(rows, categories, prefix=None):
 
 def render(rows, categories):
     pages = {}
-    index = ['| 용도별로 찾기 | 개수 |', '| --- | ---: |']
+    thoughts = [row for row in rows if row['note'].strip()]
+    lists = [('all', '전체 Star', rows), ('recent', '최근 Star', rows[:30])]
+    if thoughts:
+        lists.append(('thoughts', '내 생각', thoughts))
+
+    def navigation(prefix, current=None, counts=False):
+        links = []
+        for filename, title, selected in lists:
+            if filename != current:
+                label = f'{title} {len(selected)}개' if counts else title
+                links.append(f'[{label}]({prefix}{filename}.md)')
+        return ' · '.join(links)
+
+    index = ['| 용도 | 프로젝트 수 |', '| --- | ---: |']
     for key, title in categories.items():
         group = [row for row in rows if row['category'] == key]
         if not group:
@@ -128,23 +141,31 @@ def render(rows, categories):
         path = f'stars/categories/{key}.md'
         index.append(f'| [{title}]({path}) | {len(group)} |')
         group.sort(key=lambda r: r['name'].split('/')[1].casefold())
-        pages[path] = (f'# {title}\n\n[처음으로](../../README.md) · [전체 목록](../all.md)'
-                       f' · [최근 추가](../recent.md)\n\n{len(group)}개 · 프로젝트 이름순 · 날짜는 한국 시간 기준\n\n'
-                       + table(group, categories) + '\n')
-    for filename, title, selected in [('all', '전체 Star', rows), ('recent', '최근 추가', rows[:30])]:
+        pages[path] = (f'# {title}\n\n[다른 용도 보기](../../README.md#용도별로-찾기) · '
+                       + navigation('../')
+                       + f'\n\n{len(group)}개 · 프로젝트 이름순 · 날짜는 한국 시간 기준\n\n'
+                       + table(group, categories) + '\n\n'
+                       f'[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category {key}`\n')
+    for filename, title, selected in lists:
         pages[f'stars/{filename}.md'] = (
-            f'# {title}\n\n[처음으로](../README.md) · [전체 목록](all.md) · [최근 추가](recent.md)\n\n'
-            f'{len(selected)}개 · 최근 Star 순 · 날짜는 한국 시간 기준\n\n'
+            f'# {title}\n\n[용도별로 찾기](../README.md#용도별로-찾기) · '
+            + navigation('', filename)
+            + f'\n\n{len(selected)}개 · 최근 Star 순 · 날짜는 한국 시간 기준\n\n'
             + table(selected, categories, '') + '\n')
+    verb = '적어 둡니다' if thoughts else '적어 두려고 합니다'
     pages['README.md'] = (
         '# Yelloh, Pang!\n\n'
-        'GitHub에서 Star한 공개 프로젝트를 용도별로 모았습니다. '
-        '이름이 기억나지 않으면 전체 목록에서 `음성 합성`, `코드 리뷰`, `로그`처럼 하고 싶은 일을 검색하세요.\n\n'
-        f'**[전체 {len(rows)}개](stars/all.md)** · [최근 {min(len(rows), 30)}개](stars/recent.md)'
-        ' · [분류 기준](docs/classification-rules.md) · [갱신 방법](docs/maintenance.md)\n\n'
+        'GitHub에서 제가 Star한 프로젝트를 모아 둔 곳입니다.\n'
+        '이름을 잊어도 어디에 쓰는지만 기억하면 다시 찾을 수 있도록 용도별로 나눴습니다.\n'
+        f'특히 눈길이 간 프로젝트에는 어떤 점이 흥미로웠는지 짧게 {verb}.\n\n'
+        'Star는 관심의 표시입니다. 직접 써 봤거나 추천한다는 뜻은 아닙니다.\n\n'
+        + navigation('stars/', counts=True) + ' · [용도별로 찾기](#용도별로-찾기)\n\n'
+        '## 용도별로 찾기\n\n'
+        '[전체 목록](stars/all.md)에서 `음성 합성`, `코드 리뷰`, `로그 수집`처럼 하고 싶은 일을 검색해 보세요.\n\n'
         + '\n'.join(index) + '\n\n## 최근 Star\n\n'
         + table(rows[:5], categories, 'stars/') + '\n\n'
-        '날짜는 한국 시간 기준입니다. `보관됨`은 GitHub에서 보관 처리된 저장소입니다.\n')
+        '날짜는 한국 시간 기준입니다. `보관됨`은 GitHub에서 보관 처리된 저장소입니다.\n\n'
+        '[분류 기준](docs/classification-rules.md) · [검색과 관리 방법](docs/maintenance.md)\n')
     return {path: MARKER + text for path, text in pages.items()}
 
 
@@ -153,8 +174,9 @@ MARKER = '<!-- catalog.py 생성 문서: data/stars.json에서 수정하세요. 
 
 def publish(root, pages, check=False):
     targets = {root / name: text for name, text in pages.items()}
-    stale = [p for p in (root / 'stars/categories').glob('*.md')
-             if p not in targets and p.read_text(encoding='utf-8').startswith(MARKER)]
+    optional = [root / 'stars/thoughts.md', *(root / 'stars/categories').glob('*.md')]
+    stale = [p for p in optional if p not in targets and p.is_file()
+             and p.read_text(encoding='utf-8').startswith(MARKER)]
     changed = [p for p, text in targets.items()
                if not p.exists() or p.read_text(encoding='utf-8') != text]
     if check:
@@ -183,10 +205,12 @@ def report(old, new):
     print(f'공개 Star {len(old)} → {len(new)}개')
 
 
-def find(rows, words, category=None):
+def find(rows, words, category=None, thoughts=False):
     matches = []
     for row in rows:
         if category and row['category'] != category:
+            continue
+        if thoughts and not row['note'].strip():
             continue
         text = ' '.join([row['name'], row['summary'], *row['tags'],
                          row['language'] or '', row['note']]).casefold()
@@ -205,8 +229,9 @@ def main():
     check = commands.add_parser('check', help='데이터와 생성 문서 검증')
     check.add_argument('--strict', action='store_true', help='미분류도 오류로 처리')
     check.add_argument('--live', action='store_true', help='GitHub 최신 공개 목록과도 비교')
-    search = commands.add_parser('find', help='용도, 이름, 태그, 언어, 메모에서 검색')
+    search = commands.add_parser('find', help='용도, 이름, 태그, 언어, 내 생각에서 검색')
     search.add_argument('--category', help='지정한 분류 키에서만 검색')
+    search.add_argument('--thoughts', action='store_true', help='내 생각을 남긴 프로젝트만 검색')
     search.add_argument('words', nargs='*')
     args = parser.parse_args()
     original = STARS.read_text(encoding='utf-8')
@@ -215,13 +240,16 @@ def main():
     categories = json.loads(CATEGORIES.read_text(encoding='utf-8'))
     validate(rows, categories, getattr(args, 'strict', False))
     if args.action == 'find':
-        if not args.category and not args.words:
-            parser.error('검색어나 --category를 입력하세요.')
+        if not args.category and not args.words and not args.thoughts:
+            parser.error('검색어, --category, --thoughts 중 하나 이상을 입력하세요.')
         if args.category and args.category not in categories:
             parser.error('사용 가능한 분류: ' + ', '.join(categories))
-        matches = find(rows, args.words, args.category)
+        matches = find(rows, args.words, args.category, args.thoughts)
         for row in matches:
-            print(f"https://github.com/{row['name']}  {row['summary']}")
+            print(f"https://github.com/{row['name']}  [{categories[row['category']]}]")
+            print('  ' + row['summary'])
+            if row['note'].strip():
+                print('  내 생각: ' + ' '.join(row['note'].split()))
         if not matches:
             print('일치하는 항목이 없습니다.')
         return

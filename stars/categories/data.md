@@ -2,7 +2,7 @@
 
 # 데이터 분석·머신러닝
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 15개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -23,3 +23,5 @@
 | [roboflow/supervision](https://github.com/roboflow/supervision) | 영상에서 모델이 탐지한 물체를 표시하고 특정 영역에 들어오거나 기준선을 통과한 물체를 집계하는 Python 도구이다. | 컴퓨터 비전 · 객체 탐지 · 영상 주석 · 통과량 집계 · Python | 2026-08-06 |
 | [google-research/timesfm](https://github.com/google-research/timesfm) | 일별 수요나 시간별 측정값처럼 시간 순서로 쌓인 데이터를 입력받아 다음 구간의 값을 예측하는 사전 학습 모델이다. | 시계열 예측 · 수요 예측 · 사전 학습 모델 · 시계열 분석 · Python | 2026-09-03 |
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 국가별 위험을 살필 때 지역별 뉴스와 분쟁, 주요 해상 운송로의 상황을 한 화면에 표시한다. | 국제 정세 · 실시간 대시보드 · 해상 운송 · 국가별 위험 · REST API · TypeScript | 2026-12-11 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category data`

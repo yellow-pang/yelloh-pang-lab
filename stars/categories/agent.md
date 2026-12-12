@@ -2,7 +2,7 @@
 
 # AI 에이전트·개인 비서
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 28개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -36,3 +36,5 @@
 | [yc-software/qm](https://github.com/yc-software/qm) | 팀원이 Slack이나 웹에서 같은 AI 에이전트에 코드 실행과 연동 도구 조회, 예약 작업을 요청한다. | 팀 협업 · Slack · 공유 에이전트 · 예약 작업 · 자체 호스팅 · TypeScript | 2026-12-07 |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 복잡한 작업을 여러 에이전트에 나눠 맡길 때 역할을 조정하고 작업 기억과 외부 도구를 연결한다. | 에이전트 협업 · Claude Code · Codex · 공유 메모리 · 작업 조율 · TypeScript | 2026-09-07 |
 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 역할이 다른 AI 에이전트들이 시장 자료를 분석하고 서로의 판단을 토론하는 과정을 실험하는 연구 도구이다. | 금융 연구 · 다중 에이전트 · 시장 분석 · LLM 토론 · TypeScript | 2026-08-26 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category agent`

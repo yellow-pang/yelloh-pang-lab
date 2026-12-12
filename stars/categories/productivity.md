@@ -2,7 +2,7 @@
 
 # 생산성·협업·문서
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 27개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -35,3 +35,5 @@
 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | 고객의 연락처와 상담 진행 상황을 기록하고 후속 활동을 정리하는 고객 관리 도구이다. | 고객 관리 · CRM · 연락처 · 영업 진행 상황 · 후속 활동 · TypeScript | 2026-10-22 |
 | [dream-num/univer](https://github.com/dream-num/univer) | 웹 앱에 스프레드시트나 문서 편집기를 넣을 때 내용 표시와 편집, 수식 계산 기능을 제공하는 개발 도구 모음이다. | 문서 편집 · Office SDK · 스프레드시트 · 수식 계산 · 웹 편집기 · TypeScript | 2026-09-23 |
 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 팀원들이 WhatsApp 메시지에 함께 응대할 수 있도록 공용 수신함과 고객 연락처, 영업 현황을 한곳에서 관리한다. | 고객 관리 · WhatsApp · CRM · 공용 수신함 · 영업 단계 · 자체 호스팅 · TypeScript | 2026-12-07 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category productivity`

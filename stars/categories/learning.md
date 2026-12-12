@@ -2,7 +2,7 @@
 
 # 학습·참고 자료
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 40개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -48,3 +48,5 @@
 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 시스템과 네트워크를 관리할 때 필요한 명령어 예시와 도구, 사용 설명서를 주제별로 모은 참고 자료집이다. | 시스템 관리 · CLI · 네트워크 운영 · 명령어 요약표 | 2026-10-12 |
 | [zyronon/TypeWords](https://github.com/zyronon/TypeWords) | 영어 단어와 문장을 따라 쓰거나 듣고 입력하면서 철자를 익히고 틀린 단어를 따로 모아 복습한다. | 영어 학습 · 타자 연습 · 받아쓰기 · 오답 복습 · 철자 암기 · Vue | 2026-09-03 |
 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 새로운 기술 동향을 파악할 때 참고할 글과 소프트웨어, 학습 자료를 매주 선별해 소개하는 중국어 주간지이다. | 기술 동향 · 개발 뉴스레터 · 중국어 · 소프트웨어 소개 · 주간 큐레이션 | 2026-09-22 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category learning`

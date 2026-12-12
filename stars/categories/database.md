@@ -2,7 +2,7 @@
 
 # 데이터베이스·검색 엔진
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 7개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -15,3 +15,5 @@
 | [pgsty/pigsty](https://github.com/pgsty/pigsty) | PostgreSQL을 직접 운영할 때 장애 대응과 특정 시점 복구, 상태 점검 도구를 함께 제공하는 배포판이다. | 데이터베이스 운영 · PostgreSQL · 고가용성 · 시점 복구 · PITR · 모니터링 · Shell | 2026-12-03 |
 | [RyanCodrai/turbovec](https://github.com/RyanCodrai/turbovec) | 글이나 이미지의 특징을 담은 벡터를 압축해 저장하고 검색할 때 입력한 벡터와 비슷한 항목을 반환한다. | 유사도 검색 · 벡터 인덱스 · TurboQuant · Rust · Python | 2026-08-21 |
 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | 코드와 문서, 로그를 색인하고 키워드 검색과 의미 검색을 결합해 에이전트가 필요한 자료를 찾도록 지원한다. | 문서 검색 · Rust · MCP · 벡터 검색 · 혼합 검색 · 코드 색인 | 2026-10-16 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category database`

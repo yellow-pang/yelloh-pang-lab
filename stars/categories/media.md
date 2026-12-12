@@ -2,7 +2,7 @@
 
 # 미디어 편집·유틸리티
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 18개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -26,3 +26,5 @@
 | [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | Android TV에서 리모컨으로 동영상을 탐색하고 재생 속도와 버튼 동작을 취향에 맞게 설정한다. | 동영상 재생 · Android TV · 리모컨 설정 · 재생 속도 · SponsorBlock · Java | 2026-09-14 |
 | [Stremio/stremio-web](https://github.com/Stremio/stremio-web) | 브라우저에서 영상 목록을 탐색하고 개인 보관함을 관리하며 애드온을 통해 연결한 영상을 재생한다. | 영상 스트리밍 · 웹 플레이어 · React · 미디어 보관함 · 애드온 · TypeScript | 2026-09-07 |
 | [pablostanley/yoinks](https://github.com/pablostanley/yoinks) | 터미널에 영상 주소를 넣고 해상도를 골라 동영상을 내려받거나 소리만 별도 파일로 저장하는 도구이다. | 영상 다운로드 · yt-dlp · FFmpeg · MP3 추출 · 해상도 선택 · TypeScript | 2026-10-02 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category media`

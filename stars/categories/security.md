@@ -2,7 +2,7 @@
 
 # 보안·개인정보
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 16개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -24,3 +24,5 @@
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 여러 소셜 네트워크에서 내가 쓰는 사용자 이름과 같은 이름의 공개 계정이 있는지 확인하는 명령줄 도구이다. | 개인정보 점검 · 공개 계정 확인 · 사용자 이름 · 소셜 네트워크 · CLI · Python | 2026-11-09 |
 | [kaifcodec/user-scanner](https://github.com/kaifcodec/user-scanner) | 개인정보 노출을 점검할 때 자신의 이메일 주소나 사용자 이름과 관련된 온라인 계정 흔적을 조사한다. | 개인정보 점검 · OSINT · 디지털 발자국 · 온라인 계정 · 사용자 이름 · Python | 2026-09-01 |
 | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | 비밀번호 금고를 직접 운영할 때 기존 Bitwarden 앱과 동기화할 수 있는 비공식 호환 서버이다. | 비밀번호 관리 · Bitwarden · Rust · 자체 호스팅 · 금고 동기화 | 2026-09-15 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category security`

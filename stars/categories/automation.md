@@ -2,7 +2,7 @@
 
 # 브라우저·작업 자동화
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 17개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -25,3 +25,5 @@
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 로그인한 Chrome에서 페이지 이동과 입력 같은 작업을 명령줄로 실행해 웹사이트 이용을 자동화한다. | 브라우저 자동화 · Chrome · CLI · 웹 양식 입력 · 로그인 세션 · JavaScript | 2026-12-08 |
 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 웹에서 데이터를 수집할 때 HTTP 요청이나 브라우저로 페이지를 불러와 필요한 내용을 추출하는 Python 프레임워크이다. | 웹 데이터 수집 · Python · 웹 스크래핑 · 크롤링 · 브라우저 렌더링 | 2026-11-03 |
 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | 잠재 고객을 찾고 수신자에 맞게 소개 메일을 작성해 발송한 뒤 답장을 처리하는 과정을 자동화한다. | 영업 자동화 · AI 에이전트 · 잠재 고객 발굴 · 이메일 발송 · 답장 관리 · Python | 2026-12-10 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category automation`

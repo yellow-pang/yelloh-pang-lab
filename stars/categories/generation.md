@@ -2,7 +2,7 @@
 
 # 이미지·영상·음성 생성
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 9개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -17,3 +17,5 @@
 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 녹음한 음성을 글로 옮기거나 목소리 프로필을 골라 작성한 대본을 말소리로 변환한다. | 음성 합성 · TTS · STT · 받아쓰기 · 목소리 프로필 · Python | 2026-09-17 |
 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 영상 더빙이나 오디오북을 제작할 때 컴퓨터에서 직접 목소리를 설계하고 대본을 음성으로 합성한다. | 영상 더빙 · TTS · 오디오북 제작 · 음성 설계 · 로컬 음성 합성 · Python | 2026-09-03 |
 | [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) | 가사와 음악 스타일을 입력하면 보컬과 반주가 어우러진 노래를 생성한다. | 음악 생성 · 가사 입력 · 보컬 합성 · 반주 생성 · Python | 2026-09-14 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category generation`

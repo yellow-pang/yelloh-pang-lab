@@ -2,7 +2,7 @@
 
 # Skills·MCP·플러그인
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 67개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -75,3 +75,5 @@
 | [obra/superpowers](https://github.com/obra/superpowers) | 코딩 에이전트가 설계를 먼저 검토받고 구현 계획에 따라 테스트 작성과 코드 리뷰를 진행하도록 돕는 스킬 모음이다. | 설계 검토 · TDD · 코드 리뷰 · 하위 에이전트 · 구현 계획 · Shell | 2026-08-06 |
 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | 에이전트가 여러 제공자의 외부 도구를 목록에서 찾고 공통 접속 토큰으로 호출하도록 요청을 중계한다. | 도구 연동 · API 프록시 · 도구 레지스트리 · 에이전트 도구 검색 · Python | 2026-09-23 |
 | [browser-use/video-use](https://github.com/browser-use/video-use) | 코딩 에이전트가 원본 영상을 분석하고 편집안을 세워 최종 영상 파일을 만들도록 돕는 스킬과 스크립트 모음이다. | 영상 편집 · Python · 렌더링 · 에이전트 스킬 · 대화형 편집 | 2026-09-02 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category skills`

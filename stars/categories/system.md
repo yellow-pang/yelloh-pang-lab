@@ -2,7 +2,7 @@
 
 # 운영체제·하드웨어·시스템
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 13개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -21,3 +21,5 @@
 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | Windows를 설치하기 전에 원본 설치 이미지에서 불필요한 앱과 구성 요소를 빼고 맞춤형 ISO 파일을 생성한다. | 운영체제 설치 · Windows 11 · ISO · WinUI · 설치 이미지 경량화 · C# | 2026-10-15 |
 | [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) | iOS 동작을 연구하거나 디버깅할 때 Apple Silicon 기반 Mac에서 가상 아이폰을 실행한다. | 기기 가상화 · iOS · Apple Silicon · Virtualization.framework · 디버깅 · Swift | 2026-09-17 |
 | [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer) | 게임 보조 앱의 화면과 동작을 개인 설정에 맞게 바꾸고 사용자 스크립트를 추가하는 비공식 확장 도구이다. | 화면 사용자화 · WeMod · 사용자 스크립트 · 로컬 클라이언트 · 웹 패널 · C# | 2026-09-01 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category system`

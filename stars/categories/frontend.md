@@ -2,7 +2,7 @@
 
 # 프론트엔드·UI
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 11개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -19,3 +19,5 @@
 | [solidjs/solid](https://github.com/solidjs/solid) | 웹 앱의 데이터가 바뀌면 가상 DOM을 거치지 않고 해당 값에 연결된 화면 요소만 직접 갱신한다. | 반응형 UI · JavaScript · DOM 갱신 · 세밀한 반응성 · TypeScript | 2026-11-19 |
 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | 웹 앱을 빌드할 때 개발자가 작성한 화면 컴포넌트를 DOM을 직접 갱신하는 JavaScript 코드로 변환한다. | 웹 앱 개발 · 컴포넌트 · 컴파일러 · JavaScript · DOM 갱신 | 2026-11-17 |
 | [vercel-labs/ui](https://github.com/vercel-labs/ui) | 웹 화면을 만들 때 키보드 탐색과 포커스 이동, 항목 선택 동작을 여러 프레임워크에서 재사용하도록 지원한다. | 웹 접근성 · 키보드 탐색 · 포커스 관리 · ARIA · React · Vue · TypeScript | 2026-12-03 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category frontend`

@@ -2,7 +2,7 @@
 
 # AI 모델·로컬 추론
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 19개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -27,3 +27,5 @@
 | [huggingface/transformers](https://github.com/huggingface/transformers) | 텍스트와 이미지, 음성 등을 처리하는 모델을 PyTorch로 정의하고 같은 구조로 학습과 추론을 수행하도록 지원한다. | 모델 학습 · PyTorch · 사전 학습 모델 · 멀티모달 · 추론 · Python | 2026-08-12 |
 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 개인 컴퓨터에서 언어 모델과 이미지 생성 모델을 불러와 실행하고 새 데이터로 추가 학습하는 환경이다. | 로컬 추론 · 미세 조정 · 확산 모델 · GGUF · MLX · Python | 2026-08-14 |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 학습된 언어 모델을 서버에서 실행할 때 여러 사용자의 요청을 모아 처리하고 응답을 생성하는 추론 엔진이다. | 모델 서빙 · LLM · 배치 처리 · 추론 서버 · Python | 2026-10-21 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category inference`

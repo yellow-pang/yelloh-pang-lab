@@ -1,8 +1,8 @@
 <!-- catalog.py 생성 문서: data/stars.json에서 수정하세요. -->
 
-# 최근 추가
+# 최근 Star
 
-[처음으로](../README.md) · [전체 목록](all.md) · [최근 추가](recent.md)
+[용도별로 찾기](../README.md#용도별로-찾기) · [전체 Star](all.md)
 
 30개 · 최근 Star 순 · 날짜는 한국 시간 기준
 

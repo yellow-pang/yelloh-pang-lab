@@ -2,7 +2,7 @@
 
 # 지식 검색·RAG·에이전트 기억
 
-[처음으로](../../README.md) · [전체 목록](../all.md) · [최근 추가](../recent.md)
+[다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
 17개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
@@ -25,3 +25,5 @@
 | [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) | AI 앱이 이전 대화에서 파악한 사실과 문서를 보관하고 다음 요청에 필요한 정보를 찾아 쓸 수 있도록 지원한다. | 대화 기억 · Memory API · MCP · 문맥 검색 · 장기 기억 · TypeScript | 2026-09-19 |
 | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 팀의 대화와 문서, 코드에서 얻은 지식을 저장하고 접근 권한에 따라 여러 에이전트가 찾아 쓰도록 관리한다. | 지식 공유 · 에이전트 기억 · 접근 권한 · LLM Wiki · 코드 그래프 · TypeScript | 2026-08-04 |
 | [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 여러 문서에서 질문과 관련된 내용을 찾아 답변을 생성하고 같은 자료로 위키를 구성한다. | 문서 검색 · RAG · 지식 기반 · 질의응답 · 위키 생성 · Go | 2026-09-17 |
+
+[이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category memory`
