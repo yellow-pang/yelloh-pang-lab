@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-33개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+36개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -15,7 +15,9 @@
 | [coder/coder](https://github.com/coder/coder) | 원격 개발 환경을 마련할 때 Terraform으로 작업 공간을 정의하고 쓰지 않는 환경은 자동으로 종료한다. | 원격 개발 · Terraform · 클라우드 작업 공간 · 자동 종료 · 자체 호스팅 · Go | 2026-09-18 |
 | [Swordfish90/cool-retro-term](https://github.com/Swordfish90/cool-retro-term) | 터미널에서 명령을 실행할 때 옛 브라운관의 색감과 빛 번짐, 굽은 화면을 재현한다. | 터미널 꾸미기 · CRT · Qt · 터미널 에뮬레이터 · 레트로 화면 · QML | 2026-09-14 |
 | [cypress-io/cypress](https://github.com/cypress-io/cypress) | 웹 앱에서 사용자가 클릭하거나 입력하는 과정을 브라우저로 재현하고 결과가 예상과 일치하는지 검사한다. | 웹 테스트 · 브라우저 자동화 · E2E · 사용자 동작 검증 · TypeScript | 2026-08-05 |
-| [e2e-inc/e2e](https://github.com/e2e-inc/e2e) | 웹과 모바일 앱을 시험할 때 사용자 행동은 자연어로 에이전트에게 지시하고 예상한 결과가 나왔는지는 코드로 검증한다. | 앱 테스트 · E2E · 자연어 테스트 · 결과 검증 · 모바일 QA · TypeScript | 2026-10-07 |
+| [e2e-inc/e2e](https://github.com/e2e-inc/e2e) | 웹과 모바일 앱을 테스트할 때 화면 요소를 직접 지정하거나 자연어로 조작을 지시해 사용자 행동을 재현하고 결과를 검증한다. | 앱 테스트 · E2E · 자연어 테스트 · 화면 요소 선택 · 결과 검증 · 모바일 QA · TypeScript | 2026-10-07 |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 프로그램에서 느린 부분을 찾아 복사본에서 코드를 고친 뒤 실행 결과가 같은지 확인하고 소요 시간과 메모리 사용량을 비교한다. | 성능 최적화 · 벤치마크 · 프로파일링 · 메모리 사용량 · 결과 검증 · Rust | 2026-11-30 |
+| [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Windows에서 코딩 에이전트가 셸 명령을 실행하고 웹 문서에서 필요한 부분만 읽도록 돕는다. | Windows · 셸 명령 실행 · 코딩 에이전트 · 웹 문서 추출 · MCP · Rust | 2026-12-14 |
 | [floci-io/floci](https://github.com/floci-io/floci) | 클라우드에 배포하기 전에 앱의 연동 기능을 시험할 수 있도록 로컬에서 AWS 서비스의 동작을 모방한다. | 로컬 테스트 · AWS 에뮬레이터 · 클라우드 개발 · 통합 테스트 · CI · Java | 2026-11-04 |
 | [fmtlib/fmt](https://github.com/fmtlib/fmt) | C++에서 문자와 숫자를 출력할 때 서식 문자열로 값의 순서와 표시 형식을 정하는 라이브러리이다. | 문자열 서식 · C++ · format · 숫자 출력 · 유니코드 | 2026-09-03 |
 | [genlayerlabs/genlayer-project-boilerplate](https://github.com/genlayerlabs/genlayer-project-boilerplate) | 웹 자료와 언어 모델을 활용하는 스마트 계약의 개발 과정을 예제 코드와 테스트로 보여 주는 프로젝트 템플릿이다. | 스마트 계약 · GenLayer · LLM · 통합 테스트 · 프로젝트 템플릿 · TypeScript | 2026-08-19 |
@@ -28,6 +30,7 @@
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | 컴파일러를 만들 때 소스 코드를 중간 표현으로 바꾸고 최적화해 대상 장치용 기계어를 생성하는 도구 모음이다. | 컴파일러 개발 · Clang · LLD · 중간 표현 · 코드 최적화 · LLVM | 2026-09-07 |
 | [tj/n](https://github.com/tj/n) | 프로젝트마다 필요한 Node.js 버전이 다를 때 여러 버전을 내려받아 보관하고 사용할 버전을 전환하는 도구이다. | 개발 환경 관리 · Node.js · 런타임 · 버전 전환 · Shell | 2026-09-23 |
 | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | 여러 버전의 자바스크립트 실행 환경을 설치하고 프로젝트에 맞춰 셸마다 사용할 버전을 전환하는 도구이다. | 버전 관리 · Node.js · Bash · 개발 환경 전환 · Shell | 2026-08-12 |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | C#과 .NET 앱을 개발할 때 코드를 수정하며 이전 실행 단계의 변수 값과 CPU·메모리 사용량을 살펴보는 개발 환경이다. | .NET · IDE · 디버깅 · 프로파일링 · Hot Reload · C# | 2026-12-17 |
 | [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector) | 스캔본과 텍스트 기반 PDF를 구분하고 문서에서 추출한 글자와 구조를 Markdown으로 변환한다. | 문서 처리 · PDF 분류 · 스캔본 판별 · 텍스트 추출 · Markdown · Rust | 2026-08-04 |
 | [php/php-src](https://github.com/php/php-src) | PHP 코드가 어떻게 실행되는지 살펴보거나 인터프리터를 직접 빌드할 때 쓰는 소스 코드이다. | 언어 구현 · PHP · 인터프리터 · 소스 빌드 · C | 2026-10-23 |
 | [vercel-labs/portless](https://github.com/vercel-labs/portless) | 로컬 개발 서버를 여러 개 띄울 때 포트 번호 대신 앱별로 정한 이름으로 접속할 수 있도록 주소를 연결한다. | 개발 서버 · localhost · 포트 관리 · 로컬 도메인 · 프록시 · TypeScript | 2026-09-03 |

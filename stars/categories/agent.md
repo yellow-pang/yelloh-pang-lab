@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-28개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+29개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -25,13 +25,14 @@
 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 여러 사용자가 웹이나 메신저에서 역할별 AI 비서에게 일을 맡기고 실행을 예약하는 자체 호스팅 플랫폼이다. | AI 비서 · 셀프호스팅 · 다중 사용자 · 메신저 연동 · 작업 예약 · Python | 2026-10-13 |
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 직접 운영하는 웹 화면에서 로컬 모델이나 외부 AI 서비스와 대화하고 문서 내용을 질문하는 도구이다. | AI 채팅 · Ollama · OpenAI 호환 API · 문서 질의응답 · 셀프호스팅 · Svelte | 2026-10-13 |
 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 자체 서버에서 AI 비서를 운영할 때 원하는 모델과 에이전트에 대화 화면과 외부 도구를 연결하는 작업 환경이다. | AI 비서 · AG-UI · 셀프호스팅 · 대화 인터페이스 · TypeScript | 2026-10-30 |
-| [nightly-labs/openbot](https://github.com/nightly-labs/openbot) | 여러 AI 에이전트에 일을 나눠 맡길 때 각자의 대화와 대기 작업을 관리하고 파일을 공유하는 데스크톱 앱이다. | 에이전트 협업 · Codex · 작업 대기열 · 파일 공유 · 로컬 작업 공간 · TypeScript | 2026-10-27 |
+| [openbot-hub/openbot](https://github.com/openbot-hub/openbot) | 여러 AI 에이전트에 일을 나눠 맡길 때 각자의 대화와 대기 작업을 관리하고 파일을 공유하는 데스크톱 앱이다. | 에이전트 협업 · Codex · 작업 대기열 · 파일 공유 · 로컬 작업 공간 · TypeScript | 2026-10-27 |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 메신저로 요청을 받으면 사용자 컴퓨터에서 대화 맥락에 맞게 도구와 기기 기능을 실행하는 AI 비서이다. | 개인 비서 · 메신저 연동 · 게이트웨이 · 기기 제어 · TypeScript | 2026-08-25 |
 | [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | 여러 AI 에이전트를 운영할 때 Rust 기반 실행 환경에서 작업 상태와 기억, 도구 권한을 함께 관리한다. | 에이전트 실행 · Rust · 작업 상태 · 권한 관리 · 다중 에이전트 | 2026-08-25 |
 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 채팅 앱에서 여러 AI 봇에 역할을 나눠 맡기고 봇이 가상 머신을 이용해 작업하도록 지원한다. | 봇 협업 · 채팅 앱 · 가상 머신 · 다중 에이전트 · TypeScript | 2026-11-09 |
 | [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) | 코딩 에이전트에 문헌 조사와 실험을 맡길 때 연구 방향별로 코드와 실행 결과를 나누어 관리한다. | 연구 자동화 · Git · 문헌 조사 · 실험 관리 · 연구 에이전트 · Rust | 2026-09-11 |
-| [andrewyng/openworker](https://github.com/andrewyng/openworker) | 데스크톱에서 조사와 글쓰기, 코드 검토를 에이전트에 맡기고 직접 승인할 작업을 지정한다. | 개인 비서 · 데스크톱 앱 · 자료 조사 · 실행 승인 · 에이전트 SDK · Python | 2026-12-07 |
+| [andrewyng/openworker](https://github.com/andrewyng/openworker) | 데스크톱에서 조사와 글쓰기, 코드 검토를 에이전트에 맡기고 직접 승인할 작업을 지정한다. | 개인 비서 · 데스크톱 앱 · 자료 조사 · 실행 승인 · 에이전트 SDK · Rust | 2026-12-07 |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 여러 AI 에이전트에 과제를 배정하고 작업별 진행 상황과 승인 대기 여부, 비용을 한 화면에서 관리한다. | 작업 배정 · 다중 에이전트 · 승인 관리 · 비용 추적 · TypeScript | 2026-08-13 |
+| [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | 여러 AI 에이전트에 역할을 나눠 주고 메신저 대화방이나 개인 컴퓨터에서 정해진 시간에 작업을 실행한다. | 에이전트 협업 · 메신저 봇 · 예약 실행 · 로컬 실행 · 비용 제한 · Python | 2026-12-14 |
 | [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 장시간 이어지는 코딩이나 조사 작업에서 Python 실행 상태를 유지하며 도구와 하위 에이전트를 조합해 작업을 수행한다. | 장기 작업 · Python · 하위 에이전트 · 세션 유지 · RLM · Rust | 2026-08-07 |
 | [yc-software/qm](https://github.com/yc-software/qm) | 팀원이 Slack이나 웹에서 같은 AI 에이전트에 코드 실행과 연동 도구 조회, 예약 작업을 요청한다. | 팀 협업 · Slack · 공유 에이전트 · 예약 작업 · 자체 호스팅 · TypeScript | 2026-12-07 |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 복잡한 작업을 여러 에이전트에 나눠 맡길 때 역할을 조정하고 작업 기억과 외부 도구를 연결한다. | 에이전트 협업 · Claude Code · Codex · 공유 메모리 · 작업 조율 · TypeScript | 2026-09-07 |

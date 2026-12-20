@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-27개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+29개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | [anomalyco/hex](https://github.com/anomalyco/hex) | 단축키를 누른 채 말하면 기기에서 음성을 글로 바꿔 사용 중인 앱에 붙여 넣는 도구이다. | 음성 입력 · STT · 단축키 받아쓰기 · 로컬 음성 인식 · Rust | 2026-11-02 |
 | [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | 프로젝트의 할 일을 보드에 분류하고 간트 차트로 일정을 확인하며 GitHub와 연동하는 작업 관리 앱이다. | 프로젝트 관리 · 작업 보드 · 간트 차트 · GitHub 연동 · 셀프 호스팅 · TypeScript | 2026-08-04 |
 | [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) | Windows에서 PDF 문서의 글자를 인식하고 본문을 수정하거나 주석과 서명을 추가하는 편집기이다. | 문서 편집 · PDF · Windows · OCR · 전자 서명 · 문서 병합 · C# | 2026-11-13 |
+| [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 이메일과 실시간 채팅으로 들어온 고객 문의를 공용 받은편지함에서 확인하고 처리 상태별로 관리한다. | 고객 지원 · 헬프데스크 · 공용 받은편지함 · 실시간 채팅 · 자체 호스팅 · Go | 2026-12-14 |
 | [localsend/localsend](https://github.com/localsend/localsend) | 같은 네트워크에 연결된 기기 사이에서 중앙 서버를 거치지 않고 파일과 메시지를 주고받는 앱이다. | 파일 전송 · 로컬 네트워크 · 기기 간 공유 · AirDrop 대안 · Dart | 2026-08-13 |
 | [logseq/logseq](https://github.com/logseq/logseq) | 메모를 페이지와 블록 단위로 작성하고 서로 참조하도록 연결해 관련 지식과 할 일을 함께 관리하는 도구이다. | 노트 정리 · 블록 참조 · 지식 관리 · 할 일 관리 · 페이지 연결 · Clojure | 2026-09-29 |
 | [macro-inc/macro](https://github.com/macro-inc/macro) | 팀의 이메일과 채팅, 문서, 할 일, 고객 정보를 서로 연결하고 한곳에서 검색할 수 있는 협업 공간이다. | 팀 협업 · 통합 검색 · CRM · 이메일 관리 · 공유 메모리 · Rust | 2026-08-13 |
@@ -30,6 +31,7 @@
 | [makeplane/plane](https://github.com/makeplane/plane) | 팀 프로젝트의 작업을 분류하고 스프린트별 일정과 진행 상황, 관련 문서를 한곳에서 관리한다. | 프로젝트 관리 · 스프린트 · 이슈 분류 · 팀 문서 · TypeScript | 2026-08-21 |
 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 여러 소셜 미디어 계정에 올릴 글을 작성하고 채널별로 발행을 예약한 뒤 반응을 분석하는 도구이다. | 게시물 예약 · SNS · 채널 관리 · 소셜 미디어 분석 · TypeScript | 2026-10-27 |
 | [f/prompts.chat](https://github.com/f/prompts.chat) | AI와 대화할 때 쓸 프롬프트를 검색하고 마음에 드는 예시를 모으거나 다른 사용자와 공유하는 웹 앱이다. | 프롬프트 관리 · ChatGPT · 프롬프트 공유 · 자체 호스팅 · MCP · MDX | 2026-09-04 |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 데스크톱에서 Teams 채팅을 주고받고 나를 언급한 메시지와 반응을 모아 보는 비공식 앱이다. | 메신저 · Teams · 채팅 · 데스크톱 앱 · Rust | 2026-12-17 |
 | [we-promise/sure](https://github.com/we-promise/sure) | 개인의 재정 상태를 살펴볼 때 계좌별 거래 내역과 잔액 변화를 한곳에서 관리하는 가계부 앱이다. | 개인 재무 관리 · 가계부 · 계좌 잔액 · 거래 내역 · 자체 호스팅 · Ruby | 2026-11-11 |
 | [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) | Mac에서 한 입력창으로 앱을 실행하고 파일을 검색하며 명령을 내릴 수 있는 실행기이다. | 앱 실행 · macOS · 런처 · 파일 검색 · 명령 실행 · Swift | 2026-09-17 |
 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | 고객의 연락처와 상담 진행 상황을 기록하고 후속 활동을 정리하는 고객 관리 도구이다. | 고객 관리 · CRM · 연락처 · 영업 진행 상황 · 후속 활동 · TypeScript | 2026-10-22 |

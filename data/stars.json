@@ -2,6 +2,417 @@
   "owner": "yellow-pang",
   "stars": [
     {
+      "id": 1151113612,
+      "name": "google-gemini/gemini-skills",
+      "starred_at": "2026-12-17T23:28:09Z",
+      "language": "Python",
+      "archived": false,
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "category": "skills",
+      "summary": "코딩 에이전트가 Gemini API와 SDK로 채팅이나 함수 호출 기능을 구현할 때 참고하는 스킬 모음이다.",
+      "tags": [
+        "에이전트 스킬",
+        "Gemini API",
+        "SDK",
+        "함수 호출",
+        "채팅 앱"
+      ],
+      "note": ""
+    },
+    {
+      "id": 74627617,
+      "name": "commaai/openpilot",
+      "starred_at": "2026-12-17T23:27:48Z",
+      "language": "Python",
+      "archived": false,
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "category": "system",
+      "summary": "지원 차량에 전용 장치를 연결해 운전자가 차로를 유지하도록 돕고 차선을 벗어나면 경고한다.",
+      "tags": [
+        "운전 보조",
+        "차로 유지",
+        "차선 이탈 경고",
+        "ADAS"
+      ],
+      "note": ""
+    },
+    {
+      "id": 280363952,
+      "name": "umami-software/umami",
+      "starred_at": "2026-12-17T04:58:57Z",
+      "language": "TypeScript",
+      "archived": false,
+      "description": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
+      "category": "monitoring",
+      "summary": "쿠키를 쓰지 않고 웹사이트 방문자가 어디서 들어와 어떤 행동을 하고 얼마나 다시 방문하는지 분석한다.",
+      "tags": [
+        "웹 분석",
+        "방문 통계",
+        "유입 경로",
+        "전환율",
+        "자체 호스팅"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1409045630,
+      "name": "danieldaeschle/rusty-teams",
+      "starred_at": "2026-12-16T23:34:13Z",
+      "language": "Rust",
+      "archived": false,
+      "description": "A fast, native Microsoft Teams chat client.",
+      "category": "productivity",
+      "summary": "데스크톱에서 Teams 채팅을 주고받고 나를 언급한 메시지와 반응을 모아 보는 비공식 앱이다.",
+      "tags": [
+        "메신저",
+        "Teams",
+        "채팅",
+        "데스크톱 앱"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1414867785,
+      "name": "Zaneris/passenger",
+      "starred_at": "2026-12-16T23:33:59Z",
+      "language": "C#",
+      "archived": false,
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "category": "devtools",
+      "summary": "C#과 .NET 앱을 개발할 때 코드를 수정하며 이전 실행 단계의 변수 값과 CPU·메모리 사용량을 살펴보는 개발 환경이다.",
+      "tags": [
+        ".NET",
+        "IDE",
+        "디버깅",
+        "프로파일링",
+        "Hot Reload"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1033427112,
+      "name": "jamwithai/production-agentic-rag-course",
+      "starred_at": "2026-12-16T23:32:44Z",
+      "language": "Python",
+      "archived": false,
+      "description": null,
+      "category": "learning",
+      "summary": "arXiv 논문을 수집하고 검색한 내용을 바탕으로 질문에 답하는 연구 도우미를 단계별로 만드는 실습 강의다.",
+      "tags": [
+        "RAG",
+        "논문 검색",
+        "arXiv",
+        "검색 증강 생성",
+        "실습 강의"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1172963839,
+      "name": "openai/plugins",
+      "starred_at": "2026-12-16T23:31:31Z",
+      "language": "JavaScript",
+      "archived": false,
+      "description": "OpenAI Plugins",
+      "category": "skills",
+      "summary": "Codex에서 디자인 작업이나 앱 개발을 할 때 쓸 스킬과 MCP 연동을 묶은 플러그인 예제를 제공한다.",
+      "tags": [
+        "Codex",
+        "플러그인 예제",
+        "MCP",
+        "에이전트 스킬",
+        "앱 개발"
+      ],
+      "note": ""
+    },
+    {
+      "id": 924058625,
+      "name": "vllm-project/vllm-ascend",
+      "starred_at": "2026-12-16T23:31:04Z",
+      "language": "Python",
+      "archived": false,
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "category": "inference",
+      "summary": "Ascend NPU가 장착된 서버에서 vLLM으로 언어 모델을 실행하도록 연결하는 하드웨어 플러그인이다.",
+      "tags": [
+        "모델 추론",
+        "vLLM",
+        "Ascend",
+        "NPU",
+        "모델 서빙"
+      ],
+      "note": ""
+    },
+    {
+      "id": 180687624,
+      "name": "aquasecurity/trivy",
+      "starred_at": "2026-12-16T23:30:06Z",
+      "language": "Go",
+      "archived": false,
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "category": "security",
+      "summary": "컨테이너 이미지와 코드 저장소에서 알려진 취약점, 잘못된 설정, 노출된 비밀 정보를 점검한다.",
+      "tags": [
+        "컨테이너 보안",
+        "취약점 검사",
+        "설정 점검",
+        "SBOM",
+        "Kubernetes"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1087192965,
+      "name": "shanraisshan/claude-code-best-practice",
+      "starred_at": "2026-12-16T23:29:33Z",
+      "language": "HTML",
+      "archived": false,
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "category": "learning",
+      "summary": "Claude Code에서 하위 에이전트와 스킬, 명령을 구성하고 함께 쓰는 방법을 예제로 설명한다.",
+      "tags": [
+        "Claude Code",
+        "서브에이전트",
+        "스킬 설정",
+        "코딩 워크플로",
+        "활용 예제"
+      ],
+      "note": ""
+    },
+    {
+      "id": 234231371,
+      "name": "gofiber/fiber",
+      "starred_at": "2026-12-16T23:29:17Z",
+      "language": "Go",
+      "archived": false,
+      "description": "⚡️ Express inspired web framework written in Go",
+      "category": "backend",
+      "summary": "Go로 웹 서버를 만들 때 요청 경로별로 처리 함수를 연결하고 공통 처리를 미들웨어로 추가한다.",
+      "tags": [
+        "웹 프레임워크",
+        "HTTP 서버",
+        "라우팅",
+        "미들웨어",
+        "REST API"
+      ],
+      "note": ""
+    },
+    {
+      "id": 3351871,
+      "name": "qbittorrent/qBittorrent",
+      "starred_at": "2026-12-14T23:34:51Z",
+      "language": "C++",
+      "archived": false,
+      "description": "qBittorrent BitTorrent client",
+      "category": "media",
+      "summary": "BitTorrent로 파일을 내려받거나 공유하고 여러 파일의 전송 상태를 한 화면에서 관리한다.",
+      "tags": [
+        "토렌트",
+        "BitTorrent",
+        "파일 공유",
+        "다운로드",
+        "P2P"
+      ],
+      "note": ""
+    },
+    {
+      "id": 468576060,
+      "name": "openai/openai-cookbook",
+      "starred_at": "2026-12-14T23:34:44Z",
+      "language": "Jupyter Notebook",
+      "archived": false,
+      "description": "Examples and guides for using the OpenAI API",
+      "category": "learning",
+      "summary": "OpenAI API로 텍스트를 분류하거나 코딩 에이전트를 만드는 방법을 예제 코드와 함께 설명한다.",
+      "tags": [
+        "OpenAI API",
+        "Python 예제",
+        "임베딩",
+        "텍스트 분류",
+        "에이전트 개발"
+      ],
+      "note": ""
+    },
+    {
+      "id": 111583593,
+      "name": "Genymobile/scrcpy",
+      "starred_at": "2026-12-14T23:34:11Z",
+      "language": "C",
+      "archived": false,
+      "description": "Display and control your Android device",
+      "category": "system",
+      "summary": "USB나 네트워크로 연결한 안드로이드 기기의 화면을 컴퓨터에 띄우고 키보드와 마우스로 조작한다.",
+      "tags": [
+        "화면 미러링",
+        "Android",
+        "기기 제어",
+        "USB",
+        "무선 연결"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1403446451,
+      "name": "horizon-rust/horizon",
+      "starred_at": "2026-12-14T23:33:24Z",
+      "language": "Rust",
+      "archived": false,
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "category": "system",
+      "summary": "Minecraft Java Edition 사용자가 기존 월드를 열거나 서버에 접속할 수 있도록 Rust로 다시 만든 게임 실행 환경이다.",
+      "tags": [
+        "마인크래프트",
+        "Minecraft Java Edition",
+        "게임 클라이언트",
+        "게임 서버",
+        "월드 호환"
+      ],
+      "note": ""
+    },
+    {
+      "id": 489384246,
+      "name": "antoniaci/blackbird",
+      "starred_at": "2026-12-13T23:38:49Z",
+      "language": "Python",
+      "archived": false,
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "category": "security",
+      "summary": "자신의 사용자 이름이나 이메일 주소와 일치하는 공개 계정 정보를 여러 서비스에서 찾아 노출 범위를 확인한다.",
+      "tags": [
+        "개인정보 노출",
+        "공개 정보",
+        "OSINT",
+        "계정 검색"
+      ],
+      "note": ""
+    },
+    {
+      "id": 774497032,
+      "name": "MervinPraison/PraisonAI",
+      "starred_at": "2026-12-13T23:38:47Z",
+      "language": "Python",
+      "archived": false,
+      "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
+      "category": "agent",
+      "summary": "여러 AI 에이전트에 역할을 나눠 주고 메신저 대화방이나 개인 컴퓨터에서 정해진 시간에 작업을 실행한다.",
+      "tags": [
+        "에이전트 협업",
+        "메신저 봇",
+        "예약 실행",
+        "로컬 실행",
+        "비용 제한"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1158588224,
+      "name": "AlexsJones/llmfit",
+      "starred_at": "2026-12-13T23:38:45Z",
+      "language": "Rust",
+      "archived": false,
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "category": "inference",
+      "summary": "내 컴퓨터의 CPU와 GPU, 메모리를 확인해 로컬에서 실행할 수 있는 언어 모델과 양자화 방식을 비교한다.",
+      "tags": [
+        "로컬 모델 선택",
+        "LLM",
+        "메모리 요구량",
+        "VRAM",
+        "양자화",
+        "하드웨어 호환성"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1065059442,
+      "name": "KeygraphHQ/shannon",
+      "starred_at": "2026-12-13T23:38:03Z",
+      "language": "TypeScript",
+      "archived": false,
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "category": "security",
+      "summary": "허가받은 웹 앱과 API의 소스 코드와 실행 환경을 AI로 점검하고 확인된 보안 문제를 보고서로 정리한다.",
+      "tags": [
+        "웹 보안",
+        "API 보안",
+        "보안 점검",
+        "취약점 보고서"
+      ],
+      "note": ""
+    },
+    {
+      "id": 799527113,
+      "name": "abhinavxd/libredesk",
+      "starred_at": "2026-12-13T23:36:27Z",
+      "language": "Go",
+      "archived": false,
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "category": "productivity",
+      "summary": "이메일과 실시간 채팅으로 들어온 고객 문의를 공용 받은편지함에서 확인하고 처리 상태별로 관리한다.",
+      "tags": [
+        "고객 지원",
+        "헬프데스크",
+        "공용 받은편지함",
+        "실시간 채팅",
+        "자체 호스팅"
+      ],
+      "note": ""
+    },
+    {
+      "id": 582971409,
+      "name": "jnidzwetzki/pg-lock-tracer",
+      "starred_at": "2026-12-13T23:21:59Z",
+      "language": "Python",
+      "archived": false,
+      "description": "An eBPF based lock tracer for PostgreSQL",
+      "category": "monitoring",
+      "summary": "PostgreSQL에서 여러 작업이 같은 데이터를 쓰려고 기다릴 때 eBPF로 잠금이 걸리고 풀리는 시점을 추적한다.",
+      "tags": [
+        "PostgreSQL",
+        "잠금 추적",
+        "락 경합",
+        "대기 시간",
+        "eBPF"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1485631459,
+      "name": "QwinkleTee/fastsh",
+      "starred_at": "2026-12-13T23:21:48Z",
+      "language": "Rust",
+      "archived": false,
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "category": "devtools",
+      "summary": "Windows에서 코딩 에이전트가 셸 명령을 실행하고 웹 문서에서 필요한 부분만 읽도록 돕는다.",
+      "tags": [
+        "Windows",
+        "셸 명령 실행",
+        "코딩 에이전트",
+        "웹 문서 추출",
+        "MCP"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1476711756,
+      "name": "monancho/pixel-biosphere",
+      "starred_at": "2026-12-12T02:12:09Z",
+      "language": "TypeScript",
+      "archived": false,
+      "description": "Procedural pixel-art planet generator in TypeScript + WebGPU (proof of concept). Zoom from an orbiting globe down to a single riverbank and explore on foot, with day/night, terrain-driven weather and ambient sound. Runs in your browser.",
+      "category": "design",
+      "summary": "브라우저에서 픽셀 아트 행성을 만들고 우주에서 본 모습부터 강가의 지형까지 확대해 탐색한다.",
+      "tags": [
+        "픽셀 아트",
+        "행성 생성",
+        "절차적 지형",
+        "WebGPU",
+        "브라우저 그래픽"
+      ],
+      "note": ""
+    },
+    {
       "id": 1130564872,
       "name": "koala73/worldmonitor",
       "starred_at": "2026-12-10T23:43:42Z",
@@ -184,7 +595,7 @@
       "starred_at": "2026-12-09T23:15:02Z",
       "language": "Python",
       "archived": false,
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "category": "agent",
       "summary": "메신저 대화방에 AI 비서를 연결해 등록한 자료를 바탕으로 질문에 답하고 정해 둔 작업을 처리한다.",
       "tags": [
@@ -444,7 +855,7 @@
       "id": 1306128367,
       "name": "andrewyng/openworker",
       "starred_at": "2026-12-06T23:51:18Z",
-      "language": "Python",
+      "language": "Rust",
       "archived": false,
       "description": null,
       "category": "agent",
@@ -769,14 +1180,14 @@
       "starred_at": "2026-11-29T23:35:17Z",
       "language": "Rust",
       "archived": false,
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
-      "category": "coding",
-      "summary": "앱에서 시간이 오래 걸리는 함수만 찾아 코딩 에이전트가 Rust로 옮긴 뒤 기존 함수와 실행 결과를 비교한다.",
+      "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "category": "devtools",
+      "summary": "프로그램에서 느린 부분을 찾아 복사본에서 코드를 고친 뒤 실행 결과가 같은지 확인하고 소요 시간과 메모리 사용량을 비교한다.",
       "tags": [
         "성능 최적화",
-        "Rust",
+        "벤치마크",
         "프로파일링",
-        "코드 변환",
+        "메모리 사용량",
         "결과 검증"
       ],
       "note": ""
@@ -1075,7 +1486,7 @@
       "starred_at": "2026-11-15T23:35:51Z",
       "language": "TypeScript",
       "archived": false,
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. ",
       "category": "coding",
       "summary": "에이전트가 제안한 계획과 문서, 코드 변경 사항에 주석을 달고 팀의 검토 의견을 에이전트에 전달한다.",
       "tags": [
@@ -1199,7 +1610,7 @@
       "starred_at": "2026-11-15T23:32:55Z",
       "language": "Python",
       "archived": false,
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "category": "skills",
       "summary": "허가받은 보안 점검에서 공개된 취약점 보고 사례를 참고해 점검 항목을 검토하는 Claude Code 스킬 모음이다.",
       "tags": [
@@ -1255,7 +1666,7 @@
       "starred_at": "2026-11-12T23:21:12Z",
       "language": "TypeScript",
       "archived": false,
-      "description": "An open-source AI coding agent that lives in your terminal.",
+      "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "category": "coding",
       "summary": "터미널이나 편집기에서 AI 에이전트에 코드 검토와 테스트 실행을 맡기고 변경 요청을 작성한다.",
       "tags": [
@@ -2075,7 +2486,7 @@
       "starred_at": "2026-10-27T23:22:15Z",
       "language": "Python",
       "archived": false,
-      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
       "category": "agent",
       "summary": "학습자가 올린 자료와 이전 질문을 바탕으로 개념을 설명하고 복습용 연습 문제를 만드는 AI 튜터이다.",
       "tags": [
@@ -2088,11 +2499,11 @@
     },
     {
       "id": 1332461149,
-      "name": "nightly-labs/openbot",
+      "name": "openbot-hub/openbot",
       "starred_at": "2026-10-26T23:41:05Z",
       "language": "TypeScript",
       "archived": false,
-      "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+      "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
       "category": "agent",
       "summary": "여러 AI 에이전트에 일을 나눠 맡길 때 각자의 대화와 대기 작업을 관리하고 파일을 공유하는 데스크톱 앱이다.",
       "tags": [
@@ -2180,7 +2591,7 @@
       "starred_at": "2026-10-25T23:40:29Z",
       "language": "Python",
       "archived": false,
-      "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
+      "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
       "category": "skills",
       "summary": "Claude Code로 웹사이트의 검색 노출 문제를 진단하고 근거와 개선 우선순위를 담은 보고서를 만드는 스킬 모음이다.",
       "tags": [
@@ -2339,7 +2750,7 @@
       "starred_at": "2026-10-22T10:26:23Z",
       "language": "Go",
       "archived": false,
-      "description": "freehire — the open-source search engine for job seekers",
+      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
       "category": "productivity",
       "summary": "여러 채용 사이트의 공고를 같은 형식으로 모아 검색하고 이력서와 지원 내역을 함께 관리하는 구직 도구이다.",
       "tags": [
@@ -3014,13 +3425,14 @@
       "starred_at": "2026-10-06T23:08:48Z",
       "language": "TypeScript",
       "archived": false,
-      "description": "Next generation e2e testing framework for web and mobile apps.",
+      "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
       "category": "devtools",
-      "summary": "웹과 모바일 앱을 시험할 때 사용자 행동은 자연어로 에이전트에게 지시하고 예상한 결과가 나왔는지는 코드로 검증한다.",
+      "summary": "웹과 모바일 앱을 테스트할 때 화면 요소를 직접 지정하거나 자연어로 조작을 지시해 사용자 행동을 재현하고 결과를 검증한다.",
       "tags": [
         "앱 테스트",
         "E2E",
         "자연어 테스트",
+        "화면 요소 선택",
         "결과 검증",
         "모바일 QA"
       ],
@@ -4230,7 +4642,7 @@
       "id": 976921297,
       "name": "asgeirtj/system_prompts_leaks",
       "starred_at": "2026-09-13T23:31:52Z",
-      "language": "Python",
+      "language": "JavaScript",
       "archived": false,
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "category": "learning",
@@ -4877,7 +5289,7 @@
       "id": 975734319,
       "name": "anomalyco/opencode",
       "starred_at": "2026-09-06T23:56:29Z",
-      "language": "TypeScript",
+      "language": "Rust",
       "archived": false,
       "description": "The open source coding agent.",
       "category": "coding",
@@ -5854,7 +6266,7 @@
       "starred_at": "2026-08-24T23:30:29Z",
       "language": "Rust",
       "archived": false,
-      "description": "Lightweight coding agent that runs in your terminal",
+      "description": "Coding agent that runs in your terminal",
       "category": "coding",
       "summary": "터미널에서 자연어로 요청을 받아 로컬 프로젝트의 코드를 읽고 수정하는 AI 에이전트이다.",
       "tags": [
@@ -5937,11 +6349,11 @@
     },
     {
       "id": 1084853233,
-      "name": "VoltAgent/awesome-agent-skills",
+      "name": "VoltAgent/claude-code-skills",
       "starred_at": "2026-08-24T23:18:58Z",
       "language": null,
       "archived": false,
-      "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+      "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
       "category": "learning",
       "summary": "여러 코딩 도구에서 쓸 에이전트 스킬을 찾아 제작자의 원본 저장소로 이동할 수 있는 링크 모음이다.",
       "tags": [
@@ -6366,7 +6778,7 @@
       "starred_at": "2026-08-17T23:35:41Z",
       "language": "JavaScript",
       "archived": false,
-      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
       "category": "productivity",
       "summary": "채용 공고를 이력서와 비교해 지원할 곳을 추리고 공고별 지원 서류와 면접 준비, 지원 이력을 관리한다.",
       "tags": [
@@ -6471,7 +6883,7 @@
       "starred_at": "2026-08-13T23:26:21Z",
       "language": "Python",
       "archived": false,
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "category": "inference",
       "summary": "개인 컴퓨터에서 언어 모델과 이미지 생성 모델을 불러와 실행하고 새 데이터로 추가 학습하는 환경이다.",
       "tags": [
@@ -6700,7 +7112,7 @@
       "starred_at": "2026-08-11T23:37:53Z",
       "language": "Python",
       "archived": false,
-      "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
+      "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
       "category": "generation",
       "summary": "AI 코딩 도우미가 영상의 주제 조사부터 대본 작성, 소재 수집, 편집과 합성까지 이어서 처리하도록 지원한다.",
       "tags": [

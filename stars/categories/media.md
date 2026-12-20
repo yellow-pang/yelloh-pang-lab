@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-18개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+19개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | [tonhowtf/omniget](https://github.com/tonhowtf/omniget) | 구매한 온라인 강의나 동영상을 컴퓨터에 저장할 때 링크를 입력해 화질을 고르거나 에이전트에 다운로드를 요청한다. | 강의 저장 · yt-dlp · FFmpeg · MCP 서버 · 동영상 다운로드 · Rust | 2026-09-14 |
 | [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | 웹과 데스크톱, 모바일에서 같은 엔진으로 영상을 편집할 수 있도록 Rust 기반으로 다시 개발 중인 프로젝트이다. | 동영상 편집 · Rust · 웹 편집기 · 크로스 플랫폼 · TypeScript | 2026-08-19 |
 | [Meloong-Git/PCL](https://github.com/Meloong-Git/PCL) | Minecraft 실행기를 만들 때 화면 구성과 파일 다운로드, 게임 실행 방식을 살펴볼 수 있는 소스 코드 모음이다. | 게임 실행 · Minecraft · 런처 · 다운로드 모듈 · Visual Basic .NET | 2026-10-23 |
+| [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | BitTorrent로 파일을 내려받거나 공유하고 여러 파일의 전송 상태를 한 화면에서 관리한다. | 토렌트 · BitTorrent · 파일 공유 · 다운로드 · P2P · C++ | 2026-12-15 |
 | [averygan/reclip](https://github.com/averygan/reclip) | 직접 운영하는 웹 화면에 동영상 주소를 입력하고 파일 정보를 확인한 뒤 영상 전체나 음성만 선택해 저장한다. | 동영상 다운로드 · yt-dlp · 오디오 추출 · 웹 인터페이스 · 자체 호스팅 · HTML | 2026-09-02 |
 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 앱 사용법을 소개할 때 녹화한 화면에 확대 효과와 커서 강조를 적용하고 동영상이나 움직이는 이미지로 저장하는 앱이다. | 화면 녹화 · MP4 · GIF · 커서 강조 · 데모 영상 · TypeScript | 2026-09-29 |
 | [libretro/RetroArch](https://github.com/libretro/RetroArch) | 여러 기종의 게임을 실행할 때 에뮬레이터를 모듈로 불러와 화면과 소리, 입력을 공통으로 처리하는 프로그램이다. | 게임 실행 · libretro · 에뮬레이터 · 입력 관리 · 코어 관리 · C | 2026-10-22 |

@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-67개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+69개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -36,6 +36,7 @@
 | [leopard627/fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency) | 웹사이트가 일반 검색과 AI 답변에 잘 노출되는지 점검하고 개선점을 찾는 에이전트 스킬이다. | 검색 최적화 · SEO · GEO · 네이버 검색 · Claude Code · Python | 2026-08-28 |
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 코딩 에이전트로 웹 발표 자료를 새로 만들거나 기존 PowerPoint 파일을 HTML 슬라이드로 변환하는 스킬이다. | 발표 자료 제작 · HTML 슬라이드 · PowerPoint 변환 · Claude Code · JavaScript | 2026-06-29 |
 | [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | 웹 디자인이나 발표 화면 제작, 이미지 생성에 필요한 지침과 스크립트를 묶은 에이전트 스킬 모음이다. | 웹 디자인 · 발표 자료 · 이미지 생성 · SKILL.md · JavaScript | 2026-08-27 |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 코딩 에이전트가 Gemini API와 SDK로 채팅이나 함수 호출 기능을 구현할 때 참고하는 스킬 모음이다. | 에이전트 스킬 · Gemini API · SDK · 함수 호출 · 채팅 앱 · Python | 2026-12-18 |
 | [JetBrains/go-modern-guidelines](https://github.com/JetBrains/go-modern-guidelines) | 코딩 에이전트가 Go 코드를 작성할 때 수동 반복문 대신 표준 라이브러리 함수를 쓰도록 안내한다. | 코드 현대화 · Go · 코딩 에이전트 · 표준 라이브러리 | 2026-08-28 |
 | [pinion05/gpt-geo-report](https://github.com/pinion05/gpt-geo-report) | 주제별 질문에 대한 ChatGPT 답변에서 인용 출처와 언급된 대상을 모아 보고서로 정리하는 스킬 템플릿이다. | AI 검색 분석 · GEO · ChatGPT · 인용 출처 · 언급 보고서 | 2026-07-10 |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 코딩 에이전트에 기획 검토와 코드 리뷰, 브라우저 테스트 역할을 명령별로 나눠 맡기는 스킬 모음이다. | 개발 절차 · 에이전트 스킬 · Claude Code · 코드 리뷰 · 브라우저 테스트 · QA · TypeScript | 2026-11-05 |
@@ -54,6 +55,7 @@
 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 브라우저 호환 정보와 웹 개발 지침을 코딩 에이전트에 전달하는 스킬을 작성하고 평가하는 도구 모음이다. | 웹 개발 지침 · 에이전트 스킬 · 브라우저 호환성 · 스킬 평가 · TypeScript | 2026-11-12 |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 에이전트가 Obsidian에서 Markdown 노트를 작성하고 표와 캔버스로 자료를 정리하도록 돕는 스킬 모음이다. | 노트 편집 · Obsidian · Markdown · Bases · JSON Canvas · Shell | 2026-08-14 |
 | [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | Hermes Agent에 개발 요청을 맡길 때 작업을 나누고 각 담당 에이전트에 맞는 스킬과 모델을 배정한다. | 작업 분담 · Hermes Agent · 스킬 선택 · 모델 배정 · 병렬 코딩 · Python | 2026-09-15 |
+| [openai/plugins](https://github.com/openai/plugins) | Codex에서 디자인 작업이나 앱 개발을 할 때 쓸 스킬과 MCP 연동을 묶은 플러그인 예제를 제공한다. | Codex · 플러그인 예제 · MCP · 에이전트 스킬 · 앱 개발 · JavaScript | 2026-12-17 |
 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor 에이전트에 작업 규칙과 자동 실행 절차, 외부 도구 연결을 추가할 때 참고하는 플러그인 규격과 예제 모음이다. | 편집기 확장 · Cursor · 플러그인 규격 · 훅 · 에이전트 규칙 · TypeScript | 2026-10-02 |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 코딩 에이전트가 코드를 추가하기 전에 기존 구현과 표준 기능으로 문제를 풀 수 있는지 검토하도록 돕는 스킬 모음이다. | 코드 재사용 · 과잉 설계 방지 · 코딩 에이전트 · 개발 지침 · JavaScript | 2026-08-26 |
 | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 허가된 보안 연구에서 분석할 파일과 과제 유형에 따라 에이전트가 참고할 역공학 지침을 선택하는 스킬 모음이다. | 보안 연구 · 역공학 · 스킬 라우팅 · 코딩 에이전트 · 분석 지침 · PowerShell | 2026-09-01 |

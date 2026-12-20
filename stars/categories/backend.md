@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-19개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+20개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | [cordiverse/cordis](https://github.com/cordiverse/cordis) | 앱에 플러그인을 추가하거나 제거할 때 구성 요소 사이의 의존 관계를 확인해 기능을 켜거나 끄는 프레임워크이다. | 플러그인 개발 · TypeScript · 의존성 주입 · 동적 모듈 교체 | 2026-08-18 |
 | [corsairdev/corsair](https://github.com/corsairdev/corsair) | 앱에 외부 서비스를 연동할 때 사용자 계정을 연결하고 서비스마다 다른 API를 같은 방식으로 호출한다. | 외부 서비스 연동 · REST API · OAuth · 계정 연결 · 서비스 어댑터 · TypeScript | 2026-08-31 |
 | [fastapi/fastapi](https://github.com/fastapi/fastapi) | Python 함수로 웹 API를 만들 때 매개변수에 표시한 자료형을 바탕으로 입력을 검사하고 문서를 자동 생성한다. | 웹 API 개발 · Python · HTTP · 타입 힌트 · 입력 검증 | 2026-10-23 |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | Go로 웹 서버를 만들 때 요청 경로별로 처리 함수를 연결하고 공통 처리를 미들웨어로 추가한다. | 웹 프레임워크 · HTTP 서버 · 라우팅 · 미들웨어 · REST API · Go | 2026-12-17 |
 | [firebase/firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | iOS 앱에 Firebase의 사용자 인증과 데이터 저장, 메시지 수신 기능을 연결하는 개발 도구 모음이다. | 앱 백엔드 · Firebase · iOS SDK · 사용자 인증 · 메시징 · Swift | 2026-10-01 |
 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 개인 실험에서 여러 언어 모델 서비스를 공통 API로 연결하고 요청이 실패하면 다른 제공자로 자동 전환한다. | 모델 연동 · API 게이트웨이 · OpenAI 호환 · 요청 라우팅 · 장애 전환 · TypeScript | 2026-08-31 |
 | [laravel/go](https://github.com/laravel/go) | 웹 앱 개발에 필요한 요청 경로 설정과 입력값 검증, 데이터베이스 연동을 지원하는 풀스택 프레임워크이다. | 웹 앱 개발 · Go · 라우팅 · 요청 검증 · 풀스택 프레임워크 · TypeScript | 2026-12-03 |
