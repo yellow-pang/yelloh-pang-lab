@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-21개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+22개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -12,6 +12,7 @@
 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 개인 컴퓨터에서 Blackwell GPU와 시스템 메모리를 함께 활용해 대규모 언어 모델의 추론을 실행한다. | 로컬 추론 · Blackwell GPU · LLM · MoE · 시스템 메모리 · C++ | 2026-12-07 |
 | [cactus-compute/cactus](https://github.com/cactus-compute/cactus) | 기기에서 텍스트와 음성, 이미지 모델을 직접 실행해 음성 받아쓰기와 이미지 분석 등을 처리하는 Python 패키지이다. | 로컬 추론 · Python · 음성 인식 · 이미지 이해 · 도구 호출 | 2026-08-13 |
 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | 대형 언어 모델을 로컬에서 실행할 때 사용 빈도에 따라 전문가 모듈을 그래픽 메모리와 램, 저장 장치에 분산한다. | 로컬 추론 · MoE · GPU · NVMe · 전문가 모듈 배치 · C | 2026-09-18 |
+| [antirez/ds4](https://github.com/antirez/ds4) | 개인 컴퓨터의 GPU를 이용해 DeepSeek V4 등 지원하는 언어 모델을 로컬에서 실행한다. | 로컬 추론 · DeepSeek V4 · DwarfStar · Metal · CUDA · ROCm · C | 2026-12-21 |
 | [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | 여러 연산 모듈 중 일부만 골라 쓰는 언어 모델을 개인 컴퓨터에서 실행할 때 CPU와 GPU가 계산을 분담한다. | 로컬 추론 · MoE · 전문가 혼합 모델 · CPU·GPU 공동 실행 · GPU 가속 · Python | 2026-11-02 |
 | [p-e-w/heretic](https://github.com/p-e-w/heretic) (보관됨) | 언어 모델의 응답 성향을 연구할 때 추가 학습 없이 내부 가중치를 조정하고 답변의 변화를 평가한다. | 모델 평가 · Transformer · 가중치 조정 · 응답 성향 · 언어 모델 연구 · Python | 2026-08-31 |
 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 다양한 컴퓨터에서 대규모 언어 모델을 실행할 때 CPU나 GPU로 추론을 처리하는 라이브러리이다. | 로컬 추론 · LLM · C/C++ · ggml · CPU 추론 · GPU 가속 · C++ | 2026-11-13 |

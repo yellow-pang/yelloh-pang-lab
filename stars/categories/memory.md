@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-17개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+18개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | [getzep/graphiti](https://github.com/getzep/graphiti) | 에이전트가 과거와 현재의 정보를 구분할 수 있도록 사실 간의 관계와 유효 시점을 지식 그래프에 기록한다. | 에이전트 기억 · 시간 지식 그래프 · 관계 추적 · 이력 검색 · Python | 2026-11-18 |
 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 언어 모델에 긴 자료를 보낼 때 도구 출력이나 로그, 검색한 문서 조각을 압축해 입력 분량을 줄이는 도구이다. | 문맥 압축 · LLM · RAG · 토큰 절약 · 로그 요약 · Python | 2026-10-20 |
 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 에이전트가 대화와 문서에서 정보를 추출해 보관하고 새 질문에 답할 때 관련 기억을 검색해 활용하도록 지원한다. | 에이전트 기억 · 장기 기억 · 정보 추출 · 대화 검색 · Python | 2026-09-28 |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | AI 에이전트가 정리한 지식을 파일로 묶어 다른 에이전트와 공유하고 어떤 버전의 자료를 사용했는지 확인한다. | 지식 공유 · 에이전트 기억 · Knowledge Image · 버전 관리 · 로컬 검색 · JavaScript | 2026-12-21 |
 | [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) | 문서를 추가할 때마다 언어 모델이 관련 내용을 연결하고 기존 위키를 갱신해 검색 가능한 지식 기반을 유지한다. | 개인 지식 관리 · LLM · 위키 자동 갱신 · 문서 연결 · 로컬 검색 · TypeScript | 2026-09-11 |
 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | AI 에이전트가 필요한 지식과 기억, 스킬을 파일 경로처럼 지정해 찾아 읽을 수 있는 데이터베이스이다. | 문맥 관리 · RAG · 에이전트 기억 · 지식 검색 · 경로 탐색 · Python | 2026-08-19 |
 | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | 긴 문서에서 질문의 근거를 찾을 때 벡터 검색 대신 목차처럼 구성한 색인을 따라 관련 절과 페이지를 탐색한다. | 문서 검색 · RAG · 계층형 색인 · 페이지 탐색 · 벡터 없는 검색 · Python | 2026-09-30 |

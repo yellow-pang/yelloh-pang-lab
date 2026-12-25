@@ -2,6 +2,622 @@
   "owner": "yellow-pang",
   "stars": [
     {
+      "id": 61137153,
+      "name": "evanw/esbuild",
+      "starred_at": "2026-12-23T23:45:41Z",
+      "language": "Go",
+      "archived": false,
+      "description": "An extremely fast bundler for the web",
+      "category": "devtools",
+      "summary": "웹 앱의 JavaScript와 TypeScript, CSS 파일을 묶고 크기를 줄여 배포용 파일을 만든다.",
+      "tags": [
+        "웹 빌드",
+        "번들러",
+        "JavaScript",
+        "TypeScript",
+        "CSS",
+        "코드 압축"
+      ],
+      "note": ""
+    },
+    {
+      "id": 2211243,
+      "name": "apache/kafka",
+      "starred_at": "2026-12-23T23:44:34Z",
+      "language": "Java",
+      "archived": false,
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "category": "backend",
+      "summary": "여러 프로그램에서 발생한 이벤트를 주제별로 저장하고 다른 프로그램이 필요한 지점부터 다시 읽을 수 있게 한다.",
+      "tags": [
+        "이벤트 스트리밍",
+        "메시지 브로커",
+        "토픽",
+        "프로듀서",
+        "컨슈머"
+      ],
+      "note": ""
+    },
+    {
+      "id": 23096959,
+      "name": "golang/go",
+      "starred_at": "2026-12-23T23:43:54Z",
+      "language": "Go",
+      "archived": false,
+      "description": "The Go programming language",
+      "category": "devtools",
+      "summary": "Go로 프로그램을 작성하고 패키지를 관리하며 코드를 컴파일하고 테스트하는 데 필요한 도구를 제공한다.",
+      "tags": [
+        "프로그래밍 언어",
+        "컴파일러",
+        "표준 라이브러리",
+        "패키지 관리",
+        "테스트"
+      ],
+      "note": ""
+    },
+    {
+      "id": 16587283,
+      "name": "dmlc/xgboost",
+      "starred_at": "2026-12-23T23:43:13Z",
+      "language": "C++",
+      "archived": false,
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "category": "data",
+      "summary": "표 형태의 데이터에서 앞선 예측의 오차를 보완하는 결정 트리를 차례로 학습해 범주나 수치를 예측한다.",
+      "tags": [
+        "머신러닝",
+        "그래디언트 부스팅",
+        "결정 트리",
+        "분류 모델",
+        "회귀 분석",
+        "GBDT"
+      ],
+      "note": ""
+    },
+    {
+      "id": 9384267,
+      "name": "electron/electron",
+      "starred_at": "2026-12-23T23:42:35Z",
+      "language": "C++",
+      "archived": false,
+      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "category": "frontend",
+      "summary": "HTML과 CSS, JavaScript로 화면을 만들어 Windows와 macOS, Linux에서 실행할 데스크톱 앱을 개발한다.",
+      "tags": [
+        "데스크톱 앱",
+        "크로스 플랫폼",
+        "Chromium",
+        "Node.js",
+        "웹 기술"
+      ],
+      "note": ""
+    },
+    {
+      "id": 11061773,
+      "name": "eslint/eslint",
+      "starred_at": "2026-12-23T23:42:27Z",
+      "language": "JavaScript",
+      "archived": false,
+      "description": "Find and fix problems in your JavaScript code.",
+      "category": "devtools",
+      "summary": "JavaScript 코드를 프로젝트에서 정한 규칙에 따라 검사하고 자동으로 고칠 수 있는 문제를 수정한다.",
+      "tags": [
+        "코드 검사",
+        "정적 분석",
+        "린터",
+        "자동 수정",
+        "코딩 규칙"
+      ],
+      "note": ""
+    },
+    {
+      "id": 108110,
+      "name": "mongodb/mongo",
+      "starred_at": "2026-12-23T23:42:02Z",
+      "language": "C++",
+      "archived": false,
+      "description": "The MongoDB Database",
+      "category": "database",
+      "summary": "구조가 서로 다른 데이터를 문서 단위로 저장하고 문서 안의 필드를 조건으로 검색하거나 집계한다.",
+      "tags": [
+        "문서 데이터베이스",
+        "NoSQL",
+        "BSON",
+        "데이터 조회",
+        "집계"
+      ],
+      "note": ""
+    },
+    {
+      "id": 576201,
+      "name": "mrdoob/three.js",
+      "starred_at": "2026-12-23T23:40:58Z",
+      "language": "JavaScript",
+      "archived": false,
+      "description": "JavaScript 3D Library.",
+      "category": "design",
+      "summary": "브라우저에서 3D 물체와 조명, 카메라를 배치하고 장면에 움직임을 넣는 JavaScript 라이브러리다.",
+      "tags": [
+        "3D 그래픽",
+        "WebGL",
+        "웹 렌더링",
+        "애니메이션"
+      ],
+      "note": ""
+    },
+    {
+      "id": 136202695,
+      "name": "mlflow/mlflow",
+      "starred_at": "2026-12-23T23:40:52Z",
+      "language": "Python",
+      "archived": false,
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "category": "data",
+      "summary": "머신러닝 실험의 설정과 결과를 기록해 비교하고 언어 모델이나 AI 에이전트가 답을 만드는 과정을 추적한다.",
+      "tags": [
+        "실험 관리",
+        "모델 평가",
+        "실행 추적",
+        "머신러닝",
+        "LLM",
+        "프롬프트 관리"
+      ],
+      "note": ""
+    },
+    {
+      "id": 90194616,
+      "name": "pydantic/pydantic",
+      "starred_at": "2026-12-23T23:38:03Z",
+      "language": "Python",
+      "archived": false,
+      "description": "Data validation using Python type hints",
+      "category": "devtools",
+      "summary": "Python 타입 힌트로 입력 데이터의 구조를 정의하고 값이 조건에 맞는지 검사해 잘못된 필드를 알려 준다.",
+      "tags": [
+        "데이터 검증",
+        "타입 힌트",
+        "스키마",
+        "입력 검사",
+        "BaseModel"
+      ],
+      "note": ""
+    },
+    {
+      "id": 11180687,
+      "name": "gohugoio/hugo",
+      "starred_at": "2026-12-23T23:37:01Z",
+      "language": "Go",
+      "archived": false,
+      "description": "The world’s fastest framework for building websites.",
+      "category": "devtools",
+      "summary": "Markdown으로 쓴 글과 화면 템플릿을 조합해 블로그나 문서 사이트를 정적 HTML 파일로 만든다.",
+      "tags": [
+        "정적 사이트 생성기",
+        "Markdown",
+        "블로그",
+        "문서 사이트",
+        "템플릿"
+      ],
+      "note": ""
+    },
+    {
+      "id": 11125589,
+      "name": "keycloak/keycloak",
+      "starred_at": "2026-12-23T23:36:48Z",
+      "language": "Java",
+      "archived": false,
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "category": "security",
+      "summary": "여러 앱에서 같은 계정으로 로그인할 수 있도록 사용자 인증과 역할별 접근 권한을 한곳에서 관리한다.",
+      "tags": [
+        "통합 로그인",
+        "SSO",
+        "사용자 인증",
+        "권한 관리",
+        "계정 관리"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1148744000,
+      "name": "MengTo/Skills",
+      "starred_at": "2026-12-23T01:39:36Z",
+      "language": "HTML",
+      "archived": false,
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "category": "skills",
+      "summary": "코딩 에이전트가 소개 페이지와 게임 화면, 영상 장면을 만들 때 활용할 디자인 지침과 예제를 모았다.",
+      "tags": [
+        "디자인 스킬",
+        "랜딩 페이지",
+        "게임 화면",
+        "모션 디자인",
+        "코딩 에이전트"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1217396442,
+      "name": "Jakubantalik/transitions.dev",
+      "starred_at": "2026-12-23T01:39:32Z",
+      "language": "HTML",
+      "archived": false,
+      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "category": "frontend",
+      "summary": "카드 크기나 버튼 모양이 바뀌는 효과를 화면에서 미리 보고 필요한 CSS 전환 코드를 복사해 쓴다.",
+      "tags": [
+        "CSS 전환",
+        "UI 애니메이션",
+        "인터랙션",
+        "코드 예제",
+        "미리보기"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1308157901,
+      "name": "NVIDIA/NOCA",
+      "starred_at": "2026-12-23T01:39:17Z",
+      "language": "Python",
+      "archived": false,
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "category": "automation",
+      "summary": "터미널 한 곳에서 AI 에이전트에 작업을 맡기고 격리된 여러 데스크톱과 브라우저에서 수행 과정을 살펴본다.",
+      "tags": [
+        "컴퓨터 제어",
+        "데스크톱 자동화",
+        "브라우저 조작",
+        "격리 환경",
+        "CLI"
+      ],
+      "note": ""
+    },
+    {
+      "id": 695864515,
+      "name": "hacksider/Deep-Live-Cam",
+      "starred_at": "2026-12-23T01:38:06Z",
+      "language": "Python",
+      "archived": false,
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "category": "generation",
+      "summary": "사진 한 장의 얼굴을 실시간 카메라 화면이나 기존 영상 속 얼굴에 합성한다.",
+      "tags": [
+        "얼굴 합성",
+        "실시간 영상",
+        "웹캠",
+        "얼굴 교체",
+        "영상 생성"
+      ],
+      "note": ""
+    },
+    {
+      "id": 257485422,
+      "name": "vitejs/vite",
+      "starred_at": "2026-12-23T01:30:18Z",
+      "language": "TypeScript",
+      "archived": false,
+      "description": "Next generation frontend tooling. It's fast!",
+      "category": "devtools",
+      "summary": "웹 앱을 개발할 때 수정한 부분을 브라우저에서 바로 확인하고 배포할 때는 코드를 정적 파일로 묶는다.",
+      "tags": [
+        "웹 빌드",
+        "개발 서버",
+        "프론트엔드",
+        "모듈 교체",
+        "HMR",
+        "번들러"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1121759870,
+      "name": "kalil0321/reverse-api-engineer",
+      "starred_at": "2026-12-23T01:29:09Z",
+      "language": "Python",
+      "archived": false,
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "category": "devtools",
+      "summary": "웹 앱에서 오가는 요청과 응답을 바탕으로 API를 호출할 때 사용할 데이터 타입과 클라이언트 코드를 만든다.",
+      "tags": [
+        "API 클라이언트",
+        "타입 정의",
+        "코드 생성",
+        "웹 개발"
+      ],
+      "note": ""
+    },
+    {
+      "id": 2126244,
+      "name": "twbs/bootstrap",
+      "starred_at": "2026-12-23T01:27:30Z",
+      "language": "JavaScript",
+      "archived": false,
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "category": "frontend",
+      "summary": "화면 너비에 맞춰 바뀌는 격자와 버튼, 입력 양식 같은 구성 요소로 반응형 웹 화면을 만든다.",
+      "tags": [
+        "반응형 웹",
+        "CSS",
+        "그리드",
+        "UI 컴포넌트",
+        "모바일 화면"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1106996539,
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "starred_at": "2026-12-23T01:27:14Z",
+      "language": "Python",
+      "archived": false,
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "category": "skills",
+      "summary": "코딩 에이전트가 만들 앱의 용도에 맞춰 색상과 글꼴, 화면 배치 규칙을 고르도록 돕는 디자인 스킬이다.",
+      "tags": [
+        "UI 디자인",
+        "UX",
+        "디자인 시스템",
+        "색상표",
+        "타이포그래피",
+        "에이전트 스킬"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1198306812,
+      "name": "HKUDS/Vibe-Trading",
+      "starred_at": "2026-12-21T23:35:19Z",
+      "language": "Python",
+      "archived": false,
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "category": "agent",
+      "summary": "AI 에이전트와 대화하며 시장 자료를 조사하고 과거 데이터로 매매 전략을 시험해 결과를 비교한다.",
+      "tags": [
+        "시장 분석",
+        "백테스트",
+        "모의 거래",
+        "전략 검증",
+        "AI 에이전트"
+      ],
+      "note": ""
+    },
+    {
+      "id": 639097338,
+      "name": "NVIDIA/garak",
+      "starred_at": "2026-12-21T23:34:32Z",
+      "language": "Python",
+      "archived": false,
+      "description": "the LLM vulnerability scanner",
+      "category": "security",
+      "summary": "언어 모델의 응답을 여러 시험 항목에 따라 검사하고 안전성 평가 결과를 보고서로 정리한다.",
+      "tags": [
+        "LLM",
+        "모델 안전성",
+        "보안 평가",
+        "검사 보고서"
+      ],
+      "note": ""
+    },
+    {
+      "id": 940018401,
+      "name": "deepseek-ai/3FS",
+      "starred_at": "2026-12-21T23:34:04Z",
+      "language": "C++",
+      "archived": false,
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "category": "devops",
+      "summary": "여러 서버의 SSD를 하나의 파일 시스템으로 묶어 AI 모델 학습과 추론에 필요한 데이터를 함께 읽고 쓸 수 있게 한다.",
+      "tags": [
+        "분산 파일 시스템",
+        "스토리지",
+        "SSD",
+        "RDMA",
+        "모델 학습",
+        "데이터 입출력"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1370660373,
+      "name": "HuskerMinion/techo5",
+      "starred_at": "2026-12-21T23:33:15Z",
+      "language": "Go",
+      "archived": false,
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+      "category": "system",
+      "summary": "지원하는 스마트 디스플레이와 스피커를 Linux 기반의 Home Assistant 음성 제어 기기로 바꾸는 펌웨어다.",
+      "tags": [
+        "스마트 홈",
+        "Home Assistant",
+        "스마트 디스플레이",
+        "펌웨어",
+        "Alpine Linux",
+        "음성 제어"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1393935935,
+      "name": "Leonxlnx/cinetic",
+      "starred_at": "2026-12-20T23:41:51Z",
+      "language": "TypeScript",
+      "archived": false,
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "category": "skills",
+      "summary": "코딩 에이전트가 제품 소개나 기능 시연 영상을 만들 때 대본 작성부터 화면 움직임과 출력물 확인까지 안내하는 스킬이다.",
+      "tags": [
+        "모션 디자인",
+        "제품 소개 영상",
+        "기능 시연",
+        "애니메이션",
+        "코딩 에이전트"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1128204614,
+      "name": "1jehuang/jcode",
+      "starred_at": "2026-12-20T23:40:30Z",
+      "language": "Rust",
+      "archived": false,
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "category": "coding",
+      "summary": "여러 코딩 에이전트가 하나의 백그라운드 프로세스를 공유하면서 서로 다른 개발 작업을 동시에 수행하도록 관리한다.",
+      "tags": [
+        "코딩 에이전트",
+        "병렬 실행",
+        "세션 관리",
+        "터미널",
+        "개발 자동화"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1231148626,
+      "name": "antirez/ds4",
+      "starred_at": "2026-12-20T23:40:16Z",
+      "language": "C",
+      "archived": false,
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "category": "inference",
+      "summary": "개인 컴퓨터의 GPU를 이용해 DeepSeek V4 등 지원하는 언어 모델을 로컬에서 실행한다.",
+      "tags": [
+        "로컬 추론",
+        "DeepSeek V4",
+        "DwarfStar",
+        "Metal",
+        "CUDA",
+        "ROCm"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1134426800,
+      "name": "sickn33/agentic-awesome-skills",
+      "starred_at": "2026-12-20T23:38:36Z",
+      "language": "Python",
+      "archived": false,
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "category": "skills",
+      "summary": "여러 코딩 에이전트에서 쓸 수 있는 작업별 스킬을 주제별로 찾고 필요한 항목을 골라 설치할 수 있는 모음이다.",
+      "tags": [
+        "에이전트 스킬",
+        "스킬 검색",
+        "로컬 카탈로그",
+        "Claude Code",
+        "Codex",
+        "Gemini CLI"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1421477087,
+      "name": "ZigZagBoi1/V14.00-v14.23-Research",
+      "starred_at": "2026-12-20T23:38:12Z",
+      "language": "Assembly",
+      "archived": false,
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "category": "security",
+      "summary": "PS5 펌웨어 보안 연구에서 실제 기기로 확인한 내용과 아직 검증하지 않은 분석을 구분해 기록한 자료다.",
+      "tags": [
+        "PS5",
+        "펌웨어 보안",
+        "커널",
+        "검증 기록"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1189671154,
+      "name": "google/GNM",
+      "starred_at": "2026-12-20T23:36:59Z",
+      "language": "Python",
+      "archived": false,
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "category": "generation",
+      "summary": "사진이나 단일 카메라 영상에서 머리의 형태와 표정을 추정해 조절 가능한 3D 머리 모델로 표현한다.",
+      "tags": [
+        "3D 모델 생성",
+        "머리 형태",
+        "얼굴 표정",
+        "단안 영상",
+        "3DMM"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1043885575,
+      "name": "HiveForensics-AI/knolo-core",
+      "starred_at": "2026-12-20T23:34:52Z",
+      "language": "JavaScript",
+      "archived": false,
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "category": "memory",
+      "summary": "AI 에이전트가 정리한 지식을 파일로 묶어 다른 에이전트와 공유하고 어떤 버전의 자료를 사용했는지 확인한다.",
+      "tags": [
+        "지식 공유",
+        "에이전트 기억",
+        "Knowledge Image",
+        "버전 관리",
+        "로컬 검색"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1407951147,
+      "name": "google-research/harness2",
+      "starred_at": "2026-12-20T23:33:54Z",
+      "language": "Python",
+      "archived": false,
+      "description": null,
+      "category": "agent",
+      "summary": "모델 가중치를 바꾸지 않고 에이전트의 지시문과 도구 사용 방식을 여러 번 시험해 다음 작업에 활용할 개선점을 찾는다.",
+      "tags": [
+        "에이전트 실행 환경",
+        "프롬프트 개선",
+        "도구 사용",
+        "반복 평가",
+        "하네스"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1247321833,
+      "name": "openhackai/OpenHack",
+      "starred_at": "2026-12-20T23:33:13Z",
+      "language": "TypeScript",
+      "archived": false,
+      "description": "The #1 Open Source Pentest Harness",
+      "category": "security",
+      "summary": "로컬에서 소스 코드와 점검 권한이 있는 웹 앱의 보안 문제를 검토하고 발견한 내용을 정리한다.",
+      "tags": [
+        "웹 보안",
+        "소스 코드 검토",
+        "보안 점검",
+        "AI 에이전트"
+      ],
+      "note": ""
+    },
+    {
+      "id": 900550981,
+      "name": "fastrepl/anarlog",
+      "starred_at": "2026-12-20T23:32:37Z",
+      "language": "Rust",
+      "archived": false,
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "category": "productivity",
+      "summary": "회의에 별도 봇을 초대하지 않고 기기에서 들리는 대화를 받아 적어 회의 메모를 로컬에 보관한다.",
+      "tags": [
+        "회의록",
+        "음성 인식",
+        "받아쓰기",
+        "로컬 저장",
+        "SQLite"
+      ],
+      "note": ""
+    },
+    {
       "id": 1151113612,
       "name": "google-gemini/gemini-skills",
       "starred_at": "2026-12-17T23:28:09Z",
@@ -219,7 +835,7 @@
       "id": 468576060,
       "name": "openai/openai-cookbook",
       "starred_at": "2026-12-14T23:34:44Z",
-      "language": "Jupyter Notebook",
+      "language": "Python",
       "archived": false,
       "description": "Examples and guides for using the OpenAI API",
       "category": "learning",
@@ -257,7 +873,7 @@
       "starred_at": "2026-12-14T23:33:24Z",
       "language": "Rust",
       "archived": false,
-      "description": "Minecraft 26.3 rewritten in Rust.",
+      "description": "Minecraft 26.4 rewritten in Rust.",
       "category": "system",
       "summary": "Minecraft Java Edition 사용자가 기존 월드를 열거나 서버에 접속할 수 있도록 Rust로 다시 만든 게임 실행 환경이다.",
       "tags": [
@@ -1216,7 +1832,7 @@
       "starred_at": "2026-11-19T23:42:32Z",
       "language": "Shell",
       "archived": false,
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 122 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "category": "devtools",
       "summary": "모바일 앱을 심사에 제출하기 전 기존 거절 사례를 참고해 개인정보 관련 설정과 신고 항목을 점검한다.",
       "tags": [
@@ -1610,7 +2226,7 @@
       "starred_at": "2026-11-15T23:32:55Z",
       "language": "Python",
       "archived": false,
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "category": "skills",
       "summary": "허가받은 보안 점검에서 공개된 취약점 보고 사례를 참고해 점검 항목을 검토하는 Claude Code 스킬 모음이다.",
       "tags": [
@@ -1647,13 +2263,14 @@
       "starred_at": "2026-11-12T23:27:20Z",
       "language": "C#",
       "archived": false,
-      "description": "Free and open-source PDF editor for Windows with its own PDF 2.0 engine. View, annotate, OCR, edit text, redact, sign, fill forms, compare, merge, split and export to Word, Excel and PowerPoint. Reads EPUB and DjVu. No account, no subscription.",
+      "description": "Free and open-source PDF editor for Windows, Linux and Android with its own PDF 2.0 engine. View, annotate, OCR, edit text, redact, sign, fill forms, compare, merge, split and export to Word, Excel and PowerPoint. Reads EPUB and DjVu. No account, no subscription.",
       "category": "productivity",
-      "summary": "Windows에서 PDF 문서의 글자를 인식하고 본문을 수정하거나 주석과 서명을 추가하는 편집기이다.",
+      "summary": "Windows와 Linux, Android에서 PDF 본문을 수정하고 스캔한 문서의 글자를 인식하거나 주석과 서명을 추가한다.",
       "tags": [
-        "문서 편집",
-        "PDF",
+        "PDF 편집",
         "Windows",
+        "Linux",
+        "Android",
         "OCR",
         "전자 서명",
         "문서 병합"
@@ -2486,7 +3103,7 @@
       "starred_at": "2026-10-27T23:22:15Z",
       "language": "Python",
       "archived": false,
-      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
       "category": "agent",
       "summary": "학습자가 올린 자료와 이전 질문을 바탕으로 개념을 설명하고 복습용 연습 문제를 만드는 AI 튜터이다.",
       "tags": [
@@ -3962,15 +4579,16 @@
       "starred_at": "2026-09-21T23:23:16Z",
       "language": "TypeScript",
       "archived": false,
-      "description": "A framework for building agentic apps",
+      "description": "Apps that adapt to every person",
       "category": "agent",
-      "summary": "TypeScript로 앱 기능을 정의하면 사용자 화면과 AI 에이전트가 같은 코드를 호출하도록 연결하는 프레임워크이다.",
+      "summary": "지원하는 앱에서 AI 에이전트에게 수정할 부분을 설명하거나 공개된 확장 기능을 설치해 화면과 동작을 바꾼다.",
       "tags": [
-        "에이전트 앱 개발",
-        "TypeScript",
-        "UI 연동",
-        "도구 호출",
-        "공통 액션"
+        "앱 맞춤 설정",
+        "AI 에이전트",
+        "화면 편집",
+        "확장 기능",
+        "앱 개발",
+        "Apple Silicon"
       ],
       "note": ""
     },
@@ -4642,7 +5260,7 @@
       "id": 976921297,
       "name": "asgeirtj/system_prompts_leaks",
       "starred_at": "2026-09-13T23:31:52Z",
-      "language": "JavaScript",
+      "language": "Python",
       "archived": false,
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "category": "learning",
@@ -5021,7 +5639,7 @@
       "starred_at": "2026-09-07T23:29:23Z",
       "language": "TypeScript",
       "archived": false,
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "category": "media",
       "summary": "촬영한 영상을 편집할 때 HTML로 장면과 자막을 구성하고 코딩 에이전트로 수정해 동영상 파일로 출력한다.",
       "tags": [

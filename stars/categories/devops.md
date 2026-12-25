@@ -4,10 +4,11 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-18개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+19개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
+| [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | 여러 서버의 SSD를 하나의 파일 시스템으로 묶어 AI 모델 학습과 추론에 필요한 데이터를 함께 읽고 쓸 수 있게 한다. | 분산 파일 시스템 · 스토리지 · SSD · RDMA · 모델 학습 · 데이터 입출력 · C++ | 2026-12-22 |
 | [ansible/ansible](https://github.com/ansible/ansible) | 여러 서버에 같은 설정을 적용하거나 앱을 배포할 때 SSH로 접속해 지정한 작업을 자동으로 수행한다. | 서버 관리 · 배포 자동화 · SSH · 네트워크 설정 · 구성 관리 · Python | 2026-07-31 |
 | [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) | 웹 화면에서 Docker 컨테이너를 만들고 각 컨테이너의 실행 기록과 자원 사용 통계를 확인한다. | 컨테이너 관리 · Docker · 웹 대시보드 · 컨테이너 로그 · 자원 사용량 · Go | 2026-11-17 |
 | [google/ax](https://github.com/google/ax) | 에이전트에 맡길 작업과 실행 환경을 지정하면 클러스터에 격리된 작업 공간을 준비하고 작업 실행과 중단, 재개를 관리한다. | 작업 배포 · Agent Substrate · 오케스트레이션 · 클러스터 · 에이전트 실행 · Go | 2026-09-23 |

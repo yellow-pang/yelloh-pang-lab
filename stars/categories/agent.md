@@ -4,16 +4,17 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-29개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+31개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
-| [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native) | TypeScript로 앱 기능을 정의하면 사용자 화면과 AI 에이전트가 같은 코드를 호출하도록 연결하는 프레임워크이다. | 에이전트 앱 개발 · TypeScript · UI 연동 · 도구 호출 · 공통 액션 | 2026-09-22 |
+| [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native) | 지원하는 앱에서 AI 에이전트에게 수정할 부분을 설명하거나 공개된 확장 기능을 설치해 화면과 동작을 바꾼다. | 앱 맞춤 설정 · AI 에이전트 · 화면 편집 · 확장 기능 · 앱 개발 · Apple Silicon · TypeScript | 2026-09-22 |
 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 화면에서 AI 에이전트의 작업 순서를 구성한 뒤 배포하고 실행 상태를 확인할 수 있는 플랫폼이다. | 에이전트 배포 · 시각적 편집기 · 작업 흐름 · 실행 관리 · Python | 2026-08-07 |
 | [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) | 예측 시장이나 암호자산 거래소를 이용할 때 대화로 시장 데이터를 조회하고 전략에 따른 주문을 관리한다. | 시장 데이터 조회 · 거래 에이전트 · 예측 시장 · 암호자산 · 주문 관리 · TypeScript | 2026-09-11 |
 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 학습자가 올린 자료와 이전 질문을 바탕으로 개념을 설명하고 복습용 연습 문제를 만드는 AI 튜터이다. | 맞춤 학습 · AI 튜터 · 자료 기반 질의응답 · 연습 문제 생성 · Python | 2026-10-28 |
 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 자료 조사부터 코드 작성까지 이어지는 작업을 맡기면 하위 에이전트와 도구를 연결해 격리된 공간에서 실행한다. | 장기 작업 · 하위 에이전트 · 샌드박스 · 자료 조사 · 메시지 연동 · Python | 2026-09-08 |
 | [embabel/embabel-agent](https://github.com/embabel/embabel-agent) | Java나 Kotlin으로 에이전트를 만들 때 현재 상태에서 목표에 이르도록 코드 실행과 언어 모델 호출 순서를 계획한다. | 에이전트 설계 · JVM · Java · Kotlin · 행동 계획 | 2026-08-13 |
+| [google-research/harness2](https://github.com/google-research/harness2) | 모델 가중치를 바꾸지 않고 에이전트의 지시문과 도구 사용 방식을 여러 번 시험해 다음 작업에 활용할 개선점을 찾는다. | 에이전트 실행 환경 · 프롬프트 개선 · 도구 사용 · 반복 평가 · 하네스 · Python | 2026-12-21 |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 이전 대화를 검색하고 작업 경험을 스킬로 정리해 다음 요청에 활용하는 AI 에이전트이다. | 개인 비서 · 대화 검색 · 스킬 생성 · 장기 기억 · 메신저 연동 · Memory · Python | 2026-07-10 |
 | [holaboss-ai/holaOS](https://github.com/holaboss-ai/holaOS) | 팀에서 쓰는 채팅 도구와 앱, 로컬 파일을 AI 에이전트에 연결하고 작업 기록을 공유하는 환경이다. | 팀 에이전트 · MCP · 공유 메모리 · 앱 연동 · 로컬 파일 · TypeScript | 2026-08-14 |
 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 메신저 대화방에 AI 비서를 연결해 등록한 자료를 바탕으로 질문에 답하고 정해 둔 작업을 처리한다. | 메신저 챗봇 · 지식 베이스 · Slack · Discord · Telegram · Python | 2026-12-10 |
@@ -37,5 +38,6 @@
 | [yc-software/qm](https://github.com/yc-software/qm) | 팀원이 Slack이나 웹에서 같은 AI 에이전트에 코드 실행과 연동 도구 조회, 예약 작업을 요청한다. | 팀 협업 · Slack · 공유 에이전트 · 예약 작업 · 자체 호스팅 · TypeScript | 2026-12-07 |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 복잡한 작업을 여러 에이전트에 나눠 맡길 때 역할을 조정하고 작업 기억과 외부 도구를 연결한다. | 에이전트 협업 · Claude Code · Codex · 공유 메모리 · 작업 조율 · TypeScript | 2026-09-07 |
 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 역할이 다른 AI 에이전트들이 시장 자료를 분석하고 서로의 판단을 토론하는 과정을 실험하는 연구 도구이다. | 금융 연구 · 다중 에이전트 · 시장 분석 · LLM 토론 · TypeScript | 2026-08-26 |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | AI 에이전트와 대화하며 시장 자료를 조사하고 과거 데이터로 매매 전략을 시험해 결과를 비교한다. | 시장 분석 · 백테스트 · 모의 거래 · 전략 검증 · AI 에이전트 · Python | 2026-12-22 |
 
 [이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category agent`

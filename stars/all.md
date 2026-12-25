@@ -4,10 +4,44 @@
 
 [용도별로 찾기](../README.md#용도별로-찾기) · [최근 Star](recent.md)
 
-438개 · 최근 Star 순 · 날짜는 한국 시간 기준
+472개 · 최근 Star 순 · 날짜는 한국 시간 기준
 
 | 저장소 | 분류 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- | --- |
+| [evanw/esbuild](https://github.com/evanw/esbuild) | [개발 도구·테스트](categories/devtools.md) | 웹 앱의 JavaScript와 TypeScript, CSS 파일을 묶고 크기를 줄여 배포용 파일을 만든다. | 웹 빌드 · 번들러 · JavaScript · TypeScript · CSS · 코드 압축 · Go | 2026-12-24 |
+| [apache/kafka](https://github.com/apache/kafka) | [백엔드·API](categories/backend.md) | 여러 프로그램에서 발생한 이벤트를 주제별로 저장하고 다른 프로그램이 필요한 지점부터 다시 읽을 수 있게 한다. | 이벤트 스트리밍 · 메시지 브로커 · 토픽 · 프로듀서 · 컨슈머 · Java | 2026-12-24 |
+| [golang/go](https://github.com/golang/go) | [개발 도구·테스트](categories/devtools.md) | Go로 프로그램을 작성하고 패키지를 관리하며 코드를 컴파일하고 테스트하는 데 필요한 도구를 제공한다. | 프로그래밍 언어 · 컴파일러 · 표준 라이브러리 · 패키지 관리 · 테스트 · Go | 2026-12-24 |
+| [dmlc/xgboost](https://github.com/dmlc/xgboost) | [데이터 분석·머신러닝](categories/data.md) | 표 형태의 데이터에서 앞선 예측의 오차를 보완하는 결정 트리를 차례로 학습해 범주나 수치를 예측한다. | 머신러닝 · 그래디언트 부스팅 · 결정 트리 · 분류 모델 · 회귀 분석 · GBDT · C++ | 2026-12-24 |
+| [electron/electron](https://github.com/electron/electron) | [프론트엔드·UI](categories/frontend.md) | HTML과 CSS, JavaScript로 화면을 만들어 Windows와 macOS, Linux에서 실행할 데스크톱 앱을 개발한다. | 데스크톱 앱 · 크로스 플랫폼 · Chromium · Node.js · 웹 기술 · C++ | 2026-12-24 |
+| [eslint/eslint](https://github.com/eslint/eslint) | [개발 도구·테스트](categories/devtools.md) | JavaScript 코드를 프로젝트에서 정한 규칙에 따라 검사하고 자동으로 고칠 수 있는 문제를 수정한다. | 코드 검사 · 정적 분석 · 린터 · 자동 수정 · 코딩 규칙 · JavaScript | 2026-12-24 |
+| [mongodb/mongo](https://github.com/mongodb/mongo) | [데이터베이스·검색 엔진](categories/database.md) | 구조가 서로 다른 데이터를 문서 단위로 저장하고 문서 안의 필드를 조건으로 검색하거나 집계한다. | 문서 데이터베이스 · NoSQL · BSON · 데이터 조회 · 집계 · C++ | 2026-12-24 |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | [디자인·그래픽·3D](categories/design.md) | 브라우저에서 3D 물체와 조명, 카메라를 배치하고 장면에 움직임을 넣는 JavaScript 라이브러리다. | 3D 그래픽 · WebGL · 웹 렌더링 · 애니메이션 · JavaScript | 2026-12-24 |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | [데이터 분석·머신러닝](categories/data.md) | 머신러닝 실험의 설정과 결과를 기록해 비교하고 언어 모델이나 AI 에이전트가 답을 만드는 과정을 추적한다. | 실험 관리 · 모델 평가 · 실행 추적 · 머신러닝 · LLM · 프롬프트 관리 · Python | 2026-12-24 |
+| [pydantic/pydantic](https://github.com/pydantic/pydantic) | [개발 도구·테스트](categories/devtools.md) | Python 타입 힌트로 입력 데이터의 구조를 정의하고 값이 조건에 맞는지 검사해 잘못된 필드를 알려 준다. | 데이터 검증 · 타입 힌트 · 스키마 · 입력 검사 · BaseModel · Python | 2026-12-24 |
+| [gohugoio/hugo](https://github.com/gohugoio/hugo) | [개발 도구·테스트](categories/devtools.md) | Markdown으로 쓴 글과 화면 템플릿을 조합해 블로그나 문서 사이트를 정적 HTML 파일로 만든다. | 정적 사이트 생성기 · Markdown · 블로그 · 문서 사이트 · 템플릿 · Go | 2026-12-24 |
+| [keycloak/keycloak](https://github.com/keycloak/keycloak) | [보안·개인정보](categories/security.md) | 여러 앱에서 같은 계정으로 로그인할 수 있도록 사용자 인증과 역할별 접근 권한을 한곳에서 관리한다. | 통합 로그인 · SSO · 사용자 인증 · 권한 관리 · 계정 관리 · Java | 2026-12-24 |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트가 소개 페이지와 게임 화면, 영상 장면을 만들 때 활용할 디자인 지침과 예제를 모았다. | 디자인 스킬 · 랜딩 페이지 · 게임 화면 · 모션 디자인 · 코딩 에이전트 · HTML | 2026-12-23 |
+| [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | [프론트엔드·UI](categories/frontend.md) | 카드 크기나 버튼 모양이 바뀌는 효과를 화면에서 미리 보고 필요한 CSS 전환 코드를 복사해 쓴다. | CSS 전환 · UI 애니메이션 · 인터랙션 · 코드 예제 · 미리보기 · HTML | 2026-12-23 |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | [브라우저·작업 자동화](categories/automation.md) | 터미널 한 곳에서 AI 에이전트에 작업을 맡기고 격리된 여러 데스크톱과 브라우저에서 수행 과정을 살펴본다. | 컴퓨터 제어 · 데스크톱 자동화 · 브라우저 조작 · 격리 환경 · CLI · Python | 2026-12-23 |
+| [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | [이미지·영상·음성 생성](categories/generation.md) | 사진 한 장의 얼굴을 실시간 카메라 화면이나 기존 영상 속 얼굴에 합성한다. | 얼굴 합성 · 실시간 영상 · 웹캠 · 얼굴 교체 · 영상 생성 · Python | 2026-12-23 |
+| [vitejs/vite](https://github.com/vitejs/vite) | [개발 도구·테스트](categories/devtools.md) | 웹 앱을 개발할 때 수정한 부분을 브라우저에서 바로 확인하고 배포할 때는 코드를 정적 파일로 묶는다. | 웹 빌드 · 개발 서버 · 프론트엔드 · 모듈 교체 · HMR · 번들러 · TypeScript | 2026-12-23 |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | [개발 도구·테스트](categories/devtools.md) | 웹 앱에서 오가는 요청과 응답을 바탕으로 API를 호출할 때 사용할 데이터 타입과 클라이언트 코드를 만든다. | API 클라이언트 · 타입 정의 · 코드 생성 · 웹 개발 · Python | 2026-12-23 |
+| [twbs/bootstrap](https://github.com/twbs/bootstrap) | [프론트엔드·UI](categories/frontend.md) | 화면 너비에 맞춰 바뀌는 격자와 버튼, 입력 양식 같은 구성 요소로 반응형 웹 화면을 만든다. | 반응형 웹 · CSS · 그리드 · UI 컴포넌트 · 모바일 화면 · JavaScript | 2026-12-23 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트가 만들 앱의 용도에 맞춰 색상과 글꼴, 화면 배치 규칙을 고르도록 돕는 디자인 스킬이다. | UI 디자인 · UX · 디자인 시스템 · 색상표 · 타이포그래피 · 에이전트 스킬 · Python | 2026-12-23 |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | [AI 에이전트·개인 비서](categories/agent.md) | AI 에이전트와 대화하며 시장 자료를 조사하고 과거 데이터로 매매 전략을 시험해 결과를 비교한다. | 시장 분석 · 백테스트 · 모의 거래 · 전략 검증 · AI 에이전트 · Python | 2026-12-22 |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | [보안·개인정보](categories/security.md) | 언어 모델의 응답을 여러 시험 항목에 따라 검사하고 안전성 평가 결과를 보고서로 정리한다. | LLM · 모델 안전성 · 보안 평가 · 검사 보고서 · Python | 2026-12-22 |
+| [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | [인프라·배포](categories/devops.md) | 여러 서버의 SSD를 하나의 파일 시스템으로 묶어 AI 모델 학습과 추론에 필요한 데이터를 함께 읽고 쓸 수 있게 한다. | 분산 파일 시스템 · 스토리지 · SSD · RDMA · 모델 학습 · 데이터 입출력 · C++ | 2026-12-22 |
+| [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | [운영체제·하드웨어·시스템](categories/system.md) | 지원하는 스마트 디스플레이와 스피커를 Linux 기반의 Home Assistant 음성 제어 기기로 바꾸는 펌웨어다. | 스마트 홈 · Home Assistant · 스마트 디스플레이 · 펌웨어 · Alpine Linux · 음성 제어 · Go | 2026-12-22 |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트가 제품 소개나 기능 시연 영상을 만들 때 대본 작성부터 화면 움직임과 출력물 확인까지 안내하는 스킬이다. | 모션 디자인 · 제품 소개 영상 · 기능 시연 · 애니메이션 · 코딩 에이전트 · TypeScript | 2026-12-21 |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | [AI 코딩·코드 리뷰](categories/coding.md) | 여러 코딩 에이전트가 하나의 백그라운드 프로세스를 공유하면서 서로 다른 개발 작업을 동시에 수행하도록 관리한다. | 코딩 에이전트 · 병렬 실행 · 세션 관리 · 터미널 · 개발 자동화 · Rust | 2026-12-21 |
+| [antirez/ds4](https://github.com/antirez/ds4) | [AI 모델·로컬 추론](categories/inference.md) | 개인 컴퓨터의 GPU를 이용해 DeepSeek V4 등 지원하는 언어 모델을 로컬에서 실행한다. | 로컬 추론 · DeepSeek V4 · DwarfStar · Metal · CUDA · ROCm · C | 2026-12-21 |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | [Skills·MCP·플러그인](categories/skills.md) | 여러 코딩 에이전트에서 쓸 수 있는 작업별 스킬을 주제별로 찾고 필요한 항목을 골라 설치할 수 있는 모음이다. | 에이전트 스킬 · 스킬 검색 · 로컬 카탈로그 · Claude Code · Codex · Gemini CLI · Python | 2026-12-21 |
+| [ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) | [보안·개인정보](categories/security.md) | PS5 펌웨어 보안 연구에서 실제 기기로 확인한 내용과 아직 검증하지 않은 분석을 구분해 기록한 자료다. | PS5 · 펌웨어 보안 · 커널 · 검증 기록 · Assembly | 2026-12-21 |
+| [google/GNM](https://github.com/google/GNM) | [이미지·영상·음성 생성](categories/generation.md) | 사진이나 단일 카메라 영상에서 머리의 형태와 표정을 추정해 조절 가능한 3D 머리 모델로 표현한다. | 3D 모델 생성 · 머리 형태 · 얼굴 표정 · 단안 영상 · 3DMM · Python | 2026-12-21 |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | [지식 검색·RAG·에이전트 기억](categories/memory.md) | AI 에이전트가 정리한 지식을 파일로 묶어 다른 에이전트와 공유하고 어떤 버전의 자료를 사용했는지 확인한다. | 지식 공유 · 에이전트 기억 · Knowledge Image · 버전 관리 · 로컬 검색 · JavaScript | 2026-12-21 |
+| [google-research/harness2](https://github.com/google-research/harness2) | [AI 에이전트·개인 비서](categories/agent.md) | 모델 가중치를 바꾸지 않고 에이전트의 지시문과 도구 사용 방식을 여러 번 시험해 다음 작업에 활용할 개선점을 찾는다. | 에이전트 실행 환경 · 프롬프트 개선 · 도구 사용 · 반복 평가 · 하네스 · Python | 2026-12-21 |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | [보안·개인정보](categories/security.md) | 로컬에서 소스 코드와 점검 권한이 있는 웹 앱의 보안 문제를 검토하고 발견한 내용을 정리한다. | 웹 보안 · 소스 코드 검토 · 보안 점검 · AI 에이전트 · TypeScript | 2026-12-21 |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | [생산성·협업·문서](categories/productivity.md) | 회의에 별도 봇을 초대하지 않고 기기에서 들리는 대화를 받아 적어 회의 메모를 로컬에 보관한다. | 회의록 · 음성 인식 · 받아쓰기 · 로컬 저장 · SQLite · Rust | 2026-12-21 |
 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트가 Gemini API와 SDK로 채팅이나 함수 호출 기능을 구현할 때 참고하는 스킬 모음이다. | 에이전트 스킬 · Gemini API · SDK · 함수 호출 · 채팅 앱 · Python | 2026-12-18 |
 | [commaai/openpilot](https://github.com/commaai/openpilot) | [운영체제·하드웨어·시스템](categories/system.md) | 지원 차량에 전용 장치를 연결해 운전자가 차로를 유지하도록 돕고 차선을 벗어나면 경고한다. | 운전 보조 · 차로 유지 · 차선 이탈 경고 · ADAS · Python | 2026-12-18 |
 | [umami-software/umami](https://github.com/umami-software/umami) | [모니터링·로그](categories/monitoring.md) | 쿠키를 쓰지 않고 웹사이트 방문자가 어디서 들어와 어떤 행동을 하고 얼마나 다시 방문하는지 분석한다. | 웹 분석 · 방문 통계 · 유입 경로 · 전환율 · 자체 호스팅 · TypeScript | 2026-12-17 |
@@ -20,7 +54,7 @@
 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | [학습·참고 자료](categories/learning.md) | Claude Code에서 하위 에이전트와 스킬, 명령을 구성하고 함께 쓰는 방법을 예제로 설명한다. | Claude Code · 서브에이전트 · 스킬 설정 · 코딩 워크플로 · 활용 예제 · HTML | 2026-12-17 |
 | [gofiber/fiber](https://github.com/gofiber/fiber) | [백엔드·API](categories/backend.md) | Go로 웹 서버를 만들 때 요청 경로별로 처리 함수를 연결하고 공통 처리를 미들웨어로 추가한다. | 웹 프레임워크 · HTTP 서버 · 라우팅 · 미들웨어 · REST API · Go | 2026-12-17 |
 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | [미디어 편집·유틸리티](categories/media.md) | BitTorrent로 파일을 내려받거나 공유하고 여러 파일의 전송 상태를 한 화면에서 관리한다. | 토렌트 · BitTorrent · 파일 공유 · 다운로드 · P2P · C++ | 2026-12-15 |
-| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | [학습·참고 자료](categories/learning.md) | OpenAI API로 텍스트를 분류하거나 코딩 에이전트를 만드는 방법을 예제 코드와 함께 설명한다. | OpenAI API · Python 예제 · 임베딩 · 텍스트 분류 · 에이전트 개발 · Jupyter Notebook | 2026-12-15 |
+| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | [학습·참고 자료](categories/learning.md) | OpenAI API로 텍스트를 분류하거나 코딩 에이전트를 만드는 방법을 예제 코드와 함께 설명한다. | OpenAI API · Python 예제 · 임베딩 · 텍스트 분류 · 에이전트 개발 · Python | 2026-12-15 |
 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | [운영체제·하드웨어·시스템](categories/system.md) | USB나 네트워크로 연결한 안드로이드 기기의 화면을 컴퓨터에 띄우고 키보드와 마우스로 조작한다. | 화면 미러링 · Android · 기기 제어 · USB · 무선 연결 · C | 2026-12-15 |
 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | [운영체제·하드웨어·시스템](categories/system.md) | Minecraft Java Edition 사용자가 기존 월드를 열거나 서버에 접속할 수 있도록 Rust로 다시 만든 게임 실행 환경이다. | 마인크래프트 · Minecraft Java Edition · 게임 클라이언트 · 게임 서버 · 월드 호환 · Rust | 2026-12-15 |
 | [antoniaci/blackbird](https://github.com/antoniaci/blackbird) | [보안·개인정보](categories/security.md) | 자신의 사용자 이름이나 이메일 주소와 일치하는 공개 계정 정보를 여러 서비스에서 찾아 노출 범위를 확인한다. | 개인정보 노출 · 공개 정보 · OSINT · 계정 검색 · Python | 2026-12-14 |
@@ -100,7 +134,7 @@
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | [Skills·MCP·플러그인](categories/skills.md) | 에이전트 스킬과 플러그인의 보안과 호환성, 기능 중복을 점검하고 적용 전후의 에이전트 행동을 비교한다. | 스킬 평가 · 플러그인 검증 · 보안 검사 · 호환성 테스트 · CI · Python | 2026-11-16 |
 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [Skills·MCP·플러그인](categories/skills.md) | 허가받은 보안 점검에서 공개된 취약점 보고 사례를 참고해 점검 항목을 검토하는 Claude Code 스킬 모음이다. | 보안 점검 · Claude Code · 에이전트 스킬 · 버그 바운티 · 공개 보고서 · Python | 2026-11-16 |
 | [AlaSQL/alasql](https://github.com/AlaSQL/alasql) | [데이터베이스·검색 엔진](categories/database.md) | 브라우저나 서버에서 관계형 테이블과 중첩된 JSON 데이터를 SQL로 조회하는 JavaScript 데이터베이스이다. | 데이터 조회 · JavaScript · SQL · JSON · Node.js · IndexedDB | 2026-11-13 |
-| [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) | [생산성·협업·문서](categories/productivity.md) | Windows에서 PDF 문서의 글자를 인식하고 본문을 수정하거나 주석과 서명을 추가하는 편집기이다. | 문서 편집 · PDF · Windows · OCR · 전자 서명 · 문서 병합 · C# | 2026-11-13 |
+| [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) | [생산성·협업·문서](categories/productivity.md) | Windows와 Linux, Android에서 PDF 본문을 수정하고 스캔한 문서의 글자를 인식하거나 주석과 서명을 추가한다. | PDF 편집 · Windows · Linux · Android · OCR · 전자 서명 · 문서 병합 · C# | 2026-11-13 |
 | [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | [AI 코딩·코드 리뷰](categories/coding.md) | 터미널이나 편집기에서 AI 에이전트에 코드 검토와 테스트 실행을 맡기고 변경 요청을 작성한다. | AI 코딩 · 코드 리뷰 · 테스트 실행 · 터미널 · VS Code · TypeScript | 2026-11-13 |
 | [nodejs/node](https://github.com/nodejs/node) | [백엔드·API](categories/backend.md) | 웹 브라우저 밖에서 JavaScript 코드를 실행해 서버 프로그램이나 명령줄 도구를 만드는 실행 환경이다. | 서버 개발 · JavaScript · 런타임 · 명령줄 도구 | 2026-11-13 |
 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | [AI 모델·로컬 추론](categories/inference.md) | 다양한 컴퓨터에서 대규모 언어 모델을 실행할 때 CPU나 GPU로 추론을 처리하는 라이브러리이다. | 로컬 추론 · LLM · C/C++ · ggml · CPU 추론 · GPU 가속 · C++ | 2026-11-13 |
@@ -230,7 +264,7 @@
 | [tj/n](https://github.com/tj/n) | [개발 도구·테스트](categories/devtools.md) | 프로젝트마다 필요한 Node.js 버전이 다를 때 여러 버전을 내려받아 보관하고 사용할 버전을 전환하는 도구이다. | 개발 환경 관리 · Node.js · 런타임 · 버전 전환 · Shell | 2026-09-23 |
 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | [학습·참고 자료](categories/learning.md) | 새로운 기술 동향을 파악할 때 참고할 글과 소프트웨어, 학습 자료를 매주 선별해 소개하는 중국어 주간지이다. | 기술 동향 · 개발 뉴스레터 · 중국어 · 소프트웨어 소개 · 주간 큐레이션 | 2026-09-22 |
 | [yynxxxxx/Codex-X](https://github.com/yynxxxxx/Codex-X) | [AI 코딩·코드 리뷰](categories/coding.md) | Codex 앱과 명령행 도구에서 사용할 모델 제공자를 바꾸고 대화 기록과 스킬, 외부 도구 설정을 관리하는 앱이다. | 코딩 환경 관리 · Codex · MCP · TOML · 세션 동기화 · 모델 전환 · Rust | 2026-09-22 |
-| [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native) | [AI 에이전트·개인 비서](categories/agent.md) | TypeScript로 앱 기능을 정의하면 사용자 화면과 AI 에이전트가 같은 코드를 호출하도록 연결하는 프레임워크이다. | 에이전트 앱 개발 · TypeScript · UI 연동 · 도구 호출 · 공통 액션 | 2026-09-22 |
+| [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native) | [AI 에이전트·개인 비서](categories/agent.md) | 지원하는 앱에서 AI 에이전트에게 수정할 부분을 설명하거나 공개된 확장 기능을 설치해 화면과 동작을 바꾼다. | 앱 맞춤 설정 · AI 에이전트 · 화면 편집 · 확장 기능 · 앱 개발 · Apple Silicon · TypeScript | 2026-09-22 |
 | [trycua/cua](https://github.com/trycua/cua) | [브라우저·작업 자동화](categories/automation.md) | 에이전트가 컴퓨터 화면을 보고 앱을 조작하도록 운영체제별 드라이버와 격리된 실습 환경, 평가 도구를 제공한다. | 컴퓨터 조작 · Computer Use · 데스크톱 자동화 · 샌드박스 · 벤치마크 · Rust | 2026-09-22 |
 | [Open-Dev-Society/OpenStock](https://github.com/Open-Dev-Society/OpenStock) | [데이터 분석·머신러닝](categories/data.md) | 관심 종목을 등록해 주가 차트와 기업 정보, 관련 뉴스를 살펴보고 가격 알림을 설정하는 웹 앱이다. | 주가 추적 · 금융 데이터 · 관심 종목 · 주식 차트 · 가격 알림 · TypeScript | 2026-09-22 |
 | [mvt-project/mvt](https://github.com/mvt-project/mvt) | [보안·개인정보](categories/security.md) | 스마트폰의 침해 여부를 조사할 때 Android와 iOS 기기에서 분석에 필요한 디지털 흔적을 수집하는 도구 모음이다. | 침해 조사 · 모바일 포렌식 · Android · iOS · 기기 분석 · Python | 2026-09-22 |
@@ -268,7 +302,7 @@
 | [Swordfish90/cool-retro-term](https://github.com/Swordfish90/cool-retro-term) | [개발 도구·테스트](categories/devtools.md) | 터미널에서 명령을 실행할 때 옛 브라운관의 색감과 빛 번짐, 굽은 화면을 재현한다. | 터미널 꾸미기 · CRT · Qt · 터미널 에뮬레이터 · 레트로 화면 · QML | 2026-09-14 |
 | [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트에 작업 지침을 추가할 때 목록에서 스킬을 골라 설치하고 MCP로 참고 자료를 조회한다. | 스킬 검색 · CLI · MCP 서버 · 코딩 에이전트 · 스킬 설치 · TypeScript | 2026-09-14 |
 | [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) | [이미지·영상·음성 생성](categories/generation.md) | 가사와 음악 스타일을 입력하면 보컬과 반주가 어우러진 노래를 생성한다. | 음악 생성 · 가사 입력 · 보컬 합성 · 반주 생성 · Python | 2026-09-14 |
-| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | [학습·참고 자료](categories/learning.md) | 챗봇의 응답 지침을 비교할 때 제품과 모드별로 찾아볼 수 있도록 수집한 비공식 시스템 프롬프트 자료집이다. | 프롬프트 비교 · 시스템 프롬프트 · ChatGPT · Claude · Gemini · JavaScript | 2026-09-14 |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | [학습·참고 자료](categories/learning.md) | 챗봇의 응답 지침을 비교할 때 제품과 모드별로 찾아볼 수 있도록 수집한 비공식 시스템 프롬프트 자료집이다. | 프롬프트 비교 · 시스템 프롬프트 · ChatGPT · Claude · Gemini · Python | 2026-09-14 |
 | [tonhowtf/omniget](https://github.com/tonhowtf/omniget) | [미디어 편집·유틸리티](categories/media.md) | 구매한 온라인 강의나 동영상을 컴퓨터에 저장할 때 링크를 입력해 화질을 고르거나 에이전트에 다운로드를 요청한다. | 강의 저장 · yt-dlp · FFmpeg · MCP 서버 · 동영상 다운로드 · Rust | 2026-09-14 |
 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | [보안·개인정보](categories/security.md) | 허가된 환경에서 보안 점검을 진행할 때 여러 에이전트에 작업을 배분하고 수행 기록과 결과를 보고서로 정리한다. | 보안 점검 · 침투 테스트 · 다중 에이전트 · 감사 기록 · 결과 보고서 · Go | 2026-09-14 |
 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | [AI 코딩·코드 리뷰](categories/coding.md) | Git 변경 사항을 검토할 때 언어별 규칙과 AI 분석을 결합해 문제가 있는 코드 줄과 심각도를 표시한다. | 코드 리뷰 · Git diff · 정적 분석 · LLM · 줄별 검토 의견 · Go | 2026-09-14 |

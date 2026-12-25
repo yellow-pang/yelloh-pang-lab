@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-27개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+28개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 코딩 도구를 바꾸지 않고 여러 AI 모델을 쓸 수 있도록 사용자가 선택한 모델에 요청을 전달한다. | 모델 연동 · 요청 라우팅 · 코딩 에이전트 · Claude Code · Codex · OpenCode · Python | 2026-11-13 |
 | [Yeachan-Heo/gajae-code](https://github.com/Yeachan-Heo/gajae-code) | 저장소에서 코딩 작업을 시작하기 전에 계획을 검토하고 실행 후 결과를 뒷받침할 기록을 남기는 에이전트 환경이다. | 코딩 에이전트 · Git worktree · 계획 검토 · 작업 기록 · TypeScript | 2026-07-10 |
 | [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) | 코드를 수정하기 전에 함수 호출과 파일 간 의존 관계를 지식 그래프로 조회해 변경이 미칠 영향을 파악한다. | 코드 분석 · 지식 그래프 · 호출 관계 · 의존성 분석 · 변경 영향도 · TypeScript | 2026-08-31 |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 여러 코딩 에이전트가 하나의 백그라운드 프로세스를 공유하면서 서로 다른 개발 작업을 동시에 수행하도록 관리한다. | 코딩 에이전트 · 병렬 실행 · 세션 관리 · 터미널 · 개발 자동화 · Rust | 2026-12-21 |
 | [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | 격리된 Docker 환경에서 코딩 에이전트에 작업을 맡기고 사람의 승인을 거쳐 코드 변경 요청을 생성한다. | 개발 자동화 · Docker 샌드박스 · 승인 절차 · Pull Request · 자체 호스팅 · Go | 2026-11-16 |
 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | 터미널에서 대화하며 코딩을 맡기거나 다른 프로그램에서 SDK로 코딩 에이전트를 실행한다. | 코딩 자동화 · 터미널 · Python SDK · TypeScript SDK · ACP · TypeScript | 2026-12-11 |
 | [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | Claude Code에서 여러 에이전트에 개발 작업을 나눠 맡기고 계획 수립부터 구현과 검증까지 진행 순서를 조율한다. | AI 코딩 · Claude Code · 다중 에이전트 · 작업 분담 · 워크플로 관리 · TypeScript | 2026-11-03 |

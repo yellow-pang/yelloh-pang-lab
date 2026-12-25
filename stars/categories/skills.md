@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-69개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+73개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 에이전트가 여러 웹 서비스에서 게시물과 영상을 검색할 수 있도록 외부 도구 설정과 연결 상태 점검을 지원한다. | 웹 자료 검색 · 에이전트 확장 · YouTube · Reddit · 도구 연결 진단 · Python | 2026-09-15 |
 | [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) | 코딩 에이전트에 작업 지침을 추가할 때 목록에서 스킬을 골라 설치하고 MCP로 참고 자료를 조회한다. | 스킬 검색 · CLI · MCP 서버 · 코딩 에이전트 · 스킬 설치 · TypeScript | 2026-09-14 |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 코딩 에이전트가 요구사항 정리부터 검증과 배포까지 단계별 절차와 완료 기준을 따르도록 안내하는 스킬 모음이다. | 개발 절차 · 코딩 에이전트 · Markdown · 배포 점검 · 요구사항 분석 · JavaScript | 2026-08-06 |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 여러 코딩 에이전트에서 쓸 수 있는 작업별 스킬을 주제별로 찾고 필요한 항목을 골라 설치할 수 있는 모음이다. | 에이전트 스킬 · 스킬 검색 · 로컬 카탈로그 · Claude Code · Codex · Gemini CLI · Python | 2026-12-21 |
 | [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | 코딩 도우미가 랜딩 페이지의 구성과 문구를 정하고 글꼴과 여백을 설계하도록 안내하는 스킬 모음이다. | 랜딩 페이지 · Claude Code · 웹 디자인 · 홍보 문구 · 타이포그래피 · Python | 2026-10-29 |
 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 코딩 에이전트가 구현 전에 가정을 확인하고 요청한 범위만 수정한 뒤 결과를 검증하도록 안내하는 지침이다. | 코딩 지침 · CLAUDE.md · Claude Code · 최소 변경 · 결과 검증 | 2026-09-09 |
 | [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | AI 에이전트가 보안 조사에 필요한 사전 조건과 점검 절차를 분야별로 찾아 참고하는 스킬 모음이다. | 보안 점검 · Agent Skills · 사고 조사 · MITRE ATT&amp;CK · NIST CSF · Python | 2026-08-18 |
@@ -21,6 +22,7 @@
 | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | 에이전트가 읽을 영문 지시와 오류 메시지를 쓸 때 기술 영어 원칙에 따라 모호한 표현을 다듬는 스킬이다. | 영문 교정 · ASD-STE100 · Claude Code · 기술 영어 · 도구 설명 · Python | 2026-10-12 |
 | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 책과 문서에서 본문과 메타데이터를 추출해 AI 에이전트가 필요할 때 찾아 읽는 스킬로 변환한다. | 문서 변환 · 스킬 생성 · SKILL.md · Python · 텍스트 추출 | 2026-07-30 |
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 코딩 에이전트의 답변과 도구 출력을 줄이고 필요하면 원문을 다시 볼 수 있게 하는 스킬과 로컬 프록시이다. | 토큰 절약 · 응답 압축 · 로컬 프록시 · 코딩 에이전트 · Go | 2026-08-21 |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 코딩 에이전트가 제품 소개나 기능 시연 영상을 만들 때 대본 작성부터 화면 움직임과 출력물 확인까지 안내하는 스킬이다. | 모션 디자인 · 제품 소개 영상 · 기능 시연 · 애니메이션 · 코딩 에이전트 · TypeScript | 2026-12-21 |
 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 허가받은 보안 점검에서 공개된 취약점 보고 사례를 참고해 점검 항목을 검토하는 Claude Code 스킬 모음이다. | 보안 점검 · Claude Code · 에이전트 스킬 · 버그 바운티 · 공개 보고서 · Python | 2026-11-16 |
 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 게임 아이디어를 기획서와 플레이 가능한 시제품으로 만드는 과정을 역할별로 나눈 Claude Code용 에이전트와 스킬 모음이다. | 게임 제작 · Claude Code · 게임 기획서 · 브라우저 게임 · 에이전트 협업 · Shell | 2026-10-30 |
 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | Claude Code 환경을 구성할 때 역할별 에이전트와 스킬, 명령어, 외부 도구 연결 설정을 골라 설치하는 도구이다. | 개발 환경 설정 · Claude Code · MCP · 스킬 설치 · 훅 · 명령어 템플릿 · Python | 2026-09-23 |
@@ -64,6 +66,7 @@
 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | AI 앱에 외부 도구나 데이터를 연결할 때 MCP 서버 구현과 개발 도구 사용법을 살펴볼 수 있는 참고 예제 모음이다. | 외부 도구 연동 · MCP 서버 · SDK · 참고 구현 · TypeScript | 2026-10-01 |
 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | 코딩 에이전트가 Salesforce 앱을 만들 때 참조할 작업 지침과 플러그인, 예제 앱을 제공한다. | 앱 개발 · Salesforce · Agent Skills · Agentforce Vibes · 예제 앱 · Python | 2026-12-11 |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 에이전트 스킬과 플러그인의 보안과 호환성, 기능 중복을 점검하고 적용 전후의 에이전트 행동을 비교한다. | 스킬 평가 · 플러그인 검증 · 보안 검사 · 호환성 테스트 · CI · Python | 2026-11-16 |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | 코딩 에이전트가 소개 페이지와 게임 화면, 영상 장면을 만들 때 활용할 디자인 지침과 예제를 모았다. | 디자인 스킬 · 랜딩 페이지 · 게임 화면 · 모션 디자인 · 코딩 에이전트 · HTML | 2026-12-23 |
 | [google/skills](https://github.com/google/skills) | Google Cloud 등에서 작업할 때 필요한 지침을 골라 프로젝트나 에이전트에 설치하는 스킬 모음이다. | 클라우드 작업 · Google Cloud · Agent Skills · 선택 설치 · 프로젝트 설정 · Python | 2026-11-06 |
 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | 이미지와 영상, 입체 모델을 만들 때 에이전트가 생성 모델을 고르고 창작 도구를 다루도록 안내하는 스킬 모음이다. | 콘텐츠 제작 · Scenario MCP · 에이전트 스킬 · 이미지 생성 · 3D 모델링 · Blender · Python | 2026-11-05 |
 | [expo/skills](https://github.com/expo/skills) | 에이전트가 Expo 앱을 개발하고 배포할 때 필요한 API 사용법과 오류 해결 절차를 안내하는 스킬 모음이다. | 앱 개발 · Expo · React Native · EAS · 모바일 배포 · Python | 2026-10-29 |
@@ -76,6 +79,7 @@
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 코딩 에이전트가 Stitch의 MCP 서버에 연결해 화면을 디자인하고 구현할 때 쓰는 스킬과 플러그인 모음이다. | 화면 디자인 · Stitch · MCP 서버 · 에이전트 스킬 · UI 구현 · TypeScript | 2026-11-16 |
 | [obra/superpowers](https://github.com/obra/superpowers) | 코딩 에이전트가 설계를 먼저 검토받고 구현 계획에 따라 테스트 작성과 코드 리뷰를 진행하도록 돕는 스킬 모음이다. | 설계 검토 · TDD · 코드 리뷰 · 하위 에이전트 · 구현 계획 · Shell | 2026-08-06 |
 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | 에이전트가 여러 제공자의 외부 도구를 목록에서 찾고 공통 접속 토큰으로 호출하도록 요청을 중계한다. | 도구 연동 · API 프록시 · 도구 레지스트리 · 에이전트 도구 검색 · Python | 2026-09-23 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 코딩 에이전트가 만들 앱의 용도에 맞춰 색상과 글꼴, 화면 배치 규칙을 고르도록 돕는 디자인 스킬이다. | UI 디자인 · UX · 디자인 시스템 · 색상표 · 타이포그래피 · 에이전트 스킬 · Python | 2026-12-23 |
 | [browser-use/video-use](https://github.com/browser-use/video-use) | 코딩 에이전트가 원본 영상을 분석하고 편집안을 세워 최종 영상 파일을 만들도록 돕는 스킬과 스크립트 모음이다. | 영상 편집 · Python · 렌더링 · 에이전트 스킬 · 대화형 편집 | 2026-09-02 |
 
 [이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category skills`

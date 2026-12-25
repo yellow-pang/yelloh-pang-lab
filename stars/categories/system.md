@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-16개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+17개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | [commaai/openpilot](https://github.com/commaai/openpilot) | 지원 차량에 전용 장치를 연결해 운전자가 차로를 유지하도록 돕고 차선을 벗어나면 경고한다. | 운전 보조 · 차로 유지 · 차선 이탈 경고 · ADAS · Python | 2026-12-18 |
 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | Windows에서 창을 원하는 위치에 배치하고 파일 이름을 일괄 변경하거나 키보드 기능을 바꾸는 유틸리티 모음이다. | 창 배치 · Windows · 파일 이름 변경 · 키 재지정 · FancyZones · C | 2026-07-31 |
 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | USB나 네트워크로 연결한 안드로이드 기기의 화면을 컴퓨터에 띄우고 키보드와 마우스로 조작한다. | 화면 미러링 · Android · 기기 제어 · USB · 무선 연결 · C | 2026-12-15 |
+| [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | 지원하는 스마트 디스플레이와 스피커를 Linux 기반의 Home Assistant 음성 제어 기기로 바꾸는 펌웨어다. | 스마트 홈 · Home Assistant · 스마트 디스플레이 · 펌웨어 · Alpine Linux · 음성 제어 · Go | 2026-12-22 |
 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | Windows를 설치하기 전에 원본 설치 이미지에서 불필요한 앱과 구성 요소를 빼고 맞춤형 ISO 파일을 생성한다. | 운영체제 설치 · Windows 11 · ISO · WinUI · 설치 이미지 경량화 · C# | 2026-10-15 |
 | [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) | iOS 동작을 연구하거나 디버깅할 때 Apple Silicon 기반 Mac에서 가상 아이폰을 실행한다. | 기기 가상화 · iOS · Apple Silicon · Virtualization.framework · 디버깅 · Swift | 2026-09-17 |
 | [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer) | 게임 보조 앱의 화면과 동작을 개인 설정에 맞게 바꾸고 사용자 스크립트를 추가하는 비공식 확장 도구이다. | 화면 사용자화 · WeMod · 사용자 스크립트 · 로컬 클라이언트 · 웹 패널 · C# | 2026-09-01 |

@@ -39,7 +39,7 @@
 | [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | 대규모 언어 모델의 원리부터 앱 개발까지 학습 순서에 맞춰 읽을 자료와 실습용 노트북을 소개한다. | 언어 모델 학습 · LLM · Colab · 실습 노트북 · 학습 로드맵 | 2026-10-19 |
 | [baeharam/Must-Know-About-Frontend](https://github.com/baeharam/Must-Know-About-Frontend) | 프런트엔드 개발 직무를 준비할 때 알아둘 기초 개념과 예상 질문을 주제별로 정리한 한국어 학습 노트이다. | 기술 면접 · 프런트엔드 · 취업 준비 · 기초 개념 | 2026-09-29 |
 | [BraveOPotato/NoSignups](https://github.com/BraveOPotato/NoSignups) | 회원 가입 없이 브라우저에서 바로 쓸 수 있는 오픈소스 도구를 용도별로 분류해 검색할 수 있는 목록이다. | 웹 도구 찾기 · 오픈소스 · 회원 가입 불필요 · 브라우저 도구 · 도구 목록 · TypeScript | 2026-09-07 |
-| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | OpenAI API로 텍스트를 분류하거나 코딩 에이전트를 만드는 방법을 예제 코드와 함께 설명한다. | OpenAI API · Python 예제 · 임베딩 · 텍스트 분류 · 에이전트 개발 · Jupyter Notebook | 2026-12-15 |
+| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | OpenAI API로 텍스트를 분류하거나 코딩 에이전트를 만드는 방법을 예제 코드와 함께 설명한다. | OpenAI API · Python 예제 · 임베딩 · 텍스트 분류 · 에이전트 개발 · Python | 2026-12-15 |
 | [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | 학습 주제나 자료를 입력하면 슬라이드와 퀴즈를 만들고 AI 교사와 동료가 참여하는 대화형 수업을 구성한다. | 대화형 학습 · 다중 에이전트 · AI 교실 · 퀴즈 생성 · 수업 자료 · TypeScript | 2026-08-31 |
 | [withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy) | 초등 교육과정의 학습 순서를 설계할 때 세부 주제마다 먼저 익혀야 할 개념과 관련 교육 기준을 보여 주는 자료이다. | 학습 설계 · 교육 데이터셋 · 선수 개념 · 초등 교육과정 · 주제 분류 · HTML | 2026-10-20 |
 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | arXiv 논문을 수집하고 검색한 내용을 바탕으로 질문에 답하는 연구 도우미를 단계별로 만드는 실습 강의다. | RAG · 논문 검색 · arXiv · 검색 증강 생성 · 실습 강의 · Python | 2026-12-17 |
@@ -47,7 +47,7 @@
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 앱에 필요한 공개 API를 분야별로 찾고 각 제공자의 사용 설명서를 확인할 수 있는 참고 목록이다. | 외부 서비스 탐색 · 공개 API · 개발 문서 · 분야별 목록 · Python | 2026-08-19 |
 | [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) | 시스템 설계 면접을 준비할 때 복잡한 서비스의 구성 요소와 작동 원리를 그림과 짧은 설명으로 익히는 자료집이다. | 면접 준비 · 시스템 설계 · 아키텍처 도해 · 서비스 구조 | 2026-09-04 |
 | [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes) | 시스템 설계 면접을 준비할 때 확장 원리와 채팅, 검색, 결제 서비스의 설계 사례를 장별로 복습하는 노트이다. | 면접 준비 · 시스템 설계 · 확장성 · 요청 제한 · 채팅 서비스 | 2026-09-10 |
-| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 챗봇의 응답 지침을 비교할 때 제품과 모드별로 찾아볼 수 있도록 수집한 비공식 시스템 프롬프트 자료집이다. | 프롬프트 비교 · 시스템 프롬프트 · ChatGPT · Claude · Gemini · JavaScript | 2026-09-14 |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 챗봇의 응답 지침을 비교할 때 제품과 모드별로 찾아볼 수 있도록 수집한 비공식 시스템 프롬프트 자료집이다. | 프롬프트 비교 · 시스템 프롬프트 · ChatGPT · Claude · Gemini · Python | 2026-09-14 |
 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 시스템과 네트워크를 관리할 때 필요한 명령어 예시와 도구, 사용 설명서를 주제별로 모은 참고 자료집이다. | 시스템 관리 · CLI · 네트워크 운영 · 명령어 요약표 | 2026-10-12 |
 | [zyronon/TypeWords](https://github.com/zyronon/TypeWords) | 영어 단어와 문장을 따라 쓰거나 듣고 입력하면서 철자를 익히고 틀린 단어를 따로 모아 복습한다. | 영어 학습 · 타자 연습 · 받아쓰기 · 오답 복습 · 철자 암기 · Vue | 2026-09-03 |
 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 새로운 기술 동향을 파악할 때 참고할 글과 소프트웨어, 학습 자료를 매주 선별해 소개하는 중국어 주간지이다. | 기술 동향 · 개발 뉴스레터 · 중국어 · 소프트웨어 소개 · 주간 큐레이션 | 2026-09-22 |

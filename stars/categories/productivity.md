@@ -4,12 +4,13 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-29개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+30개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 팀과 아이디어를 정리할 때 문서와 표, 화이트보드에 내용을 블록 단위로 배치하고 실시간으로 함께 편집하는 앱이다. | 공동 편집 · 화이트보드 · 블록 편집기 · 로컬 우선 · 지식 관리 · TypeScript | 2026-10-12 |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 지원자의 경력과 채용 공고를 대조해 이력서를 다듬고 직무에 맞는 자기소개서 작성과 면접 준비를 지원한다. | 취업 준비 · Claude Code · 채용 공고 분석 · 이력서 작성 · 면접 준비 · Python | 2026-08-25 |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 회의에 별도 봇을 초대하지 않고 기기에서 들리는 대화를 받아 적어 회의 메모를 로컬에 보관한다. | 회의록 · 음성 인식 · 받아쓰기 · 로컬 저장 · SQLite · Rust | 2026-12-21 |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 채용 공고를 이력서와 비교해 지원할 곳을 추리고 공고별 지원 서류와 면접 준비, 지원 이력을 관리한다. | 구직 관리 · 공고 적합도 · ATS 이력서 · 지원 현황 · 면접 준비 · JavaScript | 2026-08-18 |
 | [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | WhatsApp으로 고객 상담을 진행할 때 대화와 영업 단계를 기록하고 필요하면 AI 상담을 사람에게 인계한다. | 고객 상담 · CRM · WhatsApp · 영업 관리 · 상담 인계 · TypeScript | 2026-09-11 |
 | [strelov1/freehire](https://github.com/strelov1/freehire) | 여러 채용 사이트의 공고를 같은 형식으로 모아 검색하고 이력서와 지원 내역을 함께 관리하는 구직 도구이다. | 채용 공고 검색 · 검색 API · 구직 활동 · 이력서 관리 · 지원 이력 · Go | 2026-10-22 |
@@ -17,7 +18,7 @@
 | [cjpais/Handy](https://github.com/cjpais/Handy) | 인터넷 연결 없이 Whisper 같은 음성 인식 모델로 말소리를 글로 바꿔 앱의 입력란에 넣는 도구이다. | 오프라인 받아쓰기 · Whisper · Parakeet · 음성 텍스트 변환 · Rust | 2026-11-02 |
 | [anomalyco/hex](https://github.com/anomalyco/hex) | 단축키를 누른 채 말하면 기기에서 음성을 글로 바꿔 사용 중인 앱에 붙여 넣는 도구이다. | 음성 입력 · STT · 단축키 받아쓰기 · 로컬 음성 인식 · Rust | 2026-11-02 |
 | [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | 프로젝트의 할 일을 보드에 분류하고 간트 차트로 일정을 확인하며 GitHub와 연동하는 작업 관리 앱이다. | 프로젝트 관리 · 작업 보드 · 간트 차트 · GitHub 연동 · 셀프 호스팅 · TypeScript | 2026-08-04 |
-| [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) | Windows에서 PDF 문서의 글자를 인식하고 본문을 수정하거나 주석과 서명을 추가하는 편집기이다. | 문서 편집 · PDF · Windows · OCR · 전자 서명 · 문서 병합 · C# | 2026-11-13 |
+| [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) | Windows와 Linux, Android에서 PDF 본문을 수정하고 스캔한 문서의 글자를 인식하거나 주석과 서명을 추가한다. | PDF 편집 · Windows · Linux · Android · OCR · 전자 서명 · 문서 병합 · C# | 2026-11-13 |
 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 이메일과 실시간 채팅으로 들어온 고객 문의를 공용 받은편지함에서 확인하고 처리 상태별로 관리한다. | 고객 지원 · 헬프데스크 · 공용 받은편지함 · 실시간 채팅 · 자체 호스팅 · Go | 2026-12-14 |
 | [localsend/localsend](https://github.com/localsend/localsend) | 같은 네트워크에 연결된 기기 사이에서 중앙 서버를 거치지 않고 파일과 메시지를 주고받는 앱이다. | 파일 전송 · 로컬 네트워크 · 기기 간 공유 · AirDrop 대안 · Dart | 2026-08-13 |
 | [logseq/logseq](https://github.com/logseq/logseq) | 메모를 페이지와 블록 단위로 작성하고 서로 참조하도록 연결해 관련 지식과 할 일을 함께 관리하는 도구이다. | 노트 정리 · 블록 참조 · 지식 관리 · 할 일 관리 · 페이지 연결 · Clojure | 2026-09-29 |
