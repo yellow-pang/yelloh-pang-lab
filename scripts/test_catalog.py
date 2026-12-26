@@ -15,6 +15,14 @@ def star(repo_id=7, name='sample/new', private=False):
 
 
 class CatalogTest(unittest.TestCase):
+    def test_home_links_to_handwritten_experiment_guides(self):
+        rows = catalog.merge([], [[star()]])
+        pages = catalog.render(rows, {'review': '분류 검토'})
+        for path in ('docs/star-experiments.md', 'docs/mac-labs/README.md', 'docs/mac-labs/projects.md'):
+            with self.subTest(path=path):
+                self.assertIn(f']({path})', pages['README.md'])
+                self.assertNotIn(path, pages)
+
     def test_personal_marks_are_optional_and_independent_of_notes(self):
         rows = catalog.merge([], [[star()]])
         cats = {'review': '분류 검토'}

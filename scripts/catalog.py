@@ -172,6 +172,8 @@ def render(rows, categories):
         f'특히 눈길이 간 프로젝트에는 어떤 점이 흥미로웠는지 짧게 {verb}.\n\n'
         'Star는 관심의 표시입니다. 직접 써 봤거나 추천한다는 뜻은 아닙니다.\n\n'
         + navigation('stars/', counts=True) + ' · [용도별로 찾기](#용도별로-찾기)\n\n'
+        '[Star 조합 살펴보기](docs/star-experiments.md) · [Mac에서 실험 시작하기](docs/mac-labs/README.md) · '
+        '[프로젝트별 실험 찾기](docs/mac-labs/projects.md)\n\n'
         '## 용도별로 찾기\n\n'
         '[전체 목록](stars/all.md)에서 `음성 합성`, `코드 리뷰`, `로그 수집`처럼 하고 싶은 일을 검색해 보세요.\n\n'
         + '\n'.join(index) + '\n\n## 최근 Star\n\n'

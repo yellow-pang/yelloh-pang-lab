@@ -10,6 +10,8 @@ Star는 관심의 표시입니다. 직접 써 봤거나 추천한다는 뜻은 �
 
 [전체 Star 472개](stars/all.md) · [최근 Star 30개](stars/recent.md) · [용도별로 찾기](#용도별로-찾기)
 
+[Star 조합 살펴보기](docs/star-experiments.md) · [Mac에서 실험 시작하기](docs/mac-labs/README.md) · [프로젝트별 실험 찾기](docs/mac-labs/projects.md)
+
 ## 용도별로 찾기
 
 [전체 목록](stars/all.md)에서 `음성 합성`, `코드 리뷰`, `로그 수집`처럼 하고 싶은 일을 검색해 보세요.
