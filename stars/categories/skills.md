@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-73개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+80개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@
 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 주식시장을 분석할 때 차트와 경제 일정을 살펴보고 조건에 맞는 종목을 추리는 Claude Code 스킬 모음이다. | 주식 분석 · Claude Code · 경제 일정 · 종목 선별 · 기술적 분석 · Python | 2026-11-16 |
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 코딩 에이전트가 개념이나 절차를 설명하는 도표를 그려 독립된 웹 문서로 저장하도록 안내하는 스킬이다. | 다이어그램 제작 · SVG · HTML · Mermaid 변환 · 시각화 지침 | 2026-09-07 |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 코딩 에이전트에 작업 계획과 코드 검토 규칙을 추가하고 세션 기록을 관리할 때 쓰는 스킬과 플러그인 모음이다. | 코드 검토 · Claude Code · Codex · Hooks · 세션 기억 · JavaScript | 2026-09-01 |
-| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 코딩 에이전트가 로컬에서 FFmpeg로 영상을 자르고 자막을 넣은 뒤 결과를 점검하는 스킬과 MCP 도구 모음이다. | 영상 편집 · FFmpeg · MCP 서버 · 에이전트 스킬 · 자막 삽입 · 화면 비율 조정 · Python | 2026-11-17 |
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 코딩 에이전트가 로컬에서 FFmpeg로 영상을 자르고 자막을 넣은 뒤 결과를 점검하는 스킬과 MCP 도구 모음이다. | 영상 편집 · FFmpeg · MCP 서버 · 에이전트 스킬 · 자막 삽입 · 화면 비율 조정 · Rust | 2026-11-17 |
 | [anthropics/financial-services](https://github.com/anthropics/financial-services) | 금융 자료를 분석할 때 전문가가 검토할 재무 모델과 조사 노트 초안을 만드는 에이전트와 스킬, 데이터 연결 도구 모음이다. | 재무 분석 · Claude · 에이전트 스킬 · 재무 모델링 · 조사 보고서 · Python | 2026-09-23 |
 | [leopard627/fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency) | 웹사이트가 일반 검색과 AI 답변에 잘 노출되는지 점검하고 개선점을 찾는 에이전트 스킬이다. | 검색 최적화 · SEO · GEO · 네이버 검색 · Claude Code · Python | 2026-08-28 |
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 코딩 에이전트로 웹 발표 자료를 새로 만들거나 기존 PowerPoint 파일을 HTML 슬라이드로 변환하는 스킬이다. | 발표 자료 제작 · HTML 슬라이드 · PowerPoint 변환 · Claude Code · JavaScript | 2026-06-29 |
@@ -44,6 +44,7 @@
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 코딩 에이전트에 기획 검토와 코드 리뷰, 브라우저 테스트 역할을 명령별로 나눠 맡기는 스킬 모음이다. | 개발 절차 · 에이전트 스킬 · Claude Code · 코드 리뷰 · 브라우저 테스트 · QA · TypeScript | 2026-11-05 |
 | [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | AI 비서와 대화하면서 Home Assistant의 설정을 변경하고 자동화 규칙을 관리하는 MCP 서버이다. | 스마트홈 자동화 · Home Assistant · MCP 서버 · AI 비서 · 자동화 규칙 · Python | 2026-11-10 |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 코딩 도우미가 웹 페이지의 목적에 맞는 테마를 고르고 실제 브라우저에서 디자인을 점검하도록 안내하는 스킬이다. | 웹 디자인 · Claude Code · 테마 선택 · 브라우저 검사 · CSS | 2026-10-26 |
+| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 에이전트가 서로 다른 디자인 시안 세 가지를 보여 주고 선택한 방향으로 클릭할 수 있는 화면이나 발표 자료를 만드는 스킬이다. | 디자인 시안 · 앱 프로토타입 · 인포그래픽 · 발표 자료 · 모션 디자인 · PPTX · HTML | 2026-12-26 |
 | [blader/humanizer](https://github.com/blader/humanizer) | 글을 다듬을 때 핵심 내용은 유지하면서 상투적인 문구와 과장된 표현을 고치도록 안내하는 에이전트 스킬이다. | 글 다듬기 · 문체 교정 · AI 글쓰기 · 상투어 제거 · Markdown · Python | 2026-09-03 |
 | [jordan-gibbs/hyperresearch](https://github.com/jordan-gibbs/hyperresearch) | 코딩 에이전트가 웹 자료를 조사해 출처가 담긴 보고서를 작성하고 원문을 검색용 저장소에 보관하도록 하는 스킬이다. | 심층 조사 · Claude Code · Codex · 출처 검증 · 자료 검색 · Python | 2026-09-11 |
 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 코딩 에이전트의 답변을 빠르게 파악할 수 있도록 결론과 다음 행동을 먼저 제시하게 하는 응답 지침이다. | 답변 간소화 · ADHD · Markdown · 결론 우선 · 에이전트 스킬 · Python | 2026-09-10 |
@@ -51,9 +52,11 @@
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 코딩 에이전트가 웹 디자인을 개선할 때 코드와 브라우저 화면을 점검하는 도구와 설계 지침을 제공한다. | 화면 디자인 · 에이전트 스킬 · UI 검토 · 브라우저 검사 · 프런트엔드 · Rust | 2026-10-02 |
 | [shadcn/improve](https://github.com/shadcn/improve) | AI 모델이 프로젝트 코드를 검토해 개선점을 찾고 다른 에이전트가 실행할 구현 계획을 작성하는 스킬이다. | 코드 점검 · 에이전트 스킬 · 구현 계획 · 작업 인계 | 2026-11-12 |
 | [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | 국내 열차 시간표와 프로야구 경기 결과, 지역별 일기예보 등을 AI 에이전트로 조회하는 스킬 모음이다. | 국내 생활 정보 · KTX 시간표 · KBO 경기 결과 · 기상청 예보 · Agent Skills · JavaScript | 2026-08-03 |
+| [tw93/Kami](https://github.com/tw93/Kami) | AI 에이전트가 원고를 한 장짜리 소개서나 발표 자료로 꾸미고 PDF, PNG 또는 편집 가능한 PowerPoint 파일로 내보내도록 돕는 스킬이다. | 문서 디자인 · 한 장 소개서 · 발표 자료 · PDF · PPTX · 문서 템플릿 · HTML | 2026-12-26 |
 | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | 문서 작성이나 자료 검색, 데이터 분석을 맡길 때 역할에 맞는 지침과 명령을 추가하는 플러그인 모음이다. | 문서 작성 · Claude Cowork · 자료 검색 · 데이터 분석 · 역할별 플러그인 · Python | 2026-09-17 |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 최근 관심 주제를 조사할 때 여러 소셜 플랫폼의 공개 게시물과 영상을 모아 출처와 함께 요약하는 에이전트 스킬이다. | 동향 조사 · Reddit · YouTube · 소셜 검색 · 출처 요약 · Python | 2026-08-31 |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 제품과 독자 정보를 바탕으로 홍보 문구를 작성하고 검색 노출과 방문자 전환율을 개선할 때 쓰는 스킬 모음이다. | 마케팅 · SEO · CRO · 카피라이팅 · 전환율 분석 · JavaScript | 2026-09-07 |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | AI 에이전트에 말로 요청해 Blender에서 물체를 만들고 위치와 재질을 바꿀 수 있도록 연결하는 비공식 MCP 도구다. | Blender · 블렌더 · 3D 모델링 · 장면 편집 · MCP 서버 · blender-mcp · Python | 2026-12-27 |
 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 브라우저 호환 정보와 웹 개발 지침을 코딩 에이전트에 전달하는 스킬을 작성하고 평가하는 도구 모음이다. | 웹 개발 지침 · 에이전트 스킬 · 브라우저 호환성 · 스킬 평가 · TypeScript | 2026-11-12 |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 에이전트가 Obsidian에서 Markdown 노트를 작성하고 표와 캔버스로 자료를 정리하도록 돕는 스킬 모음이다. | 노트 편집 · Obsidian · Markdown · Bases · JSON Canvas · Shell | 2026-08-14 |
 | [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | Hermes Agent에 개발 요청을 맡길 때 작업을 나누고 각 담당 에이전트에 맞는 스킬과 모델을 배정한다. | 작업 분담 · Hermes Agent · 스킬 선택 · 모델 배정 · 병렬 코딩 · Python | 2026-09-15 |
@@ -66,6 +69,7 @@
 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | AI 앱에 외부 도구나 데이터를 연결할 때 MCP 서버 구현과 개발 도구 사용법을 살펴볼 수 있는 참고 예제 모음이다. | 외부 도구 연동 · MCP 서버 · SDK · 참고 구현 · TypeScript | 2026-10-01 |
 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | 코딩 에이전트가 Salesforce 앱을 만들 때 참조할 작업 지침과 플러그인, 예제 앱을 제공한다. | 앱 개발 · Salesforce · Agent Skills · Agentforce Vibes · 예제 앱 · Python | 2026-12-11 |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 에이전트 스킬과 플러그인의 보안과 호환성, 기능 중복을 점검하고 적용 전후의 에이전트 행동을 비교한다. | 스킬 평가 · 플러그인 검증 · 보안 검사 · 호환성 테스트 · CI · Python | 2026-11-16 |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 코딩 에이전트가 화면 전환과 버튼 동작에 맞는 애니메이션을 만들고 불필요한 움직임을 찾아 줄이도록 돕는 스킬 모음이다. | UI 애니메이션 · 화면 전환 · 동작 검토 · 이징 · 제스처 · Markdown | 2026-12-26 |
 | [MengTo/Skills](https://github.com/MengTo/Skills) | 코딩 에이전트가 소개 페이지와 게임 화면, 영상 장면을 만들 때 활용할 디자인 지침과 예제를 모았다. | 디자인 스킬 · 랜딩 페이지 · 게임 화면 · 모션 디자인 · 코딩 에이전트 · HTML | 2026-12-23 |
 | [google/skills](https://github.com/google/skills) | Google Cloud 등에서 작업할 때 필요한 지침을 골라 프로젝트나 에이전트에 설치하는 스킬 모음이다. | 클라우드 작업 · Google Cloud · Agent Skills · 선택 설치 · 프로젝트 설정 · Python | 2026-11-06 |
 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | 이미지와 영상, 입체 모델을 만들 때 에이전트가 생성 모델을 고르고 창작 도구를 다루도록 안내하는 스킬 모음이다. | 콘텐츠 제작 · Scenario MCP · 에이전트 스킬 · 이미지 생성 · 3D 모델링 · Blender · Python | 2026-11-05 |
@@ -78,8 +82,11 @@
 | [anthropics/skills](https://github.com/anthropics/skills) | Claude가 전문 작업에 필요한 지침과 스크립트를 골라 읽도록 구성하는 방법을 보여 주는 스킬 예제 모음이다. | 스킬 제작 · Agent Skills · Claude · 작업 지침 · 스크립트 연동 · Python | 2026-08-12 |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 코딩 에이전트가 Stitch의 MCP 서버에 연결해 화면을 디자인하고 구현할 때 쓰는 스킬과 플러그인 모음이다. | 화면 디자인 · Stitch · MCP 서버 · 에이전트 스킬 · UI 구현 · TypeScript | 2026-11-16 |
 | [obra/superpowers](https://github.com/obra/superpowers) | 코딩 에이전트가 설계를 먼저 검토받고 구현 계획에 따라 테스트 작성과 코드 리뷰를 진행하도록 돕는 스킬 모음이다. | 설계 검토 · TDD · 코드 리뷰 · 하위 에이전트 · 구현 계획 · Shell | 2026-08-06 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 코딩 에이전트가 참고 이미지와 사이트의 목적에 맞춰 화면 구성과 문구를 정하고 여러 화면 크기에서 결과를 확인하도록 돕는 스킬 모음이다. | 웹 디자인 · 랜딩 페이지 · 참고 이미지 · 반응형 웹 · 브라우저 검사 · 화면 문구 · JavaScript | 2026-12-26 |
+| [scottstts/Threejs-Awesome-Graphics-Agent-Skills](https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills) | 코딩 에이전트가 Three.js로 게임이나 3D 장면을 만들 때 조명, 재질, 카메라 구도와 시각 효과를 설계하고 점검하도록 돕는 스킬 모음이다. | Three.js · 3D 그래픽 · 조명 · 재질 · 셰이더 · 카메라 구도 · 에이전트 스킬 · JavaScript | 2026-12-27 |
 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | 에이전트가 여러 제공자의 외부 도구를 목록에서 찾고 공통 접속 토큰으로 호출하도록 요청을 중계한다. | 도구 연동 · API 프록시 · 도구 레지스트리 · 에이전트 도구 검색 · Python | 2026-09-23 |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 코딩 에이전트가 만들 앱의 용도에 맞춰 색상과 글꼴, 화면 배치 규칙을 고르도록 돕는 디자인 스킬이다. | UI 디자인 · UX · 디자인 시스템 · 색상표 · 타이포그래피 · 에이전트 스킬 · Python | 2026-12-23 |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | 코딩 에이전트가 기존 화면에서 반복되는 장식과 들쭉날쭉한 여백을 찾아 제품에 맞게 색상, 글꼴, 문구를 고치는 스킬이다. | UI 개선 · 디자인 검토 · 화면 리디자인 · 여백 조정 · 타이포그래피 · JavaScript | 2026-12-26 |
 | [browser-use/video-use](https://github.com/browser-use/video-use) | 코딩 에이전트가 원본 영상을 분석하고 편집안을 세워 최종 영상 파일을 만들도록 돕는 스킬과 스크립트 모음이다. | 영상 편집 · Python · 렌더링 · 에이전트 스킬 · 대화형 편집 | 2026-09-02 |
 
 [이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category skills`

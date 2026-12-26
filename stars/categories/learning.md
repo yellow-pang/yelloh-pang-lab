@@ -47,7 +47,7 @@
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 앱에 필요한 공개 API를 분야별로 찾고 각 제공자의 사용 설명서를 확인할 수 있는 참고 목록이다. | 외부 서비스 탐색 · 공개 API · 개발 문서 · 분야별 목록 · Python | 2026-08-19 |
 | [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) | 시스템 설계 면접을 준비할 때 복잡한 서비스의 구성 요소와 작동 원리를 그림과 짧은 설명으로 익히는 자료집이다. | 면접 준비 · 시스템 설계 · 아키텍처 도해 · 서비스 구조 | 2026-09-04 |
 | [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes) | 시스템 설계 면접을 준비할 때 확장 원리와 채팅, 검색, 결제 서비스의 설계 사례를 장별로 복습하는 노트이다. | 면접 준비 · 시스템 설계 · 확장성 · 요청 제한 · 채팅 서비스 | 2026-09-10 |
-| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 챗봇의 응답 지침을 비교할 때 제품과 모드별로 찾아볼 수 있도록 수집한 비공식 시스템 프롬프트 자료집이다. | 프롬프트 비교 · 시스템 프롬프트 · ChatGPT · Claude · Gemini · Python | 2026-09-14 |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 챗봇의 응답 지침을 비교할 때 제품과 모드별로 찾아볼 수 있도록 수집한 비공식 시스템 프롬프트 자료집이다. | 프롬프트 비교 · 시스템 프롬프트 · ChatGPT · Claude · Gemini · JavaScript | 2026-09-14 |
 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 시스템과 네트워크를 관리할 때 필요한 명령어 예시와 도구, 사용 설명서를 주제별로 모은 참고 자료집이다. | 시스템 관리 · CLI · 네트워크 운영 · 명령어 요약표 | 2026-10-12 |
 | [zyronon/TypeWords](https://github.com/zyronon/TypeWords) | 영어 단어와 문장을 따라 쓰거나 듣고 입력하면서 철자를 익히고 틀린 단어를 따로 모아 복습한다. | 영어 학습 · 타자 연습 · 받아쓰기 · 오답 복습 · 철자 암기 · Vue | 2026-09-03 |
 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 새로운 기술 동향을 파악할 때 참고할 글과 소프트웨어, 학습 자료를 매주 선별해 소개하는 중국어 주간지이다. | 기술 동향 · 개발 뉴스레터 · 중국어 · 소프트웨어 소개 · 주간 큐레이션 | 2026-09-22 |

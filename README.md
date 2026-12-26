@@ -8,7 +8,7 @@ GitHub에서 제가 Star한 프로젝트를 모아 둔 곳입니다.
 
 Star는 관심의 표시입니다. 직접 써 봤거나 추천한다는 뜻은 아닙니다.
 
-[전체 Star 472개](stars/all.md) · [최근 Star 30개](stars/recent.md) · [용도별로 찾기](#용도별로-찾기)
+[전체 Star 484개](stars/all.md) · [최근 Star 30개](stars/recent.md) · [용도별로 찾기](#용도별로-찾기)
 
 [Star 조합 살펴보기](docs/star-experiments.md) · [Mac에서 실험 시작하기](docs/mac-labs/README.md) · [프로젝트별 실험 찾기](docs/mac-labs/projects.md)
 
@@ -20,13 +20,13 @@ Star는 관심의 표시입니다. 직접 써 봤거나 추천한다는 뜻은 �
 | --- | ---: |
 | [AI 에이전트·개인 비서](stars/categories/agent.md) | 31 |
 | [AI 코딩·코드 리뷰](stars/categories/coding.md) | 28 |
-| [Skills·MCP·플러그인](stars/categories/skills.md) | 73 |
+| [Skills·MCP·플러그인](stars/categories/skills.md) | 80 |
 | [지식 검색·RAG·에이전트 기억](stars/categories/memory.md) | 18 |
 | [AI 모델·로컬 추론](stars/categories/inference.md) | 22 |
 | [이미지·영상·음성 생성](stars/categories/generation.md) | 11 |
 | [브라우저·작업 자동화](stars/categories/automation.md) | 18 |
 | [프론트엔드·UI](stars/categories/frontend.md) | 14 |
-| [디자인·그래픽·3D](stars/categories/design.md) | 12 |
+| [디자인·그래픽·3D](stars/categories/design.md) | 17 |
 | [백엔드·API](stars/categories/backend.md) | 21 |
 | [데이터베이스·검색 엔진](stars/categories/database.md) | 8 |
 | [인프라·배포](stars/categories/devops.md) | 19 |
@@ -43,11 +43,11 @@ Star는 관심의 표시입니다. 직접 써 봤거나 추천한다는 뜻은 �
 
 | 저장소 | 분류 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- | --- |
-| [evanw/esbuild](https://github.com/evanw/esbuild) | [개발 도구·테스트](stars/categories/devtools.md) | 웹 앱의 JavaScript와 TypeScript, CSS 파일을 묶고 크기를 줄여 배포용 파일을 만든다. | 웹 빌드 · 번들러 · JavaScript · TypeScript · CSS · 코드 압축 · Go | 2026-12-24 |
-| [apache/kafka](https://github.com/apache/kafka) | [백엔드·API](stars/categories/backend.md) | 여러 프로그램에서 발생한 이벤트를 주제별로 저장하고 다른 프로그램이 필요한 지점부터 다시 읽을 수 있게 한다. | 이벤트 스트리밍 · 메시지 브로커 · 토픽 · 프로듀서 · 컨슈머 · Java | 2026-12-24 |
-| [golang/go](https://github.com/golang/go) | [개발 도구·테스트](stars/categories/devtools.md) | Go로 프로그램을 작성하고 패키지를 관리하며 코드를 컴파일하고 테스트하는 데 필요한 도구를 제공한다. | 프로그래밍 언어 · 컴파일러 · 표준 라이브러리 · 패키지 관리 · 테스트 · Go | 2026-12-24 |
-| [dmlc/xgboost](https://github.com/dmlc/xgboost) | [데이터 분석·머신러닝](stars/categories/data.md) | 표 형태의 데이터에서 앞선 예측의 오차를 보완하는 결정 트리를 차례로 학습해 범주나 수치를 예측한다. | 머신러닝 · 그래디언트 부스팅 · 결정 트리 · 분류 모델 · 회귀 분석 · GBDT · C++ | 2026-12-24 |
-| [electron/electron](https://github.com/electron/electron) | [프론트엔드·UI](stars/categories/frontend.md) | HTML과 CSS, JavaScript로 화면을 만들어 Windows와 macOS, Linux에서 실행할 데스크톱 앱을 개발한다. | 데스크톱 앱 · 크로스 플랫폼 · Chromium · Node.js · 웹 기술 · C++ | 2026-12-24 |
+| [pmndrs/drei](https://github.com/pmndrs/drei) | [디자인·그래픽·3D](stars/categories/design.md) | React Three Fiber로 3D 장면을 만들 때 카메라와 회전·확대 조작 등을 바로 추가할 수 있는 구성 요소 모음이다. | 3D 장면 · 카메라 조작 · React Three Fiber · R3F · OrbitControls · Three.js · JavaScript | 2026-12-27 |
+| [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | [디자인·그래픽·3D](stars/categories/design.md) | glTF나 GLB 형식의 3D 모델에서 중복 데이터를 없애고 표면 이미지를 압축해 파일 크기를 줄인다. | 3D 모델 최적화 · glTF · GLB · 텍스처 압축 · 용량 줄이기 · CLI · TypeScript | 2026-12-27 |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | [Skills·MCP·플러그인](stars/categories/skills.md) | AI 에이전트에 말로 요청해 Blender에서 물체를 만들고 위치와 재질을 바꿀 수 있도록 연결하는 비공식 MCP 도구다. | Blender · 블렌더 · 3D 모델링 · 장면 편집 · MCP 서버 · blender-mcp · Python | 2026-12-27 |
+| [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) | [디자인·그래픽·3D](stars/categories/design.md) | Three.js로 그린 장면에 밝은 부분의 빛을 주변으로 퍼뜨리는 효과 등 여러 화면 효과를 겹쳐 적용한다. | Three.js · 화면 후처리 · 빛 번짐 · Bloom · EffectComposer · JavaScript | 2026-12-27 |
+| [theatre-js/theatre](https://github.com/theatre-js/theatre) | [디자인·그래픽·3D](stars/categories/design.md) | 웹에서 3D 물체나 카메라, HTML과 SVG 요소의 속성이 시간에 따라 어떻게 바뀔지 편집해 애니메이션을 만든다. | 모션 디자인 · 웹 애니메이션 · 카메라 이동 · 키프레임 · 타임라인 · Theatre.js · Three.js · TypeScript | 2026-12-27 |
 
 날짜는 한국 시간 기준입니다. `보관됨`은 GitHub에서 보관 처리된 저장소입니다.
 

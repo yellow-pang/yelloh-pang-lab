@@ -2,6 +2,233 @@
   "owner": "yellow-pang",
   "stars": [
     {
+      "id": 259117468,
+      "name": "pmndrs/drei",
+      "starred_at": "2026-12-26T15:00:42Z",
+      "language": "JavaScript",
+      "archived": false,
+      "description": "🥉 useful helpers for react-three-fiber",
+      "category": "design",
+      "summary": "React Three Fiber로 3D 장면을 만들 때 카메라와 회전·확대 조작 등을 바로 추가할 수 있는 구성 요소 모음이다.",
+      "tags": [
+        "3D 장면",
+        "카메라 조작",
+        "React Three Fiber",
+        "R3F",
+        "OrbitControls",
+        "Three.js"
+      ],
+      "note": ""
+    },
+    {
+      "id": 149730090,
+      "name": "donmccurdy/glTF-Transform",
+      "starred_at": "2026-12-26T15:00:40Z",
+      "language": "TypeScript",
+      "archived": false,
+      "description": "glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js.",
+      "category": "design",
+      "summary": "glTF나 GLB 형식의 3D 모델에서 중복 데이터를 없애고 표면 이미지를 압축해 파일 크기를 줄인다.",
+      "tags": [
+        "3D 모델 최적화",
+        "glTF",
+        "GLB",
+        "텍스처 압축",
+        "용량 줄이기",
+        "CLI"
+      ],
+      "note": ""
+    },
+    {
+      "id": 944414751,
+      "name": "ahujasid/mcp-for-blender",
+      "starred_at": "2026-12-26T15:00:38Z",
+      "language": "Python",
+      "archived": false,
+      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "category": "skills",
+      "summary": "AI 에이전트에 말로 요청해 Blender에서 물체를 만들고 위치와 재질을 바꿀 수 있도록 연결하는 비공식 MCP 도구다.",
+      "tags": [
+        "Blender",
+        "블렌더",
+        "3D 모델링",
+        "장면 편집",
+        "MCP 서버",
+        "blender-mcp"
+      ],
+      "note": ""
+    },
+    {
+      "id": 47623348,
+      "name": "pmndrs/postprocessing",
+      "starred_at": "2026-12-26T15:00:36Z",
+      "language": "JavaScript",
+      "archived": false,
+      "description": "A post processing library for three.js.",
+      "category": "design",
+      "summary": "Three.js로 그린 장면에 밝은 부분의 빛을 주변으로 퍼뜨리는 효과 등 여러 화면 효과를 겹쳐 적용한다.",
+      "tags": [
+        "Three.js",
+        "화면 후처리",
+        "빛 번짐",
+        "Bloom",
+        "EffectComposer"
+      ],
+      "note": ""
+    },
+    {
+      "id": 15393566,
+      "name": "theatre-js/theatre",
+      "starred_at": "2026-12-26T15:00:34Z",
+      "language": "TypeScript",
+      "archived": false,
+      "description": "Motion design editor for the web",
+      "category": "design",
+      "summary": "웹에서 3D 물체나 카메라, HTML과 SVG 요소의 속성이 시간에 따라 어떻게 바뀔지 편집해 애니메이션을 만든다.",
+      "tags": [
+        "모션 디자인",
+        "웹 애니메이션",
+        "카메라 이동",
+        "키프레임",
+        "타임라인",
+        "Theatre.js",
+        "Three.js"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1274708755,
+      "name": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "starred_at": "2026-12-26T15:00:32Z",
+      "language": "JavaScript",
+      "archived": false,
+      "description": "A three.js agent skills for producing awesome graphics for scenes and games",
+      "category": "skills",
+      "summary": "코딩 에이전트가 Three.js로 게임이나 3D 장면을 만들 때 조명, 재질, 카메라 구도와 시각 효과를 설계하고 점검하도록 돕는 스킬 모음이다.",
+      "tags": [
+        "Three.js",
+        "3D 그래픽",
+        "조명",
+        "재질",
+        "셰이더",
+        "카메라 구도",
+        "에이전트 스킬"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1216173720,
+      "name": "tw93/Kami",
+      "starred_at": "2026-12-26T14:54:10Z",
+      "language": "HTML",
+      "archived": false,
+      "description": "👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.",
+      "category": "skills",
+      "summary": "AI 에이전트가 원고를 한 장짜리 소개서나 발표 자료로 꾸미고 PDF, PNG 또는 편집 가능한 PowerPoint 파일로 내보내도록 돕는 스킬이다.",
+      "tags": [
+        "문서 디자인",
+        "한 장 소개서",
+        "발표 자료",
+        "PDF",
+        "PPTX",
+        "문서 템플릿"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1223170290,
+      "name": "nexu-io/open-design",
+      "starred_at": "2026-12-26T14:53:47Z",
+      "language": "TypeScript",
+      "archived": false,
+      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+      "category": "design",
+      "summary": "AI 에이전트와 함께 웹사이트 시안이나 발표 자료를 만들고 미리보기를 보며 수정하는 디자인 작업 공간이다.",
+      "tags": [
+        "웹 디자인",
+        "프로토타입",
+        "실시간 미리보기",
+        "발표 자료",
+        "모션 그래픽",
+        "OpenDesign"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1215145625,
+      "name": "alchaincyf/huashu-design",
+      "starred_at": "2026-12-26T14:53:32Z",
+      "language": "HTML",
+      "archived": false,
+      "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+      "category": "skills",
+      "summary": "에이전트가 서로 다른 디자인 시안 세 가지를 보여 주고 선택한 방향으로 클릭할 수 있는 화면이나 발표 자료를 만드는 스킬이다.",
+      "tags": [
+        "디자인 시안",
+        "앱 프로토타입",
+        "인포그래픽",
+        "발표 자료",
+        "모션 디자인",
+        "PPTX"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1183325896,
+      "name": "emilkowalski/skills",
+      "starred_at": "2026-12-26T14:53:17Z",
+      "language": "Markdown",
+      "archived": false,
+      "description": "Skills for Designers and Engineers.",
+      "category": "skills",
+      "summary": "코딩 에이전트가 화면 전환과 버튼 동작에 맞는 애니메이션을 만들고 불필요한 움직임을 찾아 줄이도록 돕는 스킬 모음이다.",
+      "tags": [
+        "UI 애니메이션",
+        "화면 전환",
+        "동작 검토",
+        "이징",
+        "제스처"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1438623288,
+      "name": "heydamir/unslop",
+      "starred_at": "2026-12-26T14:53:00Z",
+      "language": "JavaScript",
+      "archived": false,
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "category": "skills",
+      "summary": "코딩 에이전트가 기존 화면에서 반복되는 장식과 들쭉날쭉한 여백을 찾아 제품에 맞게 색상, 글꼴, 문구를 고치는 스킬이다.",
+      "tags": [
+        "UI 개선",
+        "디자인 검토",
+        "화면 리디자인",
+        "여백 조정",
+        "타이포그래피"
+      ],
+      "note": ""
+    },
+    {
+      "id": 1162099055,
+      "name": "Leonxlnx/taste-skill",
+      "starred_at": "2026-12-26T14:52:34Z",
+      "language": "JavaScript",
+      "archived": false,
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "category": "skills",
+      "summary": "코딩 에이전트가 참고 이미지와 사이트의 목적에 맞춰 화면 구성과 문구를 정하고 여러 화면 크기에서 결과를 확인하도록 돕는 스킬 모음이다.",
+      "tags": [
+        "웹 디자인",
+        "랜딩 페이지",
+        "참고 이미지",
+        "반응형 웹",
+        "브라우저 검사",
+        "화면 문구"
+      ],
+      "note": ""
+    },
+    {
       "id": 61137153,
       "name": "evanw/esbuild",
       "starred_at": "2026-12-23T23:45:41Z",
@@ -498,7 +725,7 @@
       "starred_at": "2026-12-20T23:38:36Z",
       "language": "Python",
       "archived": false,
-      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "category": "skills",
       "summary": "여러 코딩 에이전트에서 쓸 수 있는 작업별 스킬을 주제별로 찾고 필요한 항목을 골라 설치할 수 있는 모음이다.",
       "tags": [
@@ -2045,9 +2272,9 @@
       "id": 1356077516,
       "name": "kajisho5/ffmpeg-skill",
       "starred_at": "2026-11-16T23:26:36Z",
-      "language": "Python",
+      "language": "Rust",
       "archived": false,
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
       "category": "skills",
       "summary": "코딩 에이전트가 로컬에서 FFmpeg로 영상을 자르고 자막을 넣은 뒤 결과를 점검하는 스킬과 MCP 도구 모음이다.",
       "tags": [
@@ -5260,7 +5487,7 @@
       "id": 976921297,
       "name": "asgeirtj/system_prompts_leaks",
       "starred_at": "2026-09-13T23:31:52Z",
-      "language": "Python",
+      "language": "JavaScript",
       "archived": false,
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "category": "learning",
@@ -5603,7 +5830,7 @@
       "starred_at": "2026-09-08T23:24:27Z",
       "language": "Python",
       "archived": false,
-      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "description": "Stealth browser infrastructure for AI agents.",
       "category": "automation",
       "summary": "웹 작업을 맡기면 언어 모델이 현재 페이지의 상태를 읽고 다음에 클릭하거나 입력할 대상을 선택해 조작한다.",
       "tags": [

@@ -4,10 +4,22 @@
 
 [용도별로 찾기](../README.md#용도별로-찾기) · [최근 Star](recent.md)
 
-472개 · 최근 Star 순 · 날짜는 한국 시간 기준
+484개 · 최근 Star 순 · 날짜는 한국 시간 기준
 
 | 저장소 | 분류 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- | --- |
+| [pmndrs/drei](https://github.com/pmndrs/drei) | [디자인·그래픽·3D](categories/design.md) | React Three Fiber로 3D 장면을 만들 때 카메라와 회전·확대 조작 등을 바로 추가할 수 있는 구성 요소 모음이다. | 3D 장면 · 카메라 조작 · React Three Fiber · R3F · OrbitControls · Three.js · JavaScript | 2026-12-27 |
+| [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | [디자인·그래픽·3D](categories/design.md) | glTF나 GLB 형식의 3D 모델에서 중복 데이터를 없애고 표면 이미지를 압축해 파일 크기를 줄인다. | 3D 모델 최적화 · glTF · GLB · 텍스처 압축 · 용량 줄이기 · CLI · TypeScript | 2026-12-27 |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | [Skills·MCP·플러그인](categories/skills.md) | AI 에이전트에 말로 요청해 Blender에서 물체를 만들고 위치와 재질을 바꿀 수 있도록 연결하는 비공식 MCP 도구다. | Blender · 블렌더 · 3D 모델링 · 장면 편집 · MCP 서버 · blender-mcp · Python | 2026-12-27 |
+| [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) | [디자인·그래픽·3D](categories/design.md) | Three.js로 그린 장면에 밝은 부분의 빛을 주변으로 퍼뜨리는 효과 등 여러 화면 효과를 겹쳐 적용한다. | Three.js · 화면 후처리 · 빛 번짐 · Bloom · EffectComposer · JavaScript | 2026-12-27 |
+| [theatre-js/theatre](https://github.com/theatre-js/theatre) | [디자인·그래픽·3D](categories/design.md) | 웹에서 3D 물체나 카메라, HTML과 SVG 요소의 속성이 시간에 따라 어떻게 바뀔지 편집해 애니메이션을 만든다. | 모션 디자인 · 웹 애니메이션 · 카메라 이동 · 키프레임 · 타임라인 · Theatre.js · Three.js · TypeScript | 2026-12-27 |
+| [scottstts/Threejs-Awesome-Graphics-Agent-Skills](https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트가 Three.js로 게임이나 3D 장면을 만들 때 조명, 재질, 카메라 구도와 시각 효과를 설계하고 점검하도록 돕는 스킬 모음이다. | Three.js · 3D 그래픽 · 조명 · 재질 · 셰이더 · 카메라 구도 · 에이전트 스킬 · JavaScript | 2026-12-27 |
+| [tw93/Kami](https://github.com/tw93/Kami) | [Skills·MCP·플러그인](categories/skills.md) | AI 에이전트가 원고를 한 장짜리 소개서나 발표 자료로 꾸미고 PDF, PNG 또는 편집 가능한 PowerPoint 파일로 내보내도록 돕는 스킬이다. | 문서 디자인 · 한 장 소개서 · 발표 자료 · PDF · PPTX · 문서 템플릿 · HTML | 2026-12-26 |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | [디자인·그래픽·3D](categories/design.md) | AI 에이전트와 함께 웹사이트 시안이나 발표 자료를 만들고 미리보기를 보며 수정하는 디자인 작업 공간이다. | 웹 디자인 · 프로토타입 · 실시간 미리보기 · 발표 자료 · 모션 그래픽 · OpenDesign · TypeScript | 2026-12-26 |
+| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | [Skills·MCP·플러그인](categories/skills.md) | 에이전트가 서로 다른 디자인 시안 세 가지를 보여 주고 선택한 방향으로 클릭할 수 있는 화면이나 발표 자료를 만드는 스킬이다. | 디자인 시안 · 앱 프로토타입 · 인포그래픽 · 발표 자료 · 모션 디자인 · PPTX · HTML | 2026-12-26 |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트가 화면 전환과 버튼 동작에 맞는 애니메이션을 만들고 불필요한 움직임을 찾아 줄이도록 돕는 스킬 모음이다. | UI 애니메이션 · 화면 전환 · 동작 검토 · 이징 · 제스처 · Markdown | 2026-12-26 |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트가 기존 화면에서 반복되는 장식과 들쭉날쭉한 여백을 찾아 제품에 맞게 색상, 글꼴, 문구를 고치는 스킬이다. | UI 개선 · 디자인 검토 · 화면 리디자인 · 여백 조정 · 타이포그래피 · JavaScript | 2026-12-26 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트가 참고 이미지와 사이트의 목적에 맞춰 화면 구성과 문구를 정하고 여러 화면 크기에서 결과를 확인하도록 돕는 스킬 모음이다. | 웹 디자인 · 랜딩 페이지 · 참고 이미지 · 반응형 웹 · 브라우저 검사 · 화면 문구 · JavaScript | 2026-12-26 |
 | [evanw/esbuild](https://github.com/evanw/esbuild) | [개발 도구·테스트](categories/devtools.md) | 웹 앱의 JavaScript와 TypeScript, CSS 파일을 묶고 크기를 줄여 배포용 파일을 만든다. | 웹 빌드 · 번들러 · JavaScript · TypeScript · CSS · 코드 압축 · Go | 2026-12-24 |
 | [apache/kafka](https://github.com/apache/kafka) | [백엔드·API](categories/backend.md) | 여러 프로그램에서 발생한 이벤트를 주제별로 저장하고 다른 프로그램이 필요한 지점부터 다시 읽을 수 있게 한다. | 이벤트 스트리밍 · 메시지 브로커 · 토픽 · 프로듀서 · 컨슈머 · Java | 2026-12-24 |
 | [golang/go](https://github.com/golang/go) | [개발 도구·테스트](categories/devtools.md) | Go로 프로그램을 작성하고 패키지를 관리하며 코드를 컴파일하고 테스트하는 데 필요한 도구를 제공한다. | 프로그래밍 언어 · 컴파일러 · 표준 라이브러리 · 패키지 관리 · 테스트 · Go | 2026-12-24 |
@@ -122,7 +134,7 @@
 | [solidjs/solid](https://github.com/solidjs/solid) | [프론트엔드·UI](categories/frontend.md) | 웹 앱의 데이터가 바뀌면 가상 DOM을 거치지 않고 해당 값에 연결된 화면 요소만 직접 갱신한다. | 반응형 UI · JavaScript · DOM 갱신 · 세밀한 반응성 · TypeScript | 2026-11-19 |
 | [getzep/graphiti](https://github.com/getzep/graphiti) | [지식 검색·RAG·에이전트 기억](categories/memory.md) | 에이전트가 과거와 현재의 정보를 구분할 수 있도록 사실 간의 관계와 유효 시점을 지식 그래프에 기록한다. | 에이전트 기억 · 시간 지식 그래프 · 관계 추적 · 이력 검색 · Python | 2026-11-18 |
 | [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | [생산성·협업·문서](categories/productivity.md) | 연구 아이디어와 실험 기록을 바탕으로 여러 에이전트가 관련 문헌과 그림을 포함한 LaTeX 논문 초안을 작성한다. | 논문 작성 · LaTeX · 다중 에이전트 · 문헌 정리 · 실험 기록 · Python | 2026-11-17 |
-| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트가 로컬에서 FFmpeg로 영상을 자르고 자막을 넣은 뒤 결과를 점검하는 스킬과 MCP 도구 모음이다. | 영상 편집 · FFmpeg · MCP 서버 · 에이전트 스킬 · 자막 삽입 · 화면 비율 조정 · Python | 2026-11-17 |
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트가 로컬에서 FFmpeg로 영상을 자르고 자막을 넣은 뒤 결과를 점검하는 스킬과 MCP 도구 모음이다. | 영상 편집 · FFmpeg · MCP 서버 · 에이전트 스킬 · 자막 삽입 · 화면 비율 조정 · Rust | 2026-11-17 |
 | [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) | [인프라·배포](categories/devops.md) | 웹 화면에서 Docker 컨테이너를 만들고 각 컨테이너의 실행 기록과 자원 사용 통계를 확인한다. | 컨테이너 관리 · Docker · 웹 대시보드 · 컨테이너 로그 · 자원 사용량 · Go | 2026-11-17 |
 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | [프론트엔드·UI](categories/frontend.md) | 웹 앱을 빌드할 때 개발자가 작성한 화면 컴포넌트를 DOM을 직접 갱신하는 JavaScript 코드로 변환한다. | 웹 앱 개발 · 컴포넌트 · 컴파일러 · JavaScript · DOM 갱신 | 2026-11-17 |
 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | [AI 코딩·코드 리뷰](categories/coding.md) | 에이전트가 제안한 계획과 문서, 코드 변경 사항에 주석을 달고 팀의 검토 의견을 에이전트에 전달한다. | 코드 리뷰 · 계획 검토 · 문서 주석 · 에이전트 피드백 · 팀 협업 · TypeScript | 2026-11-16 |
@@ -302,7 +314,7 @@
 | [Swordfish90/cool-retro-term](https://github.com/Swordfish90/cool-retro-term) | [개발 도구·테스트](categories/devtools.md) | 터미널에서 명령을 실행할 때 옛 브라운관의 색감과 빛 번짐, 굽은 화면을 재현한다. | 터미널 꾸미기 · CRT · Qt · 터미널 에뮬레이터 · 레트로 화면 · QML | 2026-09-14 |
 | [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트에 작업 지침을 추가할 때 목록에서 스킬을 골라 설치하고 MCP로 참고 자료를 조회한다. | 스킬 검색 · CLI · MCP 서버 · 코딩 에이전트 · 스킬 설치 · TypeScript | 2026-09-14 |
 | [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) | [이미지·영상·음성 생성](categories/generation.md) | 가사와 음악 스타일을 입력하면 보컬과 반주가 어우러진 노래를 생성한다. | 음악 생성 · 가사 입력 · 보컬 합성 · 반주 생성 · Python | 2026-09-14 |
-| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | [학습·참고 자료](categories/learning.md) | 챗봇의 응답 지침을 비교할 때 제품과 모드별로 찾아볼 수 있도록 수집한 비공식 시스템 프롬프트 자료집이다. | 프롬프트 비교 · 시스템 프롬프트 · ChatGPT · Claude · Gemini · Python | 2026-09-14 |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | [학습·참고 자료](categories/learning.md) | 챗봇의 응답 지침을 비교할 때 제품과 모드별로 찾아볼 수 있도록 수집한 비공식 시스템 프롬프트 자료집이다. | 프롬프트 비교 · 시스템 프롬프트 · ChatGPT · Claude · Gemini · JavaScript | 2026-09-14 |
 | [tonhowtf/omniget](https://github.com/tonhowtf/omniget) | [미디어 편집·유틸리티](categories/media.md) | 구매한 온라인 강의나 동영상을 컴퓨터에 저장할 때 링크를 입력해 화질을 고르거나 에이전트에 다운로드를 요청한다. | 강의 저장 · yt-dlp · FFmpeg · MCP 서버 · 동영상 다운로드 · Rust | 2026-09-14 |
 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | [보안·개인정보](categories/security.md) | 허가된 환경에서 보안 점검을 진행할 때 여러 에이전트에 작업을 배분하고 수행 기록과 결과를 보고서로 정리한다. | 보안 점검 · 침투 테스트 · 다중 에이전트 · 감사 기록 · 결과 보고서 · Go | 2026-09-14 |
 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | [AI 코딩·코드 리뷰](categories/coding.md) | Git 변경 사항을 검토할 때 언어별 규칙과 AI 분석을 결합해 문제가 있는 코드 줄과 심각도를 표시한다. | 코드 리뷰 · Git diff · 정적 분석 · LLM · 줄별 검토 의견 · Go | 2026-09-14 |

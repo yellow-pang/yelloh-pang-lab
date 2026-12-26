@@ -11,6 +11,8 @@
 | 웹, AI, 영상처럼 분야가 정해져 있다 | [주제별 폴더](mac-labs/README.md#topics) |
 | 프로젝트 이름을 기억한다 | [이름으로 실험 찾기](mac-labs/projects.md) |
 | 어떤 프로젝트끼리 엮을지 비교하고 싶다 | [Star 조합 가이드](star-experiments.md) |
+| 화면 시안을 만들거나 움직임과 여백을 고치고 싶다 | [디자인 작업별 도구 6개 비교](design-tools.md) |
+| 별자리 지도를 3D로 만들 때 필요한 도구를 찾고 싶다 | [카메라, 빛 번짐, 모델 편집 도구 6개 비교](threejs-tools.md) |
 | 몇 편을 이어서 써 보고 싶다 | [관심사별 실행 순서](mac-labs/README.md#routes) |
 | 새 계획서나 바뀐 문서를 확인하고 싶다 | [Git에서 추가·수정 이력 찾기](mac-labs/README.md#history) |
 
