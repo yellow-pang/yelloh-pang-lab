@@ -4,10 +4,29 @@
 
 [용도별로 찾기](../README.md#용도별로-찾기) · [최근 Star](recent.md)
 
-484개 · 최근 Star 순 · 날짜는 한국 시간 기준
+503개 · 최근 Star 순 · 날짜는 한국 시간 기준
 
 | 저장소 | 분류 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- | --- |
+| [oven-sh/bun](https://github.com/oven-sh/bun) | [개발 도구·테스트](categories/devtools.md) | JavaScript와 TypeScript 코드를 실행하고 패키지 설치, 번들 생성, 테스트를 한 도구로 처리한다. | JavaScript · TypeScript · 런타임 · 패키지 관리 · 번들러 · 테스트 실행 · Rust | 2026-12-30 |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | [미디어 편집·유틸리티](categories/media.md) | Solid와 Three.js로 작성한 장면을 내 컴퓨터에서 렌더링해 동영상이나 특정 시점의 이미지로 저장한다. | 영상 제작 · 모션 그래픽 · 3D 렌더링 · Solid · Three.js · MP4 · TypeScript | 2026-12-30 |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [보안·개인정보](categories/security.md) | 여러 AI 에이전트가 수행한 보안 점검 결과를 대상 시스템과 관련 HTTP 통신 기록에 연결해 검토할 수 있다. | 보안 점검 · 모의 침투 테스트 · HTTP 기록 · 자체 호스팅 · 멀티 에이전트 · Go | 2026-12-28 |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | [AI 코딩·코드 리뷰](categories/coding.md) | 휴대폰에서 DeepSeek Harness를 직접 실행하거나 컴퓨터에 연결해 코딩 에이전트의 작업을 원격으로 제어한다. | 모바일 코딩 · 원격 제어 · DeepSeek Harness · Claude Code · Codex · Dart | 2026-12-28 |
+| [wondelai/skills](https://github.com/wondelai/skills) | [Skills·MCP·플러그인](categories/skills.md) | 제품 기획과 디자인, 개발 관련 책에 나온 방법을 고객 인터뷰 질문 작성이나 시제품 검토에 활용하도록 돕는 에이전트 스킬 모음이다. | 제품 기획 · 고객 인터뷰 · UX · 디자인 스프린트 · 에이전트 스킬 · Shell | 2026-12-28 |
+| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | [이미지·영상·음성 생성](categories/generation.md) | 글로 묘사한 장면을 영상으로 만들거나 사진에 움직임을 더해 동영상을 생성하는 모델 모음이다. | 영상 생성 · 텍스트로 영상 만들기 · 이미지 애니메이션 · T2V · I2V · Python | 2026-12-28 |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [운영체제·하드웨어·시스템](categories/system.md) | Windows에서 CPU와 메모리 사용량을 살펴보고 과거 특정 시점에 어떤 프로세스가 자원을 많이 썼는지 확인한다. | Windows · 작업 관리자 · 프로세스 · CPU 사용량 · 메모리 사용량 · 성능 기록 · Rust | 2026-12-28 |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | [생산성·협업·문서](categories/productivity.md) | RSS와 Hacker News, GitHub 등에서 관심 있는 소식을 모아 AI가 주요 내용과 토론을 매일 요약해 준다. | 뉴스 요약 · 일일 브리핑 · RSS · Hacker News · GitHub Trending · Python | 2026-12-28 |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | [Skills·MCP·플러그인](categories/skills.md) | 원하는 그림체와 동작을 설명해 2D 게임 캐릭터와 지도, 브라우저에서 실행할 게임을 만드는 에이전트 스킬 모음이다. | 2D 게임 · 스프라이트 · 캐릭터 애니메이션 · 게임 지도 · 브라우저 게임 · 에이전트 스킬 · Python | 2026-12-28 |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | [브라우저·작업 자동화](categories/automation.md) | Chromium 기반 브라우저에서 창마다 별도 프로필을 사용해 여러 계정의 로그인 상태와 AI 에이전트의 작업 환경을 분리한다. | Chromium · 브라우저 프로필 · 세션 격리 · 다중 계정 · 브라우저 자동화 · Python | 2026-12-28 |
+| [agegr/pi-web](https://github.com/agegr/pi-web) | [AI 코딩·코드 리뷰](categories/coding.md) | 웹 브라우저에서 pi 코딩 에이전트의 프로젝트별 대화를 찾아 이어 가고 모델 설정과 프로젝트 파일을 확인한다. | pi · 코딩 에이전트 · 웹 UI · 세션 관리 · 대화 이어가기 · TypeScript | 2026-12-28 |
+| [google/or-tools](https://github.com/google/or-tools) | [데이터 분석·머신러닝](categories/data.md) | 방문할 장소와 차량 수 같은 제약 조건을 입력해 이동 거리를 줄이는 배송 경로를 찾는 등 조합 최적화 문제를 푼다. | 조합 최적화 · 차량 경로 · 배송 경로 · 제약 조건 · 선형 계획법 · VRP · C++ | 2026-12-28 |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | [Skills·MCP·플러그인](categories/skills.md) | Gemini 시연에 쓰인 웹사이트와 앱 화면을 다시 만들어 볼 수 있도록 스킬과 프롬프트, 스크립트를 모아 두었다. | Gemini · 프론트엔드 디자인 · 웹 제작 · 시연 예제 · 프롬프트 · 에이전트 스킬 · JavaScript | 2026-12-28 |
+| [openai/whisper](https://github.com/openai/whisper) | [AI 모델·로컬 추론](categories/inference.md) | 녹음 파일에서 말하는 언어를 감지해 원문을 받아쓰거나 외국어 음성을 영어로 번역하는 음성 인식 모델이다. | 음성 인식 · 받아쓰기 · 음성 번역 · 언어 감지 · STT · ASR · Python | 2026-12-28 |
+| [NVIDIA/warp](https://github.com/NVIDIA/warp) | [데이터 분석·머신러닝](categories/data.md) | 입자의 움직임 같은 물리 시뮬레이션을 Python 함수로 작성하고 CPU나 GPU에서 병렬로 계산한다. | 물리 시뮬레이션 · 입자 · GPU 가속 · 병렬 계산 · 로봇 공학 · Python | 2026-12-28 |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | [Skills·MCP·플러그인](categories/skills.md) | LinkedIn 게시물과 댓글, 답글을 작성자의 말투에 맞춰 쓰고 게시 전에 검토하는 에이전트 스킬 모음이다. | LinkedIn · 게시물 작성 · 댓글 · 문체 교정 · Claude Code · Codex · Python | 2026-12-28 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | [생산성·협업·문서](categories/productivity.md) | PDF와 오피스 문서, 스캔 이미지에서 본문과 표, 수식, 그림을 추출해 Markdown이나 JSON으로 변환한다. | PDF 파싱 · 문서 변환 · OCR · 표 추출 · 수식 인식 · Markdown · JSON · Python | 2026-12-28 |
+| [HeyPuter/everything](https://github.com/HeyPuter/everything) | [생산성·협업·문서](categories/productivity.md) | 문서 작성과 스프레드시트 편집 등에 쓰는 상용 프로그램의 오픈소스 대체 앱을 한 저장소에서 찾아 실행할 수 있다. | 문서 편집기 · 스프레드시트 · 오피스 · 대체 프로그램 · 웹 앱 · JavaScript | 2026-12-28 |
+| [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | [브라우저·작업 자동화](categories/automation.md) | AI 에이전트나 코드로 실제 iPhone과 Android 기기의 앱 화면을 읽고 버튼을 누르는 등 모바일 작업을 자동화한다. | 모바일 자동화 · 실기기 · iPhone · Android · 앱 제어 · SDK · TypeScript | 2026-12-28 |
 | [pmndrs/drei](https://github.com/pmndrs/drei) | [디자인·그래픽·3D](categories/design.md) | React Three Fiber로 3D 장면을 만들 때 카메라와 회전·확대 조작 등을 바로 추가할 수 있는 구성 요소 모음이다. | 3D 장면 · 카메라 조작 · React Three Fiber · R3F · OrbitControls · Three.js · JavaScript | 2026-12-27 |
 | [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | [디자인·그래픽·3D](categories/design.md) | glTF나 GLB 형식의 3D 모델에서 중복 데이터를 없애고 표면 이미지를 압축해 파일 크기를 줄인다. | 3D 모델 최적화 · glTF · GLB · 텍스처 압축 · 용량 줄이기 · CLI · TypeScript | 2026-12-27 |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | [Skills·MCP·플러그인](categories/skills.md) | AI 에이전트에 말로 요청해 Blender에서 물체를 만들고 위치와 재질을 바꿀 수 있도록 연결하는 비공식 MCP 도구다. | Blender · 블렌더 · 3D 모델링 · 장면 편집 · MCP 서버 · blender-mcp · Python | 2026-12-27 |
@@ -179,7 +198,7 @@
 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | [브라우저·작업 자동화](categories/automation.md) | 웹에서 데이터를 수집할 때 HTTP 요청이나 브라우저로 페이지를 불러와 필요한 내용을 추출하는 Python 프레임워크이다. | 웹 데이터 수집 · Python · 웹 스크래핑 · 크롤링 · 브라우저 렌더링 | 2026-11-03 |
 | [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) | [개발 도구·테스트](categories/devtools.md) | 여러 코딩 에이전트가 동시에 작업할 수 있도록 Git 브랜치별로 작업 폴더를 만들고 전환하는 명령줄 도구이다. | 병렬 개발 · Git worktree · 브랜치 관리 · 코딩 에이전트 · CLI · Rust | 2026-11-03 |
 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | [브라우저·작업 자동화](categories/automation.md) | 운영체제의 접근성 정보에서 데스크톱 앱의 화면 요소를 찾아 에이전트가 클릭과 입력을 수행하도록 지원한다. | 데스크톱 자동화 · 접근성 트리 · 화면 요소 탐색 · 클릭 자동화 · CLI · Rust | 2026-11-03 |
-| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | [AI 코딩·코드 리뷰](categories/coding.md) | Claude Code에서 여러 에이전트에 개발 작업을 나눠 맡기고 계획 수립부터 구현과 검증까지 진행 순서를 조율한다. | AI 코딩 · Claude Code · 다중 에이전트 · 작업 분담 · 워크플로 관리 · TypeScript | 2026-11-03 |
+| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | [AI 코딩·코드 리뷰](categories/coding.md) | Claude Code에서 여러 에이전트에 개발 작업을 나눠 맡기고 계획 수립부터 구현과 검증까지 진행 순서를 조율한다. | AI 코딩 · Claude Code · 다중 에이전트 · 작업 분담 · 워크플로 관리 · JavaScript | 2026-11-03 |
 | [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | [AI 모델·로컬 추론](categories/inference.md) | 여러 연산 모듈 중 일부만 골라 쓰는 언어 모델을 개인 컴퓨터에서 실행할 때 CPU와 GPU가 계산을 분담한다. | 로컬 추론 · MoE · 전문가 혼합 모델 · CPU·GPU 공동 실행 · GPU 가속 · Python | 2026-11-02 |
 | [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | [학습·참고 자료](categories/learning.md) | 언어 모델로 자료를 검색하고 답변하는 앱이나 AI 에이전트를 직접 만드는 과정을 예제로 설명한다. | AI 개발 실습 · LLM · RAG · 에이전트 튜토리얼 · Jupyter Notebook | 2026-11-02 |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [AI 코딩·코드 리뷰](categories/coding.md) | 컴퓨터에서 시작한 코딩 에이전트의 작업을 웹이나 휴대전화로 확인하고 다음 단계를 승인하는 도구이다. | 원격 코딩 · Claude Code · Codex · 모바일 세션 관리 · TypeScript | 2026-11-02 |
@@ -198,7 +217,7 @@
 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | [생산성·협업·문서](categories/productivity.md) | 여러 소셜 미디어 계정에 올릴 글을 작성하고 채널별로 발행을 예약한 뒤 반응을 분석하는 도구이다. | 게시물 예약 · SNS · 채널 관리 · 소셜 미디어 분석 · TypeScript | 2026-10-27 |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 도우미가 웹 페이지의 목적에 맞는 테마를 고르고 실제 브라우저에서 디자인을 점검하도록 안내하는 스킬이다. | 웹 디자인 · Claude Code · 테마 선택 · 브라우저 검사 · CSS | 2026-10-26 |
 | [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck) | [운영체제·하드웨어·시스템](categories/system.md) | 오리 모양의 이족보행 로봇을 움직일 때 강화학습으로 익힌 동작에 맞춰 관절 모터를 제어하는 소프트웨어이다. | 로봇 제어 · Rust · 이족보행 · 강화학습 · 서보 모터 | 2026-10-26 |
-| [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | [AI 코딩·코드 리뷰](categories/coding.md) | 코딩 에이전트와 개발할 때 작업 공간을 분리하고 프로젝트 명세와 코드 변경 사항을 함께 검토하는 개발 환경이다. | AI 코딩 · IDE · pi · 명세 기반 개발 · 변경 검토 · TypeScript | 2026-10-26 |
+| [thinkrail/thinkrail](https://github.com/thinkrail/thinkrail) | [AI 코딩·코드 리뷰](categories/coding.md) | 코딩 에이전트와 개발할 때 작업 공간을 분리하고 프로젝트 명세와 코드 변경 사항을 함께 검토하는 개발 환경이다. | AI 코딩 · IDE · pi · 명세 기반 개발 · 변경 검토 · TypeScript | 2026-10-26 |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | [Skills·MCP·플러그인](categories/skills.md) | Claude Code로 웹사이트의 검색 노출 문제를 진단하고 근거와 개선 우선순위를 담은 보고서를 만드는 스킬 모음이다. | 검색 최적화 · SEO · Claude Code · 구조화 데이터 · 사이트 진단 · Python | 2026-10-26 |
 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | [인프라·배포](categories/devops.md) | 직접 운영하는 서버에 정적 사이트나 웹 앱을 배포하고 데이터베이스까지 함께 관리하는 플랫폼이다. | 서버 배포 · PaaS · 셀프호스팅 · 정적 사이트 · 데이터베이스 운영 · PHP | 2026-10-26 |
 | [brave-people/Dev-Event](https://github.com/brave-people/Dev-Event) | [학습·참고 자료](categories/learning.md) | 참가할 개발자 행사를 찾을 때 일정과 접수 기간, 참가비를 비교하고 공식 안내를 확인하는 한국어 목록이다. | 개발자 행사 · 웨비나 · 해커톤 · 콘퍼런스 · 신청 일정 | 2026-10-23 |
@@ -345,7 +364,7 @@
 | [BraveOPotato/NoSignups](https://github.com/BraveOPotato/NoSignups) | [학습·참고 자료](categories/learning.md) | 회원 가입 없이 브라우저에서 바로 쓸 수 있는 오픈소스 도구를 용도별로 분류해 검색할 수 있는 목록이다. | 웹 도구 찾기 · 오픈소스 · 회원 가입 불필요 · 브라우저 도구 · 도구 목록 · TypeScript | 2026-09-07 |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | [Skills·MCP·플러그인](categories/skills.md) | 제품과 독자 정보를 바탕으로 홍보 문구를 작성하고 검색 노출과 방문자 전환율을 개선할 때 쓰는 스킬 모음이다. | 마케팅 · SEO · CRO · 카피라이팅 · 전환율 분석 · JavaScript | 2026-09-07 |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | [개발 도구·테스트](categories/devtools.md) | 컴파일러를 만들 때 소스 코드를 중간 표현으로 바꾸고 최적화해 대상 장치용 기계어를 생성하는 도구 모음이다. | 컴파일러 개발 · Clang · LLD · 중간 표현 · 코드 최적화 · LLVM | 2026-09-07 |
-| [openai/skills](https://github.com/openai/skills) | [Skills·MCP·플러그인](categories/skills.md) | Codex에서 반복 작업을 처리하는 지침과 스크립트의 구성 예시를 살펴볼 수 있는 구버전 스킬 목록이다. | 스킬 예제 · Codex · Agent Skills · 작업 지침 · 스크립트 구성 · Python | 2026-09-07 |
+| [openai/skills](https://github.com/openai/skills) (보관됨) | [Skills·MCP·플러그인](categories/skills.md) | Codex에서 반복 작업을 처리하는 지침과 스크립트의 구성 예시를 살펴볼 수 있는 구버전 스킬 목록이다. | 스킬 예제 · Codex · Agent Skills · 작업 지침 · 스크립트 구성 · Python | 2026-09-07 |
 | [aipoch/open-science](https://github.com/aipoch/open-science) | [데이터 분석·머신러닝](categories/data.md) | 과학 연구에서 데이터를 불러와 파이썬이나 R로 분석하고 계산 과정과 결과물을 함께 추적한다. | 과학 데이터 분석 · Python · R · 재현 가능한 연구 · 실험 기록 · TypeScript | 2026-09-07 |
 | [humanlayer/skills](https://github.com/humanlayer/skills) | [Skills·MCP·플러그인](categories/skills.md) | 코딩 에이전트와 변경할 코드를 조사하고 설계 대안을 논의한 뒤 작성한 문서에 따라 구현하는 스킬 모음이다. | 개발 계획 · Claude Code · Codex · 기술 설계 · 테스트 주도 개발 · TypeScript | 2026-09-07 |
 | [Stremio/stremio-web](https://github.com/Stremio/stremio-web) | [미디어 편집·유틸리티](categories/media.md) | 브라우저에서 영상 목록을 탐색하고 개인 보관함을 관리하며 애드온을 통해 연결한 영상을 재생한다. | 영상 스트리밍 · 웹 플레이어 · React · 미디어 보관함 · 애드온 · TypeScript | 2026-09-07 |
@@ -358,7 +377,7 @@
 | [f/prompts.chat](https://github.com/f/prompts.chat) | [생산성·협업·문서](categories/productivity.md) | AI와 대화할 때 쓸 프롬프트를 검색하고 마음에 드는 예시를 모으거나 다른 사용자와 공유하는 웹 앱이다. | 프롬프트 관리 · ChatGPT · 프롬프트 공유 · 자체 호스팅 · MCP · MDX | 2026-09-04 |
 | [tryatlas/atlas](https://github.com/tryatlas/atlas) | [AI 코딩·코드 리뷰](categories/coding.md) | 여러 코딩 에이전트의 수정 내역을 검토할 때 코드 변경과 당시 요청, 도구 호출 기록을 연결해 추적한다. | 코드 변경 추적 · 체크포인트 · 에이전트 세션 · 도구 호출 기록 · 공유 메모리 · TypeScript | 2026-09-03 |
 | [zyronon/TypeWords](https://github.com/zyronon/TypeWords) | [학습·참고 자료](categories/learning.md) | 영어 단어와 문장을 따라 쓰거나 듣고 입력하면서 철자를 익히고 틀린 단어를 따로 모아 복습한다. | 영어 학습 · 타자 연습 · 받아쓰기 · 오답 복습 · 철자 암기 · Vue | 2026-09-03 |
-| [blader/humanizer](https://github.com/blader/humanizer) | [Skills·MCP·플러그인](categories/skills.md) | 글을 다듬을 때 핵심 내용은 유지하면서 상투적인 문구와 과장된 표현을 고치도록 안내하는 에이전트 스킬이다. | 글 다듬기 · 문체 교정 · AI 글쓰기 · 상투어 제거 · Markdown · Python | 2026-09-03 |
+| [blader/humanizer](https://github.com/blader/humanizer) | [Skills·MCP·플러그인](categories/skills.md) | 글을 다듬을 때 핵심 내용은 유지하면서 상투적인 문구와 과장된 표현을 고치도록 안내하는 에이전트 스킬이다. | 글 다듬기 · 문체 교정 · AI 글쓰기 · 상투어 제거 · Markdown | 2026-09-03 |
 | [fmtlib/fmt](https://github.com/fmtlib/fmt) | [개발 도구·테스트](categories/devtools.md) | C++에서 문자와 숫자를 출력할 때 서식 문자열로 값의 순서와 표시 형식을 정하는 라이브러리이다. | 문자열 서식 · C++ · format · 숫자 출력 · 유니코드 | 2026-09-03 |
 | [google-research/timesfm](https://github.com/google-research/timesfm) | [데이터 분석·머신러닝](categories/data.md) | 일별 수요나 시간별 측정값처럼 시간 순서로 쌓인 데이터를 입력받아 다음 구간의 값을 예측하는 사전 학습 모델이다. | 시계열 예측 · 수요 예측 · 사전 학습 모델 · 시계열 분석 · Python | 2026-09-03 |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | [브라우저·작업 자동화](categories/automation.md) | 웹 앱을 점검할 때 코딩 에이전트가 실행 중인 크롬을 조작하고 개발자 도구의 진단 정보를 읽도록 연결한다. | 브라우저 자동화 · Chrome DevTools · MCP 서버 · 웹 디버깅 · 성능 진단 · TypeScript | 2026-09-03 |
@@ -430,7 +449,7 @@
 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | [지식 검색·RAG·에이전트 기억](categories/memory.md) | AI 에이전트가 필요한 지식과 기억, 스킬을 파일 경로처럼 지정해 찾아 읽을 수 있는 데이터베이스이다. | 문맥 관리 · RAG · 에이전트 기억 · 지식 검색 · 경로 탐색 · Python | 2026-08-19 |
 | [omacom/omarchy](https://github.com/omacom/omarchy) | [운영체제·하드웨어·시스템](categories/system.md) | 창 배치와 메뉴, 알림, 터미널을 미리 설정한 데스크톱 환경을 제공하는 Arch Linux 기반 배포판이다. | 리눅스 데스크톱 · Arch Linux · Hyprland · Quickshell · 창 관리 · Shell | 2026-08-19 |
 | [genlayerlabs/genlayer-project-boilerplate](https://github.com/genlayerlabs/genlayer-project-boilerplate) | [개발 도구·테스트](categories/devtools.md) | 웹 자료와 언어 모델을 활용하는 스마트 계약의 개발 과정을 예제 코드와 테스트로 보여 주는 프로젝트 템플릿이다. | 스마트 계약 · GenLayer · LLM · 통합 테스트 · 프로젝트 템플릿 · TypeScript | 2026-08-19 |
-| [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | [미디어 편집·유틸리티](categories/media.md) | 웹과 데스크톱, 모바일에서 같은 엔진으로 영상을 편집할 수 있도록 Rust 기반으로 다시 개발 중인 프로젝트이다. | 동영상 편집 · Rust · 웹 편집기 · 크로스 플랫폼 · TypeScript | 2026-08-19 |
+| [OpenCut-app/editor](https://github.com/OpenCut-app/editor) | [미디어 편집·유틸리티](categories/media.md) | 웹과 데스크톱, 모바일에서 같은 엔진으로 영상을 편집할 수 있도록 Rust 기반으로 다시 개발 중인 프로젝트이다. | 동영상 편집 · Rust · 웹 편집기 · 크로스 플랫폼 · TypeScript | 2026-08-19 |
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | [학습·참고 자료](categories/learning.md) | 앱에 필요한 공개 API를 분야별로 찾고 각 제공자의 사용 설명서를 확인할 수 있는 참고 목록이다. | 외부 서비스 탐색 · 공개 API · 개발 문서 · 분야별 목록 · Python | 2026-08-19 |
 | [cordiverse/cordis](https://github.com/cordiverse/cordis) | [백엔드·API](categories/backend.md) | 앱에 플러그인을 추가하거나 제거할 때 구성 요소 사이의 의존 관계를 확인해 기능을 켜거나 끄는 프레임워크이다. | 플러그인 개발 · TypeScript · 의존성 주입 · 동적 모듈 교체 | 2026-08-18 |
 | [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | [Skills·MCP·플러그인](categories/skills.md) | AI 에이전트가 보안 조사에 필요한 사전 조건과 점검 절차를 분야별로 찾아 참고하는 스킬 모음이다. | 보안 점검 · Agent Skills · 사고 조사 · MITRE ATT&amp;CK · NIST CSF · Python | 2026-08-18 |

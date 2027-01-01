@@ -8,7 +8,7 @@ GitHub에서 제가 Star한 프로젝트를 모아 둔 곳입니다.
 
 Star는 관심의 표시입니다. 직접 써 봤거나 추천한다는 뜻은 아닙니다.
 
-[전체 Star 484개](stars/all.md) · [최근 Star 30개](stars/recent.md) · [용도별로 찾기](#용도별로-찾기)
+[전체 Star 503개](stars/all.md) · [최근 Star 30개](stars/recent.md) · [용도별로 찾기](#용도별로-찾기)
 
 [Star 조합 살펴보기](docs/star-experiments.md) · [Mac에서 실험 시작하기](docs/mac-labs/README.md) · [프로젝트별 실험 찾기](docs/mac-labs/projects.md)
 
@@ -19,35 +19,35 @@ Star는 관심의 표시입니다. 직접 써 봤거나 추천한다는 뜻은 �
 | 용도 | 프로젝트 수 |
 | --- | ---: |
 | [AI 에이전트·개인 비서](stars/categories/agent.md) | 31 |
-| [AI 코딩·코드 리뷰](stars/categories/coding.md) | 28 |
-| [Skills·MCP·플러그인](stars/categories/skills.md) | 80 |
+| [AI 코딩·코드 리뷰](stars/categories/coding.md) | 30 |
+| [Skills·MCP·플러그인](stars/categories/skills.md) | 84 |
 | [지식 검색·RAG·에이전트 기억](stars/categories/memory.md) | 18 |
-| [AI 모델·로컬 추론](stars/categories/inference.md) | 22 |
-| [이미지·영상·음성 생성](stars/categories/generation.md) | 11 |
-| [브라우저·작업 자동화](stars/categories/automation.md) | 18 |
+| [AI 모델·로컬 추론](stars/categories/inference.md) | 23 |
+| [이미지·영상·음성 생성](stars/categories/generation.md) | 12 |
+| [브라우저·작업 자동화](stars/categories/automation.md) | 20 |
 | [프론트엔드·UI](stars/categories/frontend.md) | 14 |
 | [디자인·그래픽·3D](stars/categories/design.md) | 17 |
 | [백엔드·API](stars/categories/backend.md) | 21 |
 | [데이터베이스·검색 엔진](stars/categories/database.md) | 8 |
 | [인프라·배포](stars/categories/devops.md) | 19 |
 | [모니터링·로그](stars/categories/monitoring.md) | 5 |
-| [개발 도구·테스트](stars/categories/devtools.md) | 43 |
-| [보안·개인정보](stars/categories/security.md) | 23 |
-| [생산성·협업·문서](stars/categories/productivity.md) | 30 |
-| [미디어 편집·유틸리티](stars/categories/media.md) | 19 |
-| [데이터 분석·머신러닝](stars/categories/data.md) | 17 |
-| [운영체제·하드웨어·시스템](stars/categories/system.md) | 17 |
+| [개발 도구·테스트](stars/categories/devtools.md) | 44 |
+| [보안·개인정보](stars/categories/security.md) | 24 |
+| [생산성·협업·문서](stars/categories/productivity.md) | 33 |
+| [미디어 편집·유틸리티](stars/categories/media.md) | 20 |
+| [데이터 분석·머신러닝](stars/categories/data.md) | 19 |
+| [운영체제·하드웨어·시스템](stars/categories/system.md) | 18 |
 | [학습·참고 자료](stars/categories/learning.md) | 43 |
 
 ## 최근 Star
 
 | 저장소 | 분류 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- | --- |
-| [pmndrs/drei](https://github.com/pmndrs/drei) | [디자인·그래픽·3D](stars/categories/design.md) | React Three Fiber로 3D 장면을 만들 때 카메라와 회전·확대 조작 등을 바로 추가할 수 있는 구성 요소 모음이다. | 3D 장면 · 카메라 조작 · React Three Fiber · R3F · OrbitControls · Three.js · JavaScript | 2026-12-27 |
-| [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | [디자인·그래픽·3D](stars/categories/design.md) | glTF나 GLB 형식의 3D 모델에서 중복 데이터를 없애고 표면 이미지를 압축해 파일 크기를 줄인다. | 3D 모델 최적화 · glTF · GLB · 텍스처 압축 · 용량 줄이기 · CLI · TypeScript | 2026-12-27 |
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | [Skills·MCP·플러그인](stars/categories/skills.md) | AI 에이전트에 말로 요청해 Blender에서 물체를 만들고 위치와 재질을 바꿀 수 있도록 연결하는 비공식 MCP 도구다. | Blender · 블렌더 · 3D 모델링 · 장면 편집 · MCP 서버 · blender-mcp · Python | 2026-12-27 |
-| [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) | [디자인·그래픽·3D](stars/categories/design.md) | Three.js로 그린 장면에 밝은 부분의 빛을 주변으로 퍼뜨리는 효과 등 여러 화면 효과를 겹쳐 적용한다. | Three.js · 화면 후처리 · 빛 번짐 · Bloom · EffectComposer · JavaScript | 2026-12-27 |
-| [theatre-js/theatre](https://github.com/theatre-js/theatre) | [디자인·그래픽·3D](stars/categories/design.md) | 웹에서 3D 물체나 카메라, HTML과 SVG 요소의 속성이 시간에 따라 어떻게 바뀔지 편집해 애니메이션을 만든다. | 모션 디자인 · 웹 애니메이션 · 카메라 이동 · 키프레임 · 타임라인 · Theatre.js · Three.js · TypeScript | 2026-12-27 |
+| [oven-sh/bun](https://github.com/oven-sh/bun) | [개발 도구·테스트](stars/categories/devtools.md) | JavaScript와 TypeScript 코드를 실행하고 패키지 설치, 번들 생성, 테스트를 한 도구로 처리한다. | JavaScript · TypeScript · 런타임 · 패키지 관리 · 번들러 · 테스트 실행 · Rust | 2026-12-30 |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | [미디어 편집·유틸리티](stars/categories/media.md) | Solid와 Three.js로 작성한 장면을 내 컴퓨터에서 렌더링해 동영상이나 특정 시점의 이미지로 저장한다. | 영상 제작 · 모션 그래픽 · 3D 렌더링 · Solid · Three.js · MP4 · TypeScript | 2026-12-30 |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [보안·개인정보](stars/categories/security.md) | 여러 AI 에이전트가 수행한 보안 점검 결과를 대상 시스템과 관련 HTTP 통신 기록에 연결해 검토할 수 있다. | 보안 점검 · 모의 침투 테스트 · HTTP 기록 · 자체 호스팅 · 멀티 에이전트 · Go | 2026-12-28 |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | [AI 코딩·코드 리뷰](stars/categories/coding.md) | 휴대폰에서 DeepSeek Harness를 직접 실행하거나 컴퓨터에 연결해 코딩 에이전트의 작업을 원격으로 제어한다. | 모바일 코딩 · 원격 제어 · DeepSeek Harness · Claude Code · Codex · Dart | 2026-12-28 |
+| [wondelai/skills](https://github.com/wondelai/skills) | [Skills·MCP·플러그인](stars/categories/skills.md) | 제품 기획과 디자인, 개발 관련 책에 나온 방법을 고객 인터뷰 질문 작성이나 시제품 검토에 활용하도록 돕는 에이전트 스킬 모음이다. | 제품 기획 · 고객 인터뷰 · UX · 디자인 스프린트 · 에이전트 스킬 · Shell | 2026-12-28 |
 
 날짜는 한국 시간 기준입니다. `보관됨`은 GitHub에서 보관 처리된 저장소입니다.
 

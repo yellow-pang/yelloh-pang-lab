@@ -4,11 +4,12 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-23개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+24개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
 | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | AI 서비스의 보안 위험을 점검할 때 에이전트 작업 흐름과 MCP 서버, 스킬, 모델 응답을 검사한다. | AI 보안 · MCP · 스킬 검사 · 모델 안전성 · 인프라 점검 · Python | 2026-08-21 |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 여러 AI 에이전트가 수행한 보안 점검 결과를 대상 시스템과 관련 HTTP 통신 기록에 연결해 검토할 수 있다. | 보안 점검 · 모의 침투 테스트 · HTTP 기록 · 자체 호스팅 · 멀티 에이전트 · Go | 2026-12-28 |
 | [goauthentik/authentik](https://github.com/goauthentik/authentik) | 여러 앱에 같은 계정으로 로그인할 수 있도록 사용자 인증을 통합하는 자체 호스팅용 신원 제공 서비스이다. | 통합 로그인 · SSO · SAML · OIDC · LDAP · 자체 호스팅 · Python | 2026-08-07 |
 | [antoniaci/blackbird](https://github.com/antoniaci/blackbird) | 자신의 사용자 이름이나 이메일 주소와 일치하는 공개 계정 정보를 여러 서비스에서 찾아 노출 범위를 확인한다. | 개인정보 노출 · 공개 정보 · OSINT · 계정 검색 · Python | 2026-12-14 |
 | [openai/codex-security](https://github.com/openai/codex-security) | 코드 보안 점검에서 발견한 취약점을 검증하고 수정하는 절차를 명령줄 도구와 TypeScript SDK로 제공한다. | 코드 보안 점검 · 취약점 수정 · CLI · TypeScript SDK · Codex · TypeScript | 2026-11-12 |

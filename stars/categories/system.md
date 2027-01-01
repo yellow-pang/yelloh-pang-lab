@@ -4,10 +4,11 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-17개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+18개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Windows에서 CPU와 메모리 사용량을 살펴보고 과거 특정 시점에 어떤 프로세스가 자원을 많이 썼는지 확인한다. | Windows · 작업 관리자 · 프로세스 · CPU 사용량 · 메모리 사용량 · 성능 기록 · Rust | 2026-12-28 |
 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 블록체인 네트워크에 참여해 다른 컴퓨터에서 블록과 거래 내역을 내려받고 규칙에 맞는지 검증한다. | 블록 검증 · 블록체인 · P2P · 풀 노드 · 비트코인 · C++ | 2026-12-07 |
 | [viarotel-org/escrcpy](https://github.com/viarotel-org/escrcpy) | 컴퓨터에서 연결된 안드로이드 기기의 화면을 보며 마우스와 키보드로 조작하고 여러 기기를 관리한다. | 화면 미러링 · scrcpy · Android · 입력 매핑 · 기기 제어 · JavaScript | 2026-09-09 |
 | [FEX-Emu/FEX](https://github.com/FEX-Emu/FEX) | ARM 기반 리눅스에서 다른 프로세서용으로 만든 앱을 실행할 때 명령어를 변환하는 에뮬레이터이다. | 앱 호환성 · Arm64 Linux · x86-64 · 사용자 모드 에뮬레이션 · 명령어 변환 · C++ | 2026-09-12 |

@@ -4,12 +4,13 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-43개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+44개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
 | [google/anneal](https://github.com/google/anneal) | Rust 프로그램이 미리 정한 조건에 맞게 동작한다는 증명을 수학적 검증 도구인 Lean으로 확인한다. | 코드 검증 · Rust · Lean · 정형 검증 | 2026-12-10 |
 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | 모바일 앱을 심사에 제출하기 전 기존 거절 사례를 참고해 개인정보 관련 설정과 신고 항목을 점검한다. | 앱 출시 점검 · App Store · Google Play · 심사 거절 · 개인정보 명세 · Shell | 2026-11-20 |
+| [oven-sh/bun](https://github.com/oven-sh/bun) | JavaScript와 TypeScript 코드를 실행하고 패키지 설치, 번들 생성, 테스트를 한 도구로 처리한다. | JavaScript · TypeScript · 런타임 · 패키지 관리 · 번들러 · 테스트 실행 · Rust | 2026-12-30 |
 | [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) | 자바 소스 코드가 프로젝트의 작성 규칙을 따르는지 검사하고 규칙을 위반한 위치를 보고한다. | 코딩 규칙 검사 · Java · 정적 분석 · 스타일 가이드 · Ant | 2026-08-31 |
 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | macOS에서 여러 코딩 에이전트의 터미널을 세로 탭으로 정리하고 사용자 확인이 필요한 작업을 알림으로 표시한다. | 터미널 관리 · macOS · Ghostty · 세로 탭 · 코딩 에이전트 알림 · Swift | 2026-09-18 |
 | [coder/coder](https://github.com/coder/coder) | 원격 개발 환경을 마련할 때 Terraform으로 작업 공간을 정의하고 쓰지 않는 환경은 자동으로 종료한다. | 원격 개발 · Terraform · 클라우드 작업 공간 · 자동 종료 · 자체 호스팅 · Go | 2026-09-18 |

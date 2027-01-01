@@ -4,7 +4,7 @@
 
 [다른 용도 보기](../../README.md#용도별로-찾기) · [전체 Star](../all.md) · [최근 Star](../recent.md)
 
-22개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
+23개 · 프로젝트 이름순 · 날짜는 한국 시간 기준
 
 | 저장소 | 무엇을 할 수 있나? | 검색어 | Star 날짜 |
 | --- | --- | --- | --- |
@@ -30,5 +30,6 @@
 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 개인 컴퓨터에서 언어 모델과 이미지 생성 모델을 불러와 실행하고 새 데이터로 추가 학습하는 환경이다. | 로컬 추론 · 미세 조정 · 확산 모델 · GGUF · MLX · Python | 2026-08-14 |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 학습된 언어 모델을 서버에서 실행할 때 여러 사용자의 요청을 모아 처리하고 응답을 생성하는 추론 엔진이다. | 모델 서빙 · LLM · 배치 처리 · 추론 서버 · Python | 2026-10-21 |
 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Ascend NPU가 장착된 서버에서 vLLM으로 언어 모델을 실행하도록 연결하는 하드웨어 플러그인이다. | 모델 추론 · vLLM · Ascend · NPU · 모델 서빙 · Python | 2026-12-17 |
+| [openai/whisper](https://github.com/openai/whisper) | 녹음 파일에서 말하는 언어를 감지해 원문을 받아쓰거나 외국어 음성을 영어로 번역하는 음성 인식 모델이다. | 음성 인식 · 받아쓰기 · 음성 번역 · 언어 감지 · STT · ASR · Python | 2026-12-28 |
 
 [이 분류에서 검색하기](../../docs/maintenance.md#찾기) · `--category inference`
